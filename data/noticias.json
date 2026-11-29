@@ -1,53 +1,37 @@
 {
-  "fecha_actualizacion": "2026-11-28T15:52:18.291595-03:00",
-  "total": 6,
+  "fecha_actualizacion": "2026-11-29T16:09:13.567956-03:00",
+  "total": 4,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "Emol",
-      "titular": "Revés para Argentina: Tribunal del Mar rechaza solicitud contra explotación petrolífera británica en Malvinas/Falklands",
-      "url": "https://www.emol.com/noticias/Internacional/2026/11/28/1218471/tribunal-del-mar-argentina-malvinas.html",
-      "fecha": "2026-11-28",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Revés para Argentina: Tribunal del Mar rechaza pedido para que Reino Unido frene actividades petroleras en las Malvinas",
-      "url": "https://www.latercera.com/mundo/noticia/reves-para-argentina-tribunal-del-mar-rechaza-pedido-para-que-reino-unido-frene-actividades-petroleras-en-las-malvinas/",
-      "fecha": "2026-11-28",
+      "fuente": "EFE Verde",
+      "titular": "El buque Med Emre avanza estable hacia Cartagena sin nuevas manchas durante el trayecto",
+      "url": "https://efeverde.com/el-buque-med-emre-avanza-estable-hacia-cartagena-sin-nuevas-manchas-durante-el-trayecto/",
+      "fecha": "2026-11-29",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "La Tercera",
-      "titular": "Tierras raras en el Biobío: la encrucijada de Penco",
-      "url": "https://www.latercera.com/esto-es-chile/noticia/tierras-raras-en-el-biobio-la-encrucijada-de-penco/",
-      "fecha": "2026-11-28",
+      "fuente": "EFE Verde",
+      "titular": "El Congreso Nacional del Medioambiente arranca este lunes con la entrega del premio CONAMA",
+      "url": "https://efeverde.com/el-congreso-nacional-del-medioambiente-arranca-este-lunes-con-la-entrega-del-premio-conama/",
+      "fecha": "2026-11-29",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Comunidades de Ñuble fortalecen sus capacidades digitales para una producción agropecuaria sostenible",
-      "url": "https://mma.gob.cl/comunidades-de-nuble-fortalecen-sus-capacidades-digitales-para-una-produccion-agropecuaria-sostenible/",
-      "fecha": "2026-11-27",
+      "fuente": "EFE Verde",
+      "titular": "La esponja. Por Víctor Solís (@Visoor)",
+      "url": "https://efeverde.com/la-esponja-por-victor-solis-visoor/",
+      "fecha": "2026-11-29",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "REDIMIN",
-      "titular": "Chile podría tener depósitos de alta ley demasiado pequeños para las grandes mineras, pero demasiado valiosos para ignorarlos",
-      "url": "https://www.redimin.cl/chile-podria-tener-depositos-de-alta-ley-demasiado-pequenos-para-las-grandes-mineras-pero-demasiado-valiosos-para-ignorarlos",
-      "fecha": "2026-11-27",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Nueva Minería",
-      "titular": "SMA lanza en Chile solución que integra energía solar y baterías a gran escala",
-      "url": "https://www.nuevamineria.com/revista/sma-lanza-en-chile-solucion-que-integra-energia-solar-y-baterias-a-gran-escala/",
-      "fecha": "2026-11-27",
+      "titular": "Por qué una alta ley de oro no garantiza que un proyecto minero sea rentable",
+      "url": "https://www.redimin.cl/por-que-una-alta-ley-de-oro-no-garantiza-que-un-proyecto-minero-sea-rentable",
+      "fecha": "2026-11-29",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
