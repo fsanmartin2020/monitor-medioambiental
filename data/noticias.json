@@ -1,36 +1,212 @@
 {
-  "fecha_actualizacion": "2026-11-29T16:09:13.567956-03:00",
-  "total": 4,
+  "fecha_actualizacion": "2026-11-30T21:06:08.273819-03:00",
+  "total": 26,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "EFE Verde",
-      "titular": "El buque Med Emre avanza estable hacia Cartagena sin nuevas manchas durante el trayecto",
-      "url": "https://efeverde.com/el-buque-med-emre-avanza-estable-hacia-cartagena-sin-nuevas-manchas-durante-el-trayecto/",
-      "fecha": "2026-11-29",
+      "fuente": "País Circular",
+      "titular": "Municipios de la costa de Valparaíso firman Alianza por la Costa para proteger sus territorios",
+      "url": "https://www.paiscircular.cl/medio-ambiente/municipios-de-la-costa-de-valparaiso-firman-alianza-por-la-costa-para-proteger-sus-territorios/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "Vecinos de la población Exequiel González Cortés y las villas Frei, Olímpica y Yugoslavia ya cuentan con un Punto Verde Móvil para facilitar el reciclaje",
+      "url": "https://www.paiscircular.cl/economia-circular/vecinos-de-la-poblacion-exequiel-gonzalez-cortes-y-las-villas-frei-olimpica-y-yugoslavia-ya-cuentan-con-un-punto-verde-movil-para-facilitar-el-reciclaje/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Chile Desarrollo Sustentable",
+      "titular": "SMA lanza en Chile nueva solución híbrida que integra generación solar y almacenamiento para fortalecer la estabilidad de la red",
+      "url": "https://www.chiledesarrollosustentable.cl/sma-lanza-en-chile-nueva-solucion-hibrida-que-integra-generacion-solar-y-almacenamiento-para-fortalecer-la-estabilidad-de-la-red/?utm_source=rss&utm_medium=rss&utm_campaign=sma-lanza-en-chile-nueva-solucion-hibrida-que-integra-generacion-solar-y-almacenamiento-para-fortalecer-la-estabilidad-de-la-red",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Codex Verde",
+      "titular": "COP31: La oportunidad después del fracaso",
+      "url": "https://codexverde.cl/cop31-la-oportunidad-despues-del-fracaso/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Codex Verde",
+      "titular": "CircularTec trabaja en métodos para evaluar la reutilización segura de baterías eléctricas",
+      "url": "https://codexverde.cl/circulartec-trabaja-en-metodos-para-evaluar-la-reutilizacion-segura-de-baterias-electricas/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CR2 - Centro de Ciencia del Clima",
+      "titular": "9 de diciembre |  Eventos extremos en Chile: desafíos para un país resiliente (Valdivia)",
+      "url": "https://www.cr2.cl/9-de-diciembre-eventos-extremos-en-chile-desafios-para-un-pais-resiliente-valdivia/",
+      "fecha": "2026-11-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "El Congreso Nacional del Medioambiente arranca este lunes con la entrega del premio CONAMA",
-      "url": "https://efeverde.com/el-congreso-nacional-del-medioambiente-arranca-este-lunes-con-la-entrega-del-premio-conama/",
-      "fecha": "2026-11-29",
+      "titular": "Un seísmo de magnitud 6,8 sacude el sur de México",
+      "url": "https://efeverde.com/seismo-sur-de-mexico/",
+      "fecha": "2026-11-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "La esponja. Por Víctor Solís (@Visoor)",
-      "url": "https://efeverde.com/la-esponja-por-victor-solis-visoor/",
-      "fecha": "2026-11-29",
+      "titular": "Pino (Castilla y León): no puede ser que el lobo esté por encima de las personas",
+      "url": "https://efeverde.com/pino-castilla-y-leon-no-puede-ser-que-el-lobo-este-por-encima-de-las-personas/",
+      "fecha": "2026-11-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "REDIMIN",
-      "titular": "Por qué una alta ley de oro no garantiza que un proyecto minero sea rentable",
-      "url": "https://www.redimin.cl/por-que-una-alta-ley-de-oro-no-garantiza-que-un-proyecto-minero-sea-rentable",
+      "fuente": "EFE Verde",
+      "titular": "El Congreso Nacional de Medioambiente 2026 reclama mayor acción climática y extender el diálogo con Iberoamérica",
+      "url": "https://efeverde.com/congreso-nacional-medioambiente-reclama-mayor-accion-climatica/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "El buque Med Emre llegará a Escombreras el jueves . Continúa su remolque sin vertidos",
+      "url": "https://efeverde.com/el-buque-med-emre-llegara-a-escombreras-el-jueves/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[El Desconcierto] La cronología de la estancada Ley de Incendios en Chile ad portas de una temporada de calor extremo por El Niño",
+      "url": "https://www.terram.cl/el-desconcierto-la-cronologia-de-la-estancada-ley-de-incendios-en-chile-ad-portas-de-una-temporada-de-calor-extremo-por-el-nino/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[Reporte Minero] Falla eléctrica en Los Bronces causa descarga de solución de cobre al estero San Francisco",
+      "url": "https://www.terram.cl/reporte-minero-falla-electrica-en-los-bronces-causa-descarga-de-solucion-de-cobre-al-estero-san-francisco/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[Cooperativa Ciencia] Parque natural de Tierra del Fuego sufre para contener el daño de las especies invasoras",
+      "url": "https://www.terram.cl/cooperativa-ciencia-parque-natural-de-tierra-del-fuego-sufre-para-contener-el-dano-de-las-especies-invasoras/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[Ciencia en Chile] Ante marejadas y expansión urbana, expertos y autoridades urgen avanzar en una Ley de Costas",
+      "url": "https://www.terram.cl/ciencia-en-chile-ante-marejadas-y-expansion-urbana-expertos-y-autoridades-urgen-avanzar-en-una-ley-de-costas/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[La Tercera] Chile se prepara para implementar el modelo neozelandés de concesiones de parques nacionales",
+      "url": "https://www.terram.cl/la-tercera-chile-se-prepara-para-implementar-el-modelo-neozelandes-de-concesiones-de-parques-nacionales/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[El Longino] CRISIS MEDIOAMBIENTAL EN TARAPACÁ Alto Hospicio: el vertedero tóxico que Chile no ha querido enfrentar",
+      "url": "https://www.terram.cl/el-longino-crisis-medioambiental-en-tarapaca-alto-hospicio-el-vertedero-toxico-que-chile-no-ha-querido-enfrentar/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "14/01/2027: Fija audiencia en caso de «Fernando Tamblay Silva y otros con Ilustre Municipalidad de Puerto Natales», Rol: D-2-2021",
+      "url": "https://3ta.cl/audiencias/14-01-2027-fija-audiencia-en-caso-de-fernando-tamblay-silva-y-otros-con-ilustre-municipalidad-de-puerto-natales-rol-d-2-2021/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "Desde el primero de diciembre rige la prohibición del uso del fuego en toda la región de Los Ríos",
+      "url": "https://www.conaf.cl/desde-el-primero-de-diciembre-rige-la-prohibicion-del-uso-del-fuego-en-toda-la-region-de-los-rios/?utm_source=rss&utm_medium=rss&utm_campaign=desde-el-primero-de-diciembre-rige-la-prohibicion-del-uso-del-fuego-en-toda-la-region-de-los-rios",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "Servicios públicos de la región se unen para realizar operativo de limpieza en el Lago Chungará",
+      "url": "https://www.conaf.cl/servicios-publicos-de-la-region-se-unen-para-realizar-operativo-de-limpieza-en-el-lago-chungara/?utm_source=rss&utm_medium=rss&utm_campaign=servicios-publicos-de-la-region-se-unen-para-realizar-operativo-de-limpieza-en-el-lago-chungara",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "Expo Madera 2026 cerró su primera versión con más de 150 oportunidades de negocio y más de 250 visitantes",
+      "url": "https://www.conaf.cl/expo-madera-2026-cerro-su-primera-version-con-mas-de-150-oportunidades-de-negocio-y-mas-de-250-visitantes/?utm_source=rss&utm_medium=rss&utm_campaign=expo-madera-2026-cerro-su-primera-version-con-mas-de-150-oportunidades-de-negocio-y-mas-de-250-visitantes",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "DGA - MOP",
+      "titular": "Inician su labor mesas de apoyo a DGA en elaboración de reglamentos de la ley de desalinización",
+      "url": "https://dga.mop.gob.cl/inician-su-labor-mesas-de-apoyo-a-dga-en-elaboracion-de-reglamentos-de-la-ley-de-desalinizacion/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Campaña de reciclaje permitió recuperar 4,6 toneladas de neumáticos abandonados en la ribera del río en Rengo",
+      "url": "https://mma.gob.cl/campana-de-reciclaje-permitio-recuperar-46-toneladas-de-neumaticos-abandonados-en-la-ribera-del-rio-en-rengo/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Refuerzan llamado a la prevención y al cuidado ambiental ante altas temperaturas en Ñuble",
+      "url": "https://mma.gob.cl/refuerzan-llamado-a-la-prevencion-y-al-cuidado-ambiental-ante-altas-temperaturas-en-nuble/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Fisco derrota a productora de boro: Tribunal ambiental sentencia a Quiborax a restaurar daños causados en el salar de Surire",
+      "url": "https://www.latercera.com/pulso/noticia/fisco-derrota-a-productora-de-boro-tribunal-ambiental-sentencia-a-quiborax-a-restaurar-danos-causados-en-el-salar-de-surire/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "Tribunal Ambiental condena a Quiborax por daño ambiental en Salar de Surire, pero permite continuidad operacional con restricciones",
+      "url": "https://www.df.cl/empresas/mineria/tribunal-ambiental-condena-a-quiborax-por-dano-ambiental-en-salar-de",
+      "fecha": "2026-11-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Portal Minero",
+      "titular": "SMA lanza en Chile nueva solución híbrida que integra generación solar y almacenamiento para fortalecer la estabilidad de la red",
+      "url": "https://www.portalminero.com/sma-lanza-en-chile-nueva-solucion-hibrida-que-integra-generacion-solar-y-almacenamiento-para-fortalecer-la-estabilidad-de-la-red",
       "fecha": "2026-11-29",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"

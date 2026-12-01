@@ -1,17 +1,54 @@
 {
-  "fecha_generacion": "2026-11-29T16:09:13.578055-03:00",
-  "total_alertas": 1,
+  "fecha_generacion": "2026-11-30T21:06:08.288105-03:00",
+  "total_alertas": 4,
   "alertas": [
     {
-      "fuente": "REDIMIN",
-      "titular": "Por qué una alta ley de oro no garantiza que un proyecto minero sea rentable",
-      "url": "https://www.redimin.cl/por-que-una-alta-ley-de-oro-no-garantiza-que-un-proyecto-minero-sea-rentable",
+      "fuente": "Chile Desarrollo Sustentable",
+      "titular": "SMA lanza en Chile nueva solución híbrida que integra generación solar y almacenamiento para fortalecer la estabilidad de la red",
+      "url": "https://www.chiledesarrollosustentable.cl/sma-lanza-en-chile-nueva-solucion-hibrida-que-integra-generacion-solar-y-almacenamiento-para-fortalecer-la-estabilidad-de-la-red/?utm_source=rss&utm_medium=rss&utm_campaign=sma-lanza-en-chile-nueva-solucion-hibrida-que-integra-generacion-solar-y-almacenamiento-para-fortalecer-la-estabilidad-de-la-red",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La Stability Enhanced DC Coupled Hybrid Solution combina tecnología fotovoltaica, almacenamiento en baterías y capacidades Grid Forming para optimizar el rendimiento de grandes proyectos renovables. El lanzamiento reunió a autoridades, representantes",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Fisco derrota a productora de boro: Tribunal ambiental sentencia a Quiborax a restaurar daños causados en el salar de Surire",
+      "url": "https://www.latercera.com/pulso/noticia/fisco-derrota-a-productora-de-boro-tribunal-ambiental-sentencia-a-quiborax-a-restaurar-danos-causados-en-el-salar-de-surire/",
+      "fecha": "2026-11-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La firma no podrá extraer mineral en el sector del Monumento Natural Salar de Surire. El tribunal ordenó siete medidas de reparación ambiental, las que buscan recuperar y preservar el ecosistema intervenido y compensar socioambientalmente. La autorid",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "Tribunal Ambiental condena a Quiborax por daño ambiental en Salar de Surire, pero permite continuidad operacional con restricciones",
+      "url": "https://www.df.cl/empresas/mineria/tribunal-ambiental-condena-a-quiborax-por-dano-ambiental-en-salar-de",
+      "fecha": "2026-11-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "Tribunal Ambiental",
+        "daño ambiental"
+      ]
+    },
+    {
+      "fuente": "Portal Minero",
+      "titular": "SMA lanza en Chile nueva solución híbrida que integra generación solar y almacenamiento para fortalecer la estabilidad de la red",
+      "url": "https://www.portalminero.com/sma-lanza-en-chile-nueva-solucion-hibrida-que-integra-generacion-solar-y-almacenamiento-para-fortalecer-la-estabilidad-de-la-red",
       "fecha": "2026-11-29",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Una perforación con decenas de gramos de oro por tonelada puede disparar expectativas, pero aún está lejos de demostrar que existe una mina viable.",
+      "extracto": "La Stability Enhanced DC Coupled Hybrid Solution combina tecnología fotovoltaica, almacenamiento en baterías y capacidades Grid Forming para optimizar el rendimiento de grandes proyectos renovables. El lanzamiento reunió a autoridades, representantes",
       "keywords_detectadas": [
-        "SEA"
+        "SMA"
       ]
     }
   ]
