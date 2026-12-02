@@ -1,213 +1,253 @@
 {
-  "fecha_actualizacion": "2026-11-30T21:06:08.273819-03:00",
-  "total": 26,
+  "fecha_actualizacion": "2026-12-02T05:44:12.399289-03:00",
+  "total": 31,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "País Circular",
-      "titular": "Municipios de la costa de Valparaíso firman Alianza por la Costa para proteger sus territorios",
-      "url": "https://www.paiscircular.cl/medio-ambiente/municipios-de-la-costa-de-valparaiso-firman-alianza-por-la-costa-para-proteger-sus-territorios/",
-      "fecha": "2026-11-30",
+      "fuente": "EFE Verde",
+      "titular": "Una culebra devorando un murciélago: una de las muchas insólitas imágenes de una exitosa serie documental sobre la fauna ibérica",
+      "url": "https://efeverde.com/dos-hermanos-triunfan-con-un-documental-sobre-la-biodiversidad-iberica/",
+      "fecha": "2026-12-02",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "La fotógrafa mexicana Mittermeier, premio Campeones de la Tierra de la ONU por su apoyo a la conservación marina",
+      "url": "https://efeverde.com/la-fotografa-mexicana-mittermeier-premio-campeones-de-la-tierra-de-la-onu-por-su-apoyo-a-la-conservacion-marina/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Científicos piden cautela ante el declive de los rorcuales y cachalotes y las ONG reclaman más protección",
+      "url": "https://efeverde.com/cientificos-piden-cautela-ante-el-declive-de-los-rorcuales-y-cachalotes-y-las-ong-reclaman-mas-proteccion/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Así se prepara Cataluña para convivir con el lobo y asegurar la conservación de la especie",
+      "url": "https://efeverde.com/asi-se-prepara-cataluna-para-convivir-con-el-lobo-y-asegurar-la-conservacion-de-la-especie/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Segunda",
+      "titular": "Presidente de Puerto Valparaíso detalla la ampliación que casi duplicará su capacidad de carga",
+      "url": "https://www.lasegunda.com/Noticias/Economia/2026/12/1117215/puerto-de-valparaiso",
+      "fecha": "2026-12-02",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
     },
     {
       "fuente": "País Circular",
-      "titular": "Vecinos de la población Exequiel González Cortés y las villas Frei, Olímpica y Yugoslavia ya cuentan con un Punto Verde Móvil para facilitar el reciclaje",
-      "url": "https://www.paiscircular.cl/economia-circular/vecinos-de-la-poblacion-exequiel-gonzalez-cortes-y-las-villas-frei-olimpica-y-yugoslavia-ya-cuentan-con-un-punto-verde-movil-para-facilitar-el-reciclaje/",
-      "fecha": "2026-11-30",
+      "titular": "84% de los ejecutivos considera que ESG es clave para la reputación empresarial, pero persisten brechas en su gestión",
+      "url": "https://www.paiscircular.cl/empresa-e-innovacion/84-de-los-ejecutivos-considera-que-esg-es-clave-para-la-reputacion-empresarial-pero-persisten-brechas-en-su-gestion/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Chile Desarrollo Sustentable",
-      "titular": "SMA lanza en Chile nueva solución híbrida que integra generación solar y almacenamiento para fortalecer la estabilidad de la red",
-      "url": "https://www.chiledesarrollosustentable.cl/sma-lanza-en-chile-nueva-solucion-hibrida-que-integra-generacion-solar-y-almacenamiento-para-fortalecer-la-estabilidad-de-la-red/?utm_source=rss&utm_medium=rss&utm_campaign=sma-lanza-en-chile-nueva-solucion-hibrida-que-integra-generacion-solar-y-almacenamiento-para-fortalecer-la-estabilidad-de-la-red",
-      "fecha": "2026-11-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Codex Verde",
-      "titular": "COP31: La oportunidad después del fracaso",
-      "url": "https://codexverde.cl/cop31-la-oportunidad-despues-del-fracaso/",
-      "fecha": "2026-11-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Codex Verde",
-      "titular": "CircularTec trabaja en métodos para evaluar la reutilización segura de baterías eléctricas",
-      "url": "https://codexverde.cl/circulartec-trabaja-en-metodos-para-evaluar-la-reutilizacion-segura-de-baterias-electricas/",
-      "fecha": "2026-11-30",
+      "fuente": "País Circular",
+      "titular": "Emanuel Ibarra, Superintendente del Medio Ambiente: “Siempre se puede avanzar en energías renovables, pero con prevención y fiscalización”",
+      "url": "https://www.paiscircular.cl/transicion-energetica/emanuel-ibarra-superintendente-del-medio-ambiente-siempre-se-puede-avanzar-en-energias-renovables-pero-con-prevencion-y-fiscalizacion/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "CR2 - Centro de Ciencia del Clima",
-      "titular": "9 de diciembre |  Eventos extremos en Chile: desafíos para un país resiliente (Valdivia)",
-      "url": "https://www.cr2.cl/9-de-diciembre-eventos-extremos-en-chile-desafios-para-un-pais-resiliente-valdivia/",
-      "fecha": "2026-11-30",
+      "titular": "¿Vamos como avión? El riesgo de avanzar a ciegas ante un clima cambiante (El País)",
+      "url": "https://www.cr2.cl/vamos-como-avion-el-riesgo-de-avanzar-a-ciegas-ante-un-clima-cambiante-el-pais/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Un seísmo de magnitud 6,8 sacude el sur de México",
-      "url": "https://efeverde.com/seismo-sur-de-mexico/",
-      "fecha": "2026-11-30",
+      "titular": "El seguimiento de las orcas en Cádiz descubre nuevas crías y lesiones de origen humano",
+      "url": "https://efeverde.com/seguimiento-orcas-cadiz/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Pino (Castilla y León): no puede ser que el lobo esté por encima de las personas",
-      "url": "https://efeverde.com/pino-castilla-y-leon-no-puede-ser-que-el-lobo-este-por-encima-de-las-personas/",
-      "fecha": "2026-11-30",
+      "titular": "Uraclio, el único lince de la Comunidad de Madrid, muere ahogado en una balsa de agua",
+      "url": "https://efeverde.com/uraclio-unico-lince-de-comunidad-de-madrid-muere-ahogado/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "El Congreso Nacional de Medioambiente 2026 reclama mayor acción climática y extender el diálogo con Iberoamérica",
-      "url": "https://efeverde.com/congreso-nacional-medioambiente-reclama-mayor-accion-climatica/",
-      "fecha": "2026-11-30",
+      "titular": "El retorno con depósito de España será «uno de los mayores de Europa», dice un experto",
+      "url": "https://efeverde.com/retorno-con-deposito-de-espana/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "El buque Med Emre llegará a Escombreras el jueves . Continúa su remolque sin vertidos",
-      "url": "https://efeverde.com/el-buque-med-emre-llegara-a-escombreras-el-jueves/",
-      "fecha": "2026-11-30",
+      "titular": "¿Cómo será el invierno meteorológico? La Aemet prevé que sea más cálido en toda España y con más lluvias en el noroeste",
+      "url": "https://efeverde.com/invierno-meteorologico/",
+      "fecha": "2026-12-01",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Más de 4.000 especies animales soportarán temperaturas récord debido a El Niño, según un estudio",
+      "url": "https://efeverde.com/especies-animales-temperaturas-record-el-nino/",
+      "fecha": "2026-12-01",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "El Parque Nacional de Cabañeros alcanza las 332 parejas de buitre negro, con 252 pollos",
+      "url": "https://efeverde.com/el-parque-nacional-de-cabaneros-alcanza-las-332-parejas-de-buitre-negro-con-252-pollos/",
+      "fecha": "2026-12-01",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Sudáfrica replanta cinco baobabs centenarios tras rescatarlos de la exportación ilegal",
+      "url": "https://efeverde.com/sudafrica-replanta-cinco-baobabs-centenarios-tras-rescatarlos-de-la-exportacion-ilegal/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[El Desconcierto] La cronología de la estancada Ley de Incendios en Chile ad portas de una temporada de calor extremo por El Niño",
-      "url": "https://www.terram.cl/el-desconcierto-la-cronologia-de-la-estancada-ley-de-incendios-en-chile-ad-portas-de-una-temporada-de-calor-extremo-por-el-nino/",
-      "fecha": "2026-11-30",
+      "titular": "[Diario Constitucional] Tribunal Ambiental condena a Quiborax a reparar el daño ambiental causado en el salar de Surire",
+      "url": "https://www.terram.cl/diario-constitucional-tribunal-ambiental-condena-a-quiborax-a-reparar-el-dano-ambiental-causado-en-el-salar-de-surire/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[Reporte Minero] Falla eléctrica en Los Bronces causa descarga de solución de cobre al estero San Francisco",
-      "url": "https://www.terram.cl/reporte-minero-falla-electrica-en-los-bronces-causa-descarga-de-solucion-de-cobre-al-estero-san-francisco/",
-      "fecha": "2026-11-30",
+      "titular": "[El Desconcierto] Luz verde a tierras raras en Penco: Comité de Ministros ratifica permiso ambiental y desestima reparo de comunidades",
+      "url": "https://www.terram.cl/el-desconcierto-luz-verde-a-tierras-raras-en-penco-comite-de-ministros-ratifica-permiso-ambiental-y-desestima-reparo-de-comunidades/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[Cooperativa Ciencia] Parque natural de Tierra del Fuego sufre para contener el daño de las especies invasoras",
-      "url": "https://www.terram.cl/cooperativa-ciencia-parque-natural-de-tierra-del-fuego-sufre-para-contener-el-dano-de-las-especies-invasoras/",
-      "fecha": "2026-11-30",
+      "titular": "[G5 Noticias] Alcalde de Quintero llama a Aguas Pacífico a responder por «ocupación de bienes públicos» conforme a ordenanza municipal: empresa asegura que «no hay actualmente un derecho municipal pendiente de pago por este concepto»",
+      "url": "https://www.terram.cl/g5-noticias-alcalde-de-quintero-llama-a-aguas-pacifico-a-responder-por-ocupacion-de-bienes-publicos-conforme-a-ordenanza-municipal-empresa-asegura-que-no-hay-actualmente-un-derech/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[Ciencia en Chile] Ante marejadas y expansión urbana, expertos y autoridades urgen avanzar en una Ley de Costas",
-      "url": "https://www.terram.cl/ciencia-en-chile-ante-marejadas-y-expansion-urbana-expertos-y-autoridades-urgen-avanzar-en-una-ley-de-costas/",
-      "fecha": "2026-11-30",
+      "titular": "[BiobioChile] Estudio identifica tiburones amenazados vendidos como albacora desde Arica hasta Puerto Montt",
+      "url": "https://www.terram.cl/biobiochile-estudio-identifica-tiburones-amenazados-vendidos-como-albacora-desde-arica-hasta-puerto-montt/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[La Tercera] Chile se prepara para implementar el modelo neozelandés de concesiones de parques nacionales",
-      "url": "https://www.terram.cl/la-tercera-chile-se-prepara-para-implementar-el-modelo-neozelandes-de-concesiones-de-parques-nacionales/",
-      "fecha": "2026-11-30",
+      "titular": "[InduAmbiente] Santiago es la primera región de Chile con planes para cuidar el agua en todas las comunas",
+      "url": "https://www.terram.cl/induambiente-santiago-es-la-primera-region-de-chile-con-planes-para-cuidar-el-agua-en-todas-las-comunas/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[El Longino] CRISIS MEDIOAMBIENTAL EN TARAPACÁ Alto Hospicio: el vertedero tóxico que Chile no ha querido enfrentar",
-      "url": "https://www.terram.cl/el-longino-crisis-medioambiental-en-tarapaca-alto-hospicio-el-vertedero-toxico-que-chile-no-ha-querido-enfrentar/",
-      "fecha": "2026-11-30",
+      "titular": "[Cooperativa Ciencia] Revelan el extinto pasado glaciar de una quebrada cordillerana de Cabildo",
+      "url": "https://www.terram.cl/cooperativa-ciencia-revelan-el-extinto-pasado-glaciar-de-una-quebrada-cordillerana-de-cabildo/",
+      "fecha": "2026-12-01",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "Primer Tribunal Ambiental condena a Quiborax a reparar daño ambiental en el Salar de Surire y ordena cese definitivo de actividad minera en el Monumento Natural",
+      "url": "https://1ta.cl/primer-tribunal-ambiental-condena-a-quiborax-a-reparar-dano-ambiental-en-el-salar-de-surire-y-ordena-cese-definitivo-de-actividad-minera-en-el-monumento-natural/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-condena-a-quiborax-a-reparar-dano-ambiental-en-el-salar-de-surire-y-ordena-cese-definitivo-de-actividad-minera-en-el-monumento-natural",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "3er Tribunal Ambiental",
-      "titular": "14/01/2027: Fija audiencia en caso de «Fernando Tamblay Silva y otros con Ilustre Municipalidad de Puerto Natales», Rol: D-2-2021",
-      "url": "https://3ta.cl/audiencias/14-01-2027-fija-audiencia-en-caso-de-fernando-tamblay-silva-y-otros-con-ilustre-municipalidad-de-puerto-natales-rol-d-2-2021/",
-      "fecha": "2026-11-30",
+      "titular": "Transmisión audiencia causa R-37-2026 «Australis Mar S.A con Superintendencia del Medio Ambiente»",
+      "url": "https://3ta.cl/noticias/transmision-audiencia-causa-r-37-2026-australis-mar-s-a-con-superintendencia-del-medio-ambiente/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "CONAF",
-      "titular": "Desde el primero de diciembre rige la prohibición del uso del fuego en toda la región de Los Ríos",
-      "url": "https://www.conaf.cl/desde-el-primero-de-diciembre-rige-la-prohibicion-del-uso-del-fuego-en-toda-la-region-de-los-rios/?utm_source=rss&utm_medium=rss&utm_campaign=desde-el-primero-de-diciembre-rige-la-prohibicion-del-uso-del-fuego-en-toda-la-region-de-los-rios",
-      "fecha": "2026-11-30",
+      "titular": "CONAF desarrolla trabajos preventivos de incendios forestales en coordinación con Municipio de Curanilahue",
+      "url": "https://www.conaf.cl/conaf-desarrolla-trabajos-preventivos-de-incendios-forestales-en-coordinacion-con-municipio-de-curanilahue/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-desarrolla-trabajos-preventivos-de-incendios-forestales-en-coordinacion-con-municipio-de-curanilahue",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "CONAF",
-      "titular": "Servicios públicos de la región se unen para realizar operativo de limpieza en el Lago Chungará",
-      "url": "https://www.conaf.cl/servicios-publicos-de-la-region-se-unen-para-realizar-operativo-de-limpieza-en-el-lago-chungara/?utm_source=rss&utm_medium=rss&utm_campaign=servicios-publicos-de-la-region-se-unen-para-realizar-operativo-de-limpieza-en-el-lago-chungara",
-      "fecha": "2026-11-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "Expo Madera 2026 cerró su primera versión con más de 150 oportunidades de negocio y más de 250 visitantes",
-      "url": "https://www.conaf.cl/expo-madera-2026-cerro-su-primera-version-con-mas-de-150-oportunidades-de-negocio-y-mas-de-250-visitantes/?utm_source=rss&utm_medium=rss&utm_campaign=expo-madera-2026-cerro-su-primera-version-con-mas-de-150-oportunidades-de-negocio-y-mas-de-250-visitantes",
-      "fecha": "2026-11-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "DGA - MOP",
-      "titular": "Inician su labor mesas de apoyo a DGA en elaboración de reglamentos de la ley de desalinización",
-      "url": "https://dga.mop.gob.cl/inician-su-labor-mesas-de-apoyo-a-dga-en-elaboracion-de-reglamentos-de-la-ley-de-desalinizacion/",
-      "fecha": "2026-11-30",
+      "titular": "Osorno: CONAF Los Lagos promueve la prevención de incendios forestales en feria Sago Fisur 2026",
+      "url": "https://www.conaf.cl/osorno-conaf-los-lagos-promueve-la-prevencion-de-incendios-forestales-en-feria-sago-fisur-2026/?utm_source=rss&utm_medium=rss&utm_campaign=osorno-conaf-los-lagos-promueve-la-prevencion-de-incendios-forestales-en-feria-sago-fisur-2026",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Campaña de reciclaje permitió recuperar 4,6 toneladas de neumáticos abandonados en la ribera del río en Rengo",
-      "url": "https://mma.gob.cl/campana-de-reciclaje-permitio-recuperar-46-toneladas-de-neumaticos-abandonados-en-la-ribera-del-rio-en-rengo/",
-      "fecha": "2026-11-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Refuerzan llamado a la prevención y al cuidado ambiental ante altas temperaturas en Ñuble",
-      "url": "https://mma.gob.cl/refuerzan-llamado-a-la-prevencion-y-al-cuidado-ambiental-ante-altas-temperaturas-en-nuble/",
-      "fecha": "2026-11-30",
+      "titular": "Anuncian lista de pre-seleccionados al programa de recambio de calefactores en Concón, Quintero y Puchuncavi",
+      "url": "https://mma.gob.cl/anuncian-lista-de-pre-seleccionados-al-programa-de-recambio-de-calefactores-en-concon-quintero-y-puchuncavi/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "La Tercera",
-      "titular": "Fisco derrota a productora de boro: Tribunal ambiental sentencia a Quiborax a restaurar daños causados en el salar de Surire",
-      "url": "https://www.latercera.com/pulso/noticia/fisco-derrota-a-productora-de-boro-tribunal-ambiental-sentencia-a-quiborax-a-restaurar-danos-causados-en-el-salar-de-surire/",
-      "fecha": "2026-11-30",
+      "titular": "Lo acusaremos; ya veremos por qué",
+      "url": "https://www.latercera.com/opinion/noticia/lo-acusaremos-ya-veremos-por-que/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Diario Financiero",
-      "titular": "Tribunal Ambiental condena a Quiborax por daño ambiental en Salar de Surire, pero permite continuidad operacional con restricciones",
-      "url": "https://www.df.cl/empresas/mineria/tribunal-ambiental-condena-a-quiborax-por-dano-ambiental-en-salar-de",
-      "fecha": "2026-11-30",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
+      "fuente": "Diario Constitucional",
+      "titular": "Corte Suprema declara nulo despido por impago de cotizaciones del seguro de cesantía durante licencia médica",
+      "url": "https://www.diarioconstitucional.cl/laboral/corte-suprema-declara-nulo-despido-por-impago-de-cotizaciones-del-seguro-de-cesantia-durante",
+      "fecha": "2026-12-01",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Portal Minero",
-      "titular": "SMA lanza en Chile nueva solución híbrida que integra generación solar y almacenamiento para fortalecer la estabilidad de la red",
-      "url": "https://www.portalminero.com/sma-lanza-en-chile-nueva-solucion-hibrida-que-integra-generacion-solar-y-almacenamiento-para-fortalecer-la-estabilidad-de-la-red",
-      "fecha": "2026-11-29",
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Comité de Ministros ratifica RCA de proyecto minero",
+      "url": "https://www.mch.cl/comite-de-ministros-ratifica-rca-de-proyecto-minero/",
+      "fecha": "2026-12-01",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Revista Electricidad e Industria",
+      "titular": "Reporte mensual ERNC de la CNE: Energías renovables alcanzan el 54% de la capacidad instalada",
+      "url": "https://www.revistaei.cl/reporte-mensual-ernc-de-la-cne-energias-renovables-alcanzan-el-54-de-la-capacidad-instalada/",
+      "fecha": "2026-12-01",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Nueva Minería",
+      "titular": "Primer Tribunal Ambiental condena a Quiborax por daño ambiental en Salar de Surire y ordena medidas de reparación",
+      "url": "https://www.nuevamineria.com/revista/primer-tribunal-ambiental-condena-a-quiborax-por-dano-ambiental-en-salar-de-surire-y-ordena-medidas-de-reparacion/",
+      "fecha": "2026-12-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
