@@ -1,92 +1,162 @@
 {
-  "fecha_generacion": "2026-12-02T05:44:12.414465-03:00",
-  "total_alertas": 7,
+  "fecha_generacion": "2026-12-03T10:16:41.887010-03:00",
+  "total_alertas": 13,
   "alertas": [
     {
-      "fuente": "EFE Verde",
-      "titular": "¿Cómo será el invierno meteorológico? La Aemet prevé que sea más cálido en toda España y con más lluvias en el noroeste",
-      "url": "https://efeverde.com/invierno-meteorologico/",
-      "fecha": "2026-12-01",
+      "fuente": "País Circular",
+      "titular": "SMA dicta medidas urgentes a Anglo American por descargas en afluente del río Mapocho y cita a declarar a representantes de la empresa",
+      "url": "https://www.paiscircular.cl/agua/sma-dicta-medidas-urgentes-a-anglo-american-por-descargas-en-afluente-del-rio-mapocho-y-cita-a-declarar-a-representantes-de-la-empresa/",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Madrid.- El invierno meteorológico, que ha comenzado este martes y se prolongará hasta el 28 de febrero de 2027, tiene una alta probabilidad de ser más cálido de lo normal en toda España, con un 70 % de probabilidad de temperaturas por encima de lo h",
+      "extracto": "Tres ejecutivos de la compañía deberán declarar hoy, jueves 3 de diciembre, ante la Superintendencia del Medio Ambiente para determinar si cumplieron con las obligaciones ambientales exigibles. La autoridad ordenó a la minera reducir de inmediato las",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Codex Verde",
+      "titular": "Contingencia en Los Bronces: SMA ordena reducir descargas al río San Francisco y cita a tres ejecutivos",
+      "url": "https://codexverde.cl/contingencia-en-los-bronces-sma-ordena-reducir-descargas-al-rio-san-francisco-y-cita-a-tres-ejecutivos/",
+      "fecha": "2026-12-03",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La contingencia en Los Bronces motivó a la Superintendencia del Medio Ambiente (SMA) a ordenar medidas urgentes y transitorias para reducir las descargas de la faena al río San Francisco, afluente del Mapocho. La autoridad también citó a declarar a t",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi que fue parada por judicialización",
+      "url": "https://www.df.cl/empresas/mineria/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi-que",
+      "fecha": "2026-12-03",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
       "keywords_detectadas": [
         "SEA"
       ]
     },
     {
-      "fuente": "Terram",
-      "titular": "[Diario Constitucional] Tribunal Ambiental condena a Quiborax a reparar el daño ambiental causado en el salar de Surire",
-      "url": "https://www.terram.cl/diario-constitucional-tribunal-ambiental-condena-a-quiborax-a-reparar-el-dano-ambiental-causado-en-el-salar-de-surire/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El tribunal estableció que las actividades extractivas de la empresa provocaron alteraciones significativas en el ecosistema del salar y ordenó diversas medidas de restauración y protección ambiental. Asimismo, autorizó la continuidad de las operacio",
+      "fuente": "Reporte Minero",
+      "titular": "SEA ratifica aprobación ambiental de planta desaladora de Collahuasi",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/sea-ratifica-aprobacion-ambiental-desaladora-collahuasi",
+      "fecha": "2026-12-03",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
       "keywords_detectadas": [
-        "Tribunal Ambiental",
-        "daño ambiental"
+        "SEA"
       ]
     },
     {
-      "fuente": "1er Tribunal Ambiental",
-      "titular": "Primer Tribunal Ambiental condena a Quiborax a reparar daño ambiental en el Salar de Surire y ordena cese definitivo de actividad minera en el Monumento Natural",
-      "url": "https://1ta.cl/primer-tribunal-ambiental-condena-a-quiborax-a-reparar-dano-ambiental-en-el-salar-de-surire-y-ordena-cese-definitivo-de-actividad-minera-en-el-monumento-natural/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-condena-a-quiborax-a-reparar-dano-ambiental-en-el-salar-de-surire-y-ordena-cese-definitivo-de-actividad-minera-en-el-monumento-natural",
-      "fecha": "2026-12-01",
+      "fuente": "REDIMIN",
+      "titular": "SEA publica proyectos ingresados vía DIA: la opción que aún tienen las comunidades",
+      "url": "https://www.redimin.cl/sea-publica-proyectos-ingresados-via-dia-la-opcion-que-aun-tienen-las-comunidades",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El Primer Tribunal Ambiental acogió la demanda de reparación por daño ambiental presentada por el Consejo de Defensa del Estado (CDE) en contra de Quiborax S.A., al determinar que la operación de la faena minera “Mina Surire” ocasionó daños significa",
+      "extracto": "El listado difundido en diciembre da cuenta de nuevas evaluaciones ambientales y activa un mecanismo ciudadano sujeto a requisitos y plazos.",
       "keywords_detectadas": [
-        "Tribunal Ambiental",
-        "daño ambiental"
+        "SEA",
+        "DIA"
+      ]
+    },
+    {
+      "fuente": "Nueva Minería",
+      "titular": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi",
+      "url": "https://www.nuevamineria.com/revista/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi/",
+      "fecha": "2026-12-03",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Con la resolución favorable del Servicio de Evaluación Ambiental, la compañía recupera íntegramente la autorización ambiental para operar su planta desaladora, que presenta un avance de obras superior al 95%. Con esta decisión, el proyecto recibe por",
+      "keywords_detectadas": [
+        "SEA"
       ]
     },
     {
       "fuente": "3er Tribunal Ambiental",
-      "titular": "Transmisión audiencia causa R-37-2026 «Australis Mar S.A con Superintendencia del Medio Ambiente»",
-      "url": "https://3ta.cl/noticias/transmision-audiencia-causa-r-37-2026-australis-mar-s-a-con-superintendencia-del-medio-ambiente/",
-      "fecha": "2026-12-01",
+      "titular": "Admítase a trámite «Celulosa Arauco y Constitución S.A con Superintendencia del Medio Ambiente». Rol: R-60-2026",
+      "url": "https://3ta.cl/avisos-sgc/admitase-a-tramite-celulosa-arauco-y-constitucion-s-a-con-superintendencia-del-medio-ambiente-rol-r-60-2026/",
+      "fecha": "2026-12-02",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El Tercer Tribunal Ambiental pone a su disposición la transmisión de la audiencia de alegatos, modalidad híbrida, de la causa R-37-2026 «Australis Mar S.A con Superintendencia del Medio Ambiente», el miércoles 2 de diciembre, a las 9.00 hrs. Más ante",
+      "extracto": "Con fecha 02 de diciembre de 2026, admítase a trámite la Reclamación identificada como Celulosa Arauco y Constitución S.A con Superintendencia del Medio Ambiente. (Rol R-60-2026). Acceda al expediente electrónico de la causa en el siguiente link: Enl",
       "keywords_detectadas": [
         "Superintendencia del Medio Ambiente"
       ]
     },
     {
-      "fuente": "Diario Constitucional",
-      "titular": "Corte Suprema declara nulo despido por impago de cotizaciones del seguro de cesantía durante licencia médica",
-      "url": "https://www.diarioconstitucional.cl/laboral/corte-suprema-declara-nulo-despido-por-impago-de-cotizaciones-del-seguro-de-cesantia-durante",
-      "fecha": "2026-12-01",
+      "fuente": "SMA",
+      "titular": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces y cita a declarar a representantes de la empresa",
+      "url": "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/",
+      "fecha": "2026-12-02",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El máximo tribunal reafirmó que los aportes del empleador al seguro de cesantía tienen carácter previsional y deben pagarse incluso durante los períodos de incapacidad laboral. Su incumplimiento hace procedente la nulidad del despido, sin que sea nec",
+      "extracto": "La Superintendencia ordenó reducir de inmediato las descargas hacia el río San Francisco y analizar a diario la calidad de las aguas. Tres ejecutivos de la compañía deberán declarar este jueves 3 de diciembre ante la autoridad. La Superintendencia de",
       "keywords_detectadas": [
-        "Corte Suprema"
+        "SMA"
       ]
     },
     {
-      "fuente": "Minería Chilena (MCH)",
-      "titular": "Comité de Ministros ratifica RCA de proyecto minero",
-      "url": "https://www.mch.cl/comite-de-ministros-ratifica-rca-de-proyecto-minero/",
-      "fecha": "2026-12-01",
+      "fuente": "La Tercera",
+      "titular": "SMA ordena a Anglo American reducir descargas en Río Mapocho y cita a declarar ejecutivos",
+      "url": "https://www.latercera.com/pulso/noticia/sma-ordena-a-anglo-american-reducir-descargas-en-rio-mapocho-y-cita-a-declarar-ejecutivos/",
+      "fecha": "2026-12-02",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "En la reunión se decidió rechazar todas las reclamaciones. La entrada Comité de Ministros ratifica RCA de proyecto minero se publicó primero en Mch .",
+      "extracto": "El superintendente de la SMA, Emanuel Ibarra, dijo que \"Anglo American deberá tomar todas las medidas operativas para que dicha descarga sea solo la última opción aplicable, según lo establece su autorización ambiental”. En una visita a la planta de ",
       "keywords_detectadas": [
-        "RCA"
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "SMA ordena medidas urgentes a Anglo American por descargas de Los Bronces al río San Francisco",
+      "url": "https://www.diarioconstitucional.cl/ambiental/sma-ordena-medidas-urgentes-a-anglo-american-por-descargas-de-los-bronces-al-rio-san-francisco",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La autoridad ambiental instruyó reducir de inmediato las descargas y monitorear diariamente la calidad de las aguas, ante el riesgo de una eventual afectación del suministro de agua potable. Además, citó a declarar a tres ejecutivos de la compañía pa",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Portal Minero",
+      "titular": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces",
+      "url": "https://www.portalminero.com/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La Superintendencia ordenó reducir de inmediato las descargas hacia el río San Francisco y analizar a diario la calidad de las aguas.",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Portal Minero",
+      "titular": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi",
+      "url": "https://www.portalminero.com/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Con la resolución favorable del Servicio de Evaluación Ambiental, la compañía recupera íntegramente la autorización ambiental para operar su planta desaladora, que presenta un avance de obras superior al 95%. Con esta decisión, el proyecto recibe por",
+      "keywords_detectadas": [
+        "SEA"
       ]
     },
     {
       "fuente": "Nueva Minería",
-      "titular": "Primer Tribunal Ambiental condena a Quiborax por daño ambiental en Salar de Surire y ordena medidas de reparación",
-      "url": "https://www.nuevamineria.com/revista/primer-tribunal-ambiental-condena-a-quiborax-por-dano-ambiental-en-salar-de-surire-y-ordena-medidas-de-reparacion/",
-      "fecha": "2026-12-01",
+      "titular": "SMA ordena reducir de inmediato las descargas de Los Bronces y cita a declarar a tres ejecutivos de Anglo American",
+      "url": "https://www.nuevamineria.com/revista/sma-ordena-reducir-de-inmediato-las-descargas-de-los-bronces-y-cita-a-declarar-a-tres-ejecutivos-de-anglo-american/",
+      "fecha": "2026-12-02",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La sentencia acogió la demanda presentada por el Consejo de Defensa del Estado y prohibió definitivamente nuevas extracciones dentro del Monumento Natural Salar de Surire. La compañía podrá mantener actividades fuera del área protegida, sujetas a res",
+      "extracto": "La autoridad constató una descarga de solución tratada de unos 150 litros por segundo al río San Francisco, afluente del Mapocho. La minera deberá redirigir parte del flujo hacia instalaciones de la propia faena y monitorear a diario la calidad del a",
       "keywords_detectadas": [
-        "Tribunal Ambiental",
-        "daño ambiental"
+        "SMA"
       ]
     }
   ]

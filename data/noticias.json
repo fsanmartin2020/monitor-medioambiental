@@ -1,253 +1,365 @@
 {
-  "fecha_actualizacion": "2026-12-02T05:44:12.399289-03:00",
-  "total": 31,
+  "fecha_actualizacion": "2026-12-03T10:16:41.874827-03:00",
+  "total": 45,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "EFE Verde",
-      "titular": "Una culebra devorando un murciélago: una de las muchas insólitas imágenes de una exitosa serie documental sobre la fauna ibérica",
-      "url": "https://efeverde.com/dos-hermanos-triunfan-con-un-documental-sobre-la-biodiversidad-iberica/",
-      "fecha": "2026-12-02",
+      "fuente": "País Circular",
+      "titular": "SMA dicta medidas urgentes a Anglo American por descargas en afluente del río Mapocho y cita a declarar a representantes de la empresa",
+      "url": "https://www.paiscircular.cl/agua/sma-dicta-medidas-urgentes-a-anglo-american-por-descargas-en-afluente-del-rio-mapocho-y-cita-a-declarar-a-representantes-de-la-empresa/",
+      "fecha": "2026-12-03",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Chile Desarrollo Sustentable",
+      "titular": "Ministerio del Medio Ambiente entregó certificación de Oficina Verde a 30 instituciones públicas y privadas",
+      "url": "https://www.chiledesarrollosustentable.cl/ministerio-del-medio-ambiente-entrego-certificacion-de-oficina-verde-a-30-instituciones-publicas-y-privadas/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-del-medio-ambiente-entrego-certificacion-de-oficina-verde-a-30-instituciones-publicas-y-privadas",
+      "fecha": "2026-12-03",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Codex Verde",
+      "titular": "Contingencia en Los Bronces: SMA ordena reducir descargas al río San Francisco y cita a tres ejecutivos",
+      "url": "https://codexverde.cl/contingencia-en-los-bronces-sma-ordena-reducir-descargas-al-rio-san-francisco-y-cita-a-tres-ejecutivos/",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "La fotógrafa mexicana Mittermeier, premio Campeones de la Tierra de la ONU por su apoyo a la conservación marina",
-      "url": "https://efeverde.com/la-fotografa-mexicana-mittermeier-premio-campeones-de-la-tierra-de-la-onu-por-su-apoyo-a-la-conservacion-marina/",
-      "fecha": "2026-12-02",
+      "titular": "La OMM alerta que El Niño, ligado a altas temperaturas, continuará al menos hasta marzo de 2027",
+      "url": "https://efeverde.com/omm-el-nino/",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Científicos piden cautela ante el declive de los rorcuales y cachalotes y las ONG reclaman más protección",
-      "url": "https://efeverde.com/cientificos-piden-cautela-ante-el-declive-de-los-rorcuales-y-cachalotes-y-las-ong-reclaman-mas-proteccion/",
-      "fecha": "2026-12-02",
+      "titular": "El almacenamiento energético y la competitividad industrial. Por Lluís Prats (Vector Energy)",
+      "url": "https://efeverde.com/el-almacenamiento-energetico-y-la-competitividad-industrial-por-lluis-prats-vector-energy/",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Así se prepara Cataluña para convivir con el lobo y asegurar la conservación de la especie",
-      "url": "https://efeverde.com/asi-se-prepara-cataluna-para-convivir-con-el-lobo-y-asegurar-la-conservacion-de-la-especie/",
-      "fecha": "2026-12-02",
+      "titular": "Expansión de centros de datos en la UE puede afectar seguridad energética, según ONG",
+      "url": "https://efeverde.com/expansion-de-centros-de-datos-en-la-ue-puede-afectar-seguridad-energetica-segun-ong/",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "La Segunda",
-      "titular": "Presidente de Puerto Valparaíso detalla la ampliación que casi duplicará su capacidad de carga",
-      "url": "https://www.lasegunda.com/Noticias/Economia/2026/12/1117215/puerto-de-valparaiso",
-      "fecha": "2026-12-02",
+      "fuente": "EFE Verde",
+      "titular": "El arrecife mesoamericano perdió en dos años casi la mitad de su coral vivo, según informe",
+      "url": "https://efeverde.com/el-arrecife-mesoamericano-perdio-en-dos-anos-casi-la-mitad-de-su-coral-vivo-segun-informe/",
+      "fecha": "2026-12-03",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "El Canal de Panamá reducirá el calado máximo tras el mes de noviembre más seco de su historia",
+      "url": "https://efeverde.com/el-canal-de-panama-reducira-el-calado-maximo-tras-el-mes-de-noviembre-mas-seco-de-su-historia/",
+      "fecha": "2026-12-03",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "El derribo parcial de Artikutza, una obra por y para la naturaleza",
+      "url": "https://efeverde.com/derribo-parcial-presa-artikutza/",
+      "fecha": "2026-12-03",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "CONAF y San Pedro de Atacama impulsarán la recuperación de áreas verdes con especies nativas",
+      "url": "https://www.conaf.cl/conaf-y-san-pedro-de-atacama-impulsaran-la-recuperacion-de-areas-verdes-con-especies-nativas/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-y-san-pedro-de-atacama-impulsaran-la-recuperacion-de-areas-verdes-con-especies-nativas",
+      "fecha": "2026-12-03",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi que fue parada por judicialización",
+      "url": "https://www.df.cl/empresas/mineria/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi-que",
+      "fecha": "2026-12-03",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags"
     },
     {
-      "fuente": "País Circular",
-      "titular": "84% de los ejecutivos considera que ESG es clave para la reputación empresarial, pero persisten brechas en su gestión",
-      "url": "https://www.paiscircular.cl/empresa-e-innovacion/84-de-los-ejecutivos-considera-que-esg-es-clave-para-la-reputacion-empresarial-pero-persisten-brechas-en-su-gestion/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "País Circular",
-      "titular": "Emanuel Ibarra, Superintendente del Medio Ambiente: “Siempre se puede avanzar en energías renovables, pero con prevención y fiscalización”",
-      "url": "https://www.paiscircular.cl/transicion-energetica/emanuel-ibarra-superintendente-del-medio-ambiente-siempre-se-puede-avanzar-en-energias-renovables-pero-con-prevencion-y-fiscalizacion/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CR2 - Centro de Ciencia del Clima",
-      "titular": "¿Vamos como avión? El riesgo de avanzar a ciegas ante un clima cambiante (El País)",
-      "url": "https://www.cr2.cl/vamos-como-avion-el-riesgo-de-avanzar-a-ciegas-ante-un-clima-cambiante-el-pais/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "El seguimiento de las orcas en Cádiz descubre nuevas crías y lesiones de origen humano",
-      "url": "https://efeverde.com/seguimiento-orcas-cadiz/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "Uraclio, el único lince de la Comunidad de Madrid, muere ahogado en una balsa de agua",
-      "url": "https://efeverde.com/uraclio-unico-lince-de-comunidad-de-madrid-muere-ahogado/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "El retorno con depósito de España será «uno de los mayores de Europa», dice un experto",
-      "url": "https://efeverde.com/retorno-con-deposito-de-espana/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "¿Cómo será el invierno meteorológico? La Aemet prevé que sea más cálido en toda España y con más lluvias en el noroeste",
-      "url": "https://efeverde.com/invierno-meteorologico/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "Más de 4.000 especies animales soportarán temperaturas récord debido a El Niño, según un estudio",
-      "url": "https://efeverde.com/especies-animales-temperaturas-record-el-nino/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "El Parque Nacional de Cabañeros alcanza las 332 parejas de buitre negro, con 252 pollos",
-      "url": "https://efeverde.com/el-parque-nacional-de-cabaneros-alcanza-las-332-parejas-de-buitre-negro-con-252-pollos/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "Sudáfrica replanta cinco baobabs centenarios tras rescatarlos de la exportación ilegal",
-      "url": "https://efeverde.com/sudafrica-replanta-cinco-baobabs-centenarios-tras-rescatarlos-de-la-exportacion-ilegal/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[Diario Constitucional] Tribunal Ambiental condena a Quiborax a reparar el daño ambiental causado en el salar de Surire",
-      "url": "https://www.terram.cl/diario-constitucional-tribunal-ambiental-condena-a-quiborax-a-reparar-el-dano-ambiental-causado-en-el-salar-de-surire/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[El Desconcierto] Luz verde a tierras raras en Penco: Comité de Ministros ratifica permiso ambiental y desestima reparo de comunidades",
-      "url": "https://www.terram.cl/el-desconcierto-luz-verde-a-tierras-raras-en-penco-comite-de-ministros-ratifica-permiso-ambiental-y-desestima-reparo-de-comunidades/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[G5 Noticias] Alcalde de Quintero llama a Aguas Pacífico a responder por «ocupación de bienes públicos» conforme a ordenanza municipal: empresa asegura que «no hay actualmente un derecho municipal pendiente de pago por este concepto»",
-      "url": "https://www.terram.cl/g5-noticias-alcalde-de-quintero-llama-a-aguas-pacifico-a-responder-por-ocupacion-de-bienes-publicos-conforme-a-ordenanza-municipal-empresa-asegura-que-no-hay-actualmente-un-derech/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[BiobioChile] Estudio identifica tiburones amenazados vendidos como albacora desde Arica hasta Puerto Montt",
-      "url": "https://www.terram.cl/biobiochile-estudio-identifica-tiburones-amenazados-vendidos-como-albacora-desde-arica-hasta-puerto-montt/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[InduAmbiente] Santiago es la primera región de Chile con planes para cuidar el agua en todas las comunas",
-      "url": "https://www.terram.cl/induambiente-santiago-es-la-primera-region-de-chile-con-planes-para-cuidar-el-agua-en-todas-las-comunas/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[Cooperativa Ciencia] Revelan el extinto pasado glaciar de una quebrada cordillerana de Cabildo",
-      "url": "https://www.terram.cl/cooperativa-ciencia-revelan-el-extinto-pasado-glaciar-de-una-quebrada-cordillerana-de-cabildo/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "1er Tribunal Ambiental",
-      "titular": "Primer Tribunal Ambiental condena a Quiborax a reparar daño ambiental en el Salar de Surire y ordena cese definitivo de actividad minera en el Monumento Natural",
-      "url": "https://1ta.cl/primer-tribunal-ambiental-condena-a-quiborax-a-reparar-dano-ambiental-en-el-salar-de-surire-y-ordena-cese-definitivo-de-actividad-minera-en-el-monumento-natural/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-condena-a-quiborax-a-reparar-dano-ambiental-en-el-salar-de-surire-y-ordena-cese-definitivo-de-actividad-minera-en-el-monumento-natural",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "3er Tribunal Ambiental",
-      "titular": "Transmisión audiencia causa R-37-2026 «Australis Mar S.A con Superintendencia del Medio Ambiente»",
-      "url": "https://3ta.cl/noticias/transmision-audiencia-causa-r-37-2026-australis-mar-s-a-con-superintendencia-del-medio-ambiente/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "CONAF desarrolla trabajos preventivos de incendios forestales en coordinación con Municipio de Curanilahue",
-      "url": "https://www.conaf.cl/conaf-desarrolla-trabajos-preventivos-de-incendios-forestales-en-coordinacion-con-municipio-de-curanilahue/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-desarrolla-trabajos-preventivos-de-incendios-forestales-en-coordinacion-con-municipio-de-curanilahue",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "Osorno: CONAF Los Lagos promueve la prevención de incendios forestales en feria Sago Fisur 2026",
-      "url": "https://www.conaf.cl/osorno-conaf-los-lagos-promueve-la-prevencion-de-incendios-forestales-en-feria-sago-fisur-2026/?utm_source=rss&utm_medium=rss&utm_campaign=osorno-conaf-los-lagos-promueve-la-prevencion-de-incendios-forestales-en-feria-sago-fisur-2026",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Anuncian lista de pre-seleccionados al programa de recambio de calefactores en Concón, Quintero y Puchuncavi",
-      "url": "https://mma.gob.cl/anuncian-lista-de-pre-seleccionados-al-programa-de-recambio-de-calefactores-en-concon-quintero-y-puchuncavi/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Lo acusaremos; ya veremos por qué",
-      "url": "https://www.latercera.com/opinion/noticia/lo-acusaremos-ya-veremos-por-que/",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Corte Suprema declara nulo despido por impago de cotizaciones del seguro de cesantía durante licencia médica",
-      "url": "https://www.diarioconstitucional.cl/laboral/corte-suprema-declara-nulo-despido-por-impago-de-cotizaciones-del-seguro-de-cesantia-durante",
-      "fecha": "2026-12-01",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
       "fuente": "Minería Chilena (MCH)",
-      "titular": "Comité de Ministros ratifica RCA de proyecto minero",
-      "url": "https://www.mch.cl/comite-de-ministros-ratifica-rca-de-proyecto-minero/",
-      "fecha": "2026-12-01",
+      "titular": "Collahuasi recibe luz verde para avanzar con su planta desaladora",
+      "url": "https://www.mch.cl/collahuasi-recibe-luz-verde-para-avanzar-con-su-planta-desaladora/",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "Reporte mensual ERNC de la CNE: Energías renovables alcanzan el 54% de la capacidad instalada",
-      "url": "https://www.revistaei.cl/reporte-mensual-ernc-de-la-cne-energias-renovables-alcanzan-el-54-de-la-capacidad-instalada/",
-      "fecha": "2026-12-01",
+      "fuente": "Reporte Minero",
+      "titular": "SEA ratifica aprobación ambiental de planta desaladora de Collahuasi",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/sea-ratifica-aprobacion-ambiental-desaladora-collahuasi",
+      "fecha": "2026-12-03",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "SEA publica proyectos ingresados vía DIA: la opción que aún tienen las comunidades",
+      "url": "https://www.redimin.cl/sea-publica-proyectos-ingresados-via-dia-la-opcion-que-aun-tienen-las-comunidades",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Nueva Minería",
-      "titular": "Primer Tribunal Ambiental condena a Quiborax por daño ambiental en Salar de Surire y ordena medidas de reparación",
-      "url": "https://www.nuevamineria.com/revista/primer-tribunal-ambiental-condena-a-quiborax-por-dano-ambiental-en-salar-de-surire-y-ordena-medidas-de-reparacion/",
-      "fecha": "2026-12-01",
+      "titular": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi",
+      "url": "https://www.nuevamineria.com/revista/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi/",
+      "fecha": "2026-12-03",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "Seguridad hídrica en Chile: el balance de una década construyendo acuerdos e impulsando soluciones",
+      "url": "https://www.paiscircular.cl/agua/seguridad-hidrica-en-chile-el-balance-de-una-decada-construyendo-acuerdos-e-impulsando-soluciones/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Chile Desarrollo Sustentable",
+      "titular": "COP31: Acuerdos frágiles para una crisis climática global",
+      "url": "https://www.chiledesarrollosustentable.cl/cop31-acuerdos-fragiles-para-una-crisis-climatica-global/?utm_source=rss&utm_medium=rss&utm_campaign=cop31-acuerdos-fragiles-para-una-crisis-climatica-global",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Chile Desarrollo Sustentable",
+      "titular": "Gobierno, GORE y Municipios acuerdan hoja de ruta para la gestión de residuos en Magallanes y proyectan puesta en marcha de relleno de Natales para 2027",
+      "url": "https://www.chiledesarrollosustentable.cl/gobierno-gore-y-municipios-acuerdan-hoja-de-ruta-para-la-gestion-de-residuos-en-magallanes-y-proyectan-puesta-en-marcha-de-relleno-de-natales-para-2027/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-gore-y-municipios-acuerdan-hoja-de-ruta-para-la-gestion-de-residuos-en-magallanes-y-proyectan-puesta-en-marcha-de-relleno-de-natales-para-2027",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Codex Verde",
+      "titular": "COP31: acuerdos frágiles para una crisis climática global",
+      "url": "https://codexverde.cl/cop31-acuerdos-fragiles-para-una-crisis-climatica-global/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Codex Verde",
+      "titular": "Economía circular y empleos verdes: seminario de Codexverde e INACAP abordó los desafíos laborales de una industria en transformación",
+      "url": "https://codexverde.cl/economia-circular-y-empleos-verdes-seminario-de-codexverde-e-inacap-abordo-los-desafios-laborales-de-una-industria-en-transformacion/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CR2 - Centro de Ciencia del Clima",
+      "titular": "La ciencia climática que Chile debe sostener (El País)",
+      "url": "https://www.cr2.cl/la-ciencia-climatica-que-chile-debe-sostener-el-pais/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CR2 - Centro de Ciencia del Clima",
+      "titular": "Ciencia y territorio: encuentro en Coyhaique abordó los desafíos de Chile frente a los eventos climáticos  extremos",
+      "url": "https://www.cr2.cl/ciencia-y-territorio-encuentro-en-coyhaique-abordo-los-desafios-de-chile-frente-a-los-eventos-climaticos-extremos/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Biodiversidad, CONAMA e infraestructuras ambientales en Mangas Verdes 508",
+      "url": "https://efeverde.com/biodiversidad-infraestructuras-ambientales-mangas-verdes-508/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "La temperatura media global de la Tierra en noviembre supera por primera vez en más de 2ºC el nivel preindustrial",
+      "url": "https://efeverde.com/temperatura-media-global-tierra/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[El Desconcierto] Alertan por decreto que permite talar bosque nativo en bordes de río y laderas para construir proyectos",
+      "url": "https://www.terram.cl/el-desconcierto-alertan-por-decreto-que-permite-talar-bosque-nativo-en-bordes-de-rio-y-laderas-para-construir-proyectos/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[BiobioChile] Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces",
+      "url": "https://www.terram.cl/biobiochile-aguas-andinas-paraliza-6-plantas-de-produccion-de-agua-potable-ante-problemas-en-minera-los-bronces/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[CIPER] Chats revelan que Donoso y Hermosilla asesoraron a Piñera por Dominga mientras de Presidencia les pasaban sobres con efectivo",
+      "url": "https://www.terram.cl/ciper-chats-revelan-que-donoso-y-hermosilla-asesoraron-a-pinera-por-dominga-mientras-de-presidencia-les-pasaban-sobres-con-efectivo/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[Ladera Sur] Sobreextracción en el Salar de Atacama: se encienden las alarmas respecto a las nuevas tecnologías en la minería del litio",
+      "url": "https://www.terram.cl/ladera-sur-sobreextraccion-en-el-salar-de-atacama-se-encienden-las-alarmas-respecto-a-las-nuevas-tecnologias-en-la-mineria-del-litio/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[El Pincoyazo] Tres nuevos centros de datos pretenden levantarse en Puchuncaví, Maipú y Lampa",
+      "url": "https://www.terram.cl/el-pincoyazo-tres-nuevos-centros-de-datos-pretenden-levantarse-en-puchuncavi-maipu-y-lampa/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[InduAmbiente] RM: Plan busca triplicar las áreas verdes por habitante y habilitar más de 1.000 km de corredores verdes",
+      "url": "https://www.terram.cl/induambiente-rm-plan-busca-triplicar-las-areas-verdes-por-habitante-y-habilitar-mas-de-1-000-km-de-corredores-verdes/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "Admítase a trámite «Celulosa Arauco y Constitución S.A con Superintendencia del Medio Ambiente». Rol: R-60-2026",
+      "url": "https://3ta.cl/avisos-sgc/admitase-a-tramite-celulosa-arauco-y-constitucion-s-a-con-superintendencia-del-medio-ambiente-rol-r-60-2026/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "SERNAPESCA",
+      "titular": "Proceso de seleccion para la provision del cargo de tecnico de apoyo de la unidad de finanzas a contrata asimilado a grado 18 de la escala unica de sueldos para la direccion nacional valpar",
+      "url": "https://www.sernapesca.cl/trabaje-con-nosotros/proceso-de-seleccion-para-la-provision-del-cargo-de-tecnico-de-apoyo-de-la-unidad-de-finanzas-a-contrata-asimilado-a-grado-18-de-la-escala-unica-de-sueldos-para-la-direccion-nacional-valpar/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "sitemap"
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces y cita a declarar a representantes de la empresa",
+      "url": "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Ministerio del Medio Ambiente entregó certificación de Oficina Verde a 30 instituciones públicas y privadas",
+      "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-entrego-certificacion-de-oficina-verde-a-30-instituciones-publicas-y-privadas/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Agroecóloga de Navidad comparte su experiencia en importante congreso internacional",
+      "url": "https://mma.gob.cl/agroecologa-de-navidad-comparte-su-experiencia-en-importante-congreso-internacional/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Inauguran Huerto Sonoro Ancestral para fortalecer la educación ambiental y los saberes Aymara",
+      "url": "https://mma.gob.cl/inauguran-huerto-sonoro-ancestral-para-fortalecer-la-educacion-ambiental-y-los-saberes-aymara/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Cerca de 200 visitantes participaron en Feria de Ciencia y Medio Ambiente del Jardín Infantil Futuro Austral",
+      "url": "https://mma.gob.cl/cerca-de-200-visitantes-participaron-en-feria-de-ciencia-y-medio-ambiente-del-jardin-infantil-futuro-austral/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Regulación de olores fortalece la gestión ambiental del sector pesquero y entrega herramientas para mejorar la calidad de vida de las comunidades",
+      "url": "https://mma.gob.cl/regulacion-de-olores-fortalece-la-gestion-ambiental-del-sector-pesquero-y-entrega-herramientas-para-mejorar-la-calidad-de-vida-de-las-comunidades/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Chile actualiza los costos de la inacción climática para orientar sus decisiones de adaptación",
+      "url": "https://mma.gob.cl/chile-actualiza-los-costos-de-la-inaccion-climatica-para-orientar-sus-decisiones-de-adaptacion/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "SMA ordena a Anglo American reducir descargas en Río Mapocho y cita a declarar ejecutivos",
+      "url": "https://www.latercera.com/pulso/noticia/sma-ordena-a-anglo-american-reducir-descargas-en-rio-mapocho-y-cita-a-declarar-ejecutivos/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Autoridad ambiental respalda proyecto de cierre de Pascua Lama, previo a votación clave",
+      "url": "https://www.latercera.com/pulso/noticia/autoridad-ambiental-respalda-proyecto-de-cierre-de-pascua-lama-previo-a-votacion-clave/",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "SMA ordena medidas urgentes a Anglo American por descargas de Los Bronces al río San Francisco",
+      "url": "https://www.diarioconstitucional.cl/ambiental/sma-ordena-medidas-urgentes-a-anglo-american-por-descargas-de-los-bronces-al-rio-san-francisco",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Portal Minero",
+      "titular": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces",
+      "url": "https://www.portalminero.com/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Portal Minero",
+      "titular": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi",
+      "url": "https://www.portalminero.com/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi",
+      "fecha": "2026-12-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Nueva Minería",
+      "titular": "SMA ordena reducir de inmediato las descargas de Los Bronces y cita a declarar a tres ejecutivos de Anglo American",
+      "url": "https://www.nuevamineria.com/revista/sma-ordena-reducir-de-inmediato-las-descargas-de-los-bronces-y-cita-a-declarar-a-tres-ejecutivos-de-anglo-american/",
+      "fecha": "2026-12-02",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
