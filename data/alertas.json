@@ -1,36 +1,110 @@
 {
-  "fecha_generacion": "2026-12-03T10:16:41.887010-03:00",
-  "total_alertas": 13,
+  "fecha_generacion": "2026-12-04T16:47:13.873059-03:00",
+  "total_alertas": 19,
   "alertas": [
     {
-      "fuente": "País Circular",
-      "titular": "SMA dicta medidas urgentes a Anglo American por descargas en afluente del río Mapocho y cita a declarar a representantes de la empresa",
-      "url": "https://www.paiscircular.cl/agua/sma-dicta-medidas-urgentes-a-anglo-american-por-descargas-en-afluente-del-rio-mapocho-y-cita-a-declarar-a-representantes-de-la-empresa/",
-      "fecha": "2026-12-03",
+      "fuente": "Terram",
+      "titular": "[SMA] SMA formula cinco cargos contra Compañía Minera Cerro Colorado Ltda. por incumplimientos ambientales en fase de cierre en la Región de Tarapacá",
+      "url": "https://www.terram.cl/sma-sma-formula-cinco-cargos-contra-compania-minera-cerro-colorado-ltda-por-incumplimientos-ambientales-en-fase-de-cierre-en-la-region-de-tarapaca/",
+      "fecha": "2026-12-04",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Tres ejecutivos de la compañía deberán declarar hoy, jueves 3 de diciembre, ante la Superintendencia del Medio Ambiente para determinar si cumplieron con las obligaciones ambientales exigibles. La autoridad ordenó a la minera reducir de inmediato las",
+      "extracto": "El procedimiento sancionatorio se origina tras denuncias ciudadanas y fiscalizaciones realizadas junto a Sernageomin, el Consejo de Monumentos Nacionales y la Dirección General de Aguas. Empresa arriesga multas de hasta 21.000 Unidades Tributarias An",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
-      "fuente": "Codex Verde",
-      "titular": "Contingencia en Los Bronces: SMA ordena reducir descargas al río San Francisco y cita a tres ejecutivos",
-      "url": "https://codexverde.cl/contingencia-en-los-bronces-sma-ordena-reducir-descargas-al-rio-san-francisco-y-cita-a-tres-ejecutivos/",
-      "fecha": "2026-12-03",
+      "fuente": "Terram",
+      "titular": "[The Clinic] SEA ratifica aprobación ambiental a desaladora de Collahuasi, que había sido impugnada por el Tribunal Ambiental",
+      "url": "https://www.terram.cl/the-clinic-sea-ratifica-aprobacion-ambiental-a-desaladora-de-collahuasi-que-habia-sido-impugnada-por-el-tribunal-ambiental/",
+      "fecha": "2026-12-04",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La contingencia en Los Bronces motivó a la Superintendencia del Medio Ambiente (SMA) a ordenar medidas urgentes y transitorias para reducir las descargas de la faena al río San Francisco, afluente del Mapocho. La autoridad también citó a declarar a t",
+      "extracto": "La resolución favorable permite a la minera recuperar íntegramente la autorización para operar la instalación, cuyas obras estuvieron detenidas por más de seis meses. Se proyecta que inicie sus operaciones durante el primer semestre de 2027. Fuente: ",
+      "keywords_detectadas": [
+        "SEA",
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[EMOL] SMA formula cinco cargos contra minera de BHP: Arriesga multas por hasta US$18 millones",
+      "url": "https://www.terram.cl/emol-sma-formula-cinco-cargos-contra-minera-de-bhp-arriesga-multas-por-hasta-us18-millones/",
+      "fecha": "2026-12-04",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El regulador afirmó que cuatro de las infracciones son graves y una es leve. Fuente: EMOL, 3 de diciembre de 2026.",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
-      "fuente": "Diario Financiero",
-      "titular": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi que fue parada por judicialización",
-      "url": "https://www.df.cl/empresas/mineria/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi-que",
-      "fecha": "2026-12-03",
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "Primer Tribunal Ambiental realiza jornadas de capacitación sobre acceso a la justicia ambiental en Arica e Iquique",
+      "url": "https://1ta.cl/primer-tribunal-ambiental-realiza-jornadas-de-capacitacion-sobre-acceso-a-la-justicia-ambiental-en-arica-e-iquique/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-realiza-jornadas-de-capacitacion-sobre-acceso-a-la-justicia-ambiental-en-arica-e-iquique",
+      "fecha": "2026-12-04",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Con el propósito de fortalecer el acceso a la justicia ambiental y acercar la labor jurisdiccional a las comunidades de la macrozona norte del país, el Primer Tribunal Ambiental, en... The post Primer Tribunal Ambiental realiza jornadas de capacitaci",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA requiere el ingreso al SEIA a dos planteles de engorda de ganado bovino en la Región del Maule",
+      "url": "https://portal.sma.gob.cl/index.php/sma-requiere-el-ingreso-al-seia-a-dos-planteles-de-engorda-de-ganado-bovino-en-la-region-del-maule/",
+      "fecha": "2026-12-04",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Las resoluciones ordenan someter a evaluación ambiental los proyectos “Plantel Bovino Fundo El Regocijo, San Rafael” y el “Plantel Sector Santa Rita” (Pelarco). En ambos casos se acreditó que los recintos cuentan con capacidad para mantener en confin",
+      "keywords_detectadas": [
+        "SMA",
+        "SEIA"
+      ]
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Comité Regional de Escazú realizó conversatorio sobre participación ciudadana y justicia ambiental en Biobío",
+      "url": "https://mma.gob.cl/comite-regional-de-escazu-realizo-conversatorio-sobre-participacion-ciudadana-y-justicia-ambiental-en-biobio/",
+      "fecha": "2026-12-04",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La actividad reunió a representantes del sector público, la sociedad civil y la academia, quienes reflexionaron sobre los avances y […]",
+      "keywords_detectadas": [
+        "Escazú"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
+      "url": "https://www.latercera.com/nacional/noticia/sma-advierte-el-racionamiento-del-agua-potable-es-un-escenario-posible-ante-prolongacion-de-contaminacion-del-rio-mapocho/",
+      "fecha": "2026-12-04",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La autoridad aseguró que actualmente el agua potable que llega a los hogares de la zona oriente cumple con los estándares de calidad. Sin embargo, advirtió que la continuidad de las descargas contaminantes podría afectar la disponibilidad del recurso",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Incumplimientos en fase de cierre  SMA formula cinco cargos contra Minera Cerro Colorado por incumplimientos ambientales en Tarapacá",
+      "url": "https://www.diarioconstitucional.cl/ambiental/incumplimientos-en-fase-de-cierre-sma-formula-cinco-cargos-contra-minera-cerro-colorado-por",
+      "fecha": "2026-12-04",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La Superintendencia detectó deficiencias en medidas de seguridad, obras hidráulicas, protección del patrimonio arqueológico y compromisos con comunidades. La empresa arriesga multas de hasta 21.000 UTA, equivalentes a US$17,8 millones.",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Pulso",
+      "titular": "\"No corresponde descalificar las instituciones ni poner en duda su gobernanza porque una decisión adoptada democráticamente no sea del agrado de una parte de sus integrantes\", dijo la CNC, que también criticó la forma en que salió la CCS del gremio.",
+      "url": "https://www.pulso.cl/pulso/noticia/cnc-agudiza-disputa-en-el-comercio-y-califica-de-desafortunados-los-motivos-que-utilizo-la-ccs-para-salir-del-gremio/",
+      "fecha": "2026-12-04",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
       "extracto": "",
@@ -39,122 +113,121 @@
       ]
     },
     {
-      "fuente": "Reporte Minero",
-      "titular": "SEA ratifica aprobación ambiental de planta desaladora de Collahuasi",
-      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/sea-ratifica-aprobacion-ambiental-desaladora-collahuasi",
-      "fecha": "2026-12-03",
-      "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos",
-      "extracto": "",
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Ingresa al SEIA planta para tratar y reutilizar las aguas servidas de Mejillones para la producción de amoníaco verde",
+      "url": "https://www.mch.cl/ingresa-al-seia-planta-para-tratar-y-reutilizar-las-aguas-servidas-de-mejillones-para-la-produccion-de-amoniaco-verde/",
+      "fecha": "2026-12-04",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Iniciativa, que surge del trabajo conjunto entre Aguas Antofagasta y MAE, permitirá cubrir una parte importante de los requerimientos hídricos de la primera etapa de Volta. La entrada Ingresa al SEIA planta para tratar y reutilizar las aguas servidas",
       "keywords_detectadas": [
-        "SEA"
+        "SEIA"
       ]
     },
     {
-      "fuente": "REDIMIN",
-      "titular": "SEA publica proyectos ingresados vía DIA: la opción que aún tienen las comunidades",
-      "url": "https://www.redimin.cl/sea-publica-proyectos-ingresados-via-dia-la-opcion-que-aun-tienen-las-comunidades",
-      "fecha": "2026-12-03",
+      "fuente": "Revista Electricidad e Industria",
+      "titular": "Ingresa al SEIA planta para tratar y reutilizar las aguas servidas de Mejillones para la producción de amoníaco verde",
+      "url": "https://www.revistaei.cl/ingresa-al-seia-planta-para-tratar-y-reutilizar-las-aguas-servidas-de-mejillones-para-la-produccion-de-amoniaco-verde/",
+      "fecha": "2026-12-04",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El listado difundido en diciembre da cuenta de nuevas evaluaciones ambientales y activa un mecanismo ciudadano sujeto a requisitos y plazos.",
+      "extracto": "La iniciativa, que surge del trabajo conjunto entre Aguas Antofagasta y MAE, permitirá cubrir una parte importante de los requerimientos hídricos de la primera etapa de Volta. La entrada Ingresa al SEIA planta para tratar y reutilizar las aguas servi",
       "keywords_detectadas": [
-        "SEA",
-        "DIA"
+        "SEIA"
       ]
     },
     {
       "fuente": "Nueva Minería",
-      "titular": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi",
-      "url": "https://www.nuevamineria.com/revista/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi/",
-      "fecha": "2026-12-03",
+      "titular": "SMA formula cinco cargos contra Cerro Colorado por incumplimientos ambientales en fase de cierre",
+      "url": "https://www.nuevamineria.com/revista/sma-formula-cinco-cargos-contra-cerro-colorado-por-incumplimientos-ambientales-en-fase-de-cierre/",
+      "fecha": "2026-12-04",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Con la resolución favorable del Servicio de Evaluación Ambiental, la compañía recupera íntegramente la autorización ambiental para operar su planta desaladora, que presenta un avance de obras superior al 95%. Con esta decisión, el proyecto recibe por",
+      "extracto": "Cuatro cargos fueron calificados como graves. Entre ellos figuran la intervención de una huella prehispánica y la falta de obras de captación y riego comprometidas desde 2016 en Quipisca. La minera de BHP arriesga multas de hasta US$17,8 millones y c",
       "keywords_detectadas": [
-        "SEA"
+        "SMA"
       ]
     },
     {
       "fuente": "3er Tribunal Ambiental",
-      "titular": "Admítase a trámite «Celulosa Arauco y Constitución S.A con Superintendencia del Medio Ambiente». Rol: R-60-2026",
-      "url": "https://3ta.cl/avisos-sgc/admitase-a-tramite-celulosa-arauco-y-constitucion-s-a-con-superintendencia-del-medio-ambiente-rol-r-60-2026/",
-      "fecha": "2026-12-02",
+      "titular": "15/12/2026: Suspende audiencia de «Australis Mar S.A con Superintendencia del Medio Ambiente», Rol: R-10-2026",
+      "url": "https://3ta.cl/audiencias/15-12-2026-suspende-audiencia-de-australis-mar-s-a-con-superintendencia-del-medio-ambiente-rol-r-10-2026/",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Con fecha 02 de diciembre de 2026, admítase a trámite la Reclamación identificada como Celulosa Arauco y Constitución S.A con Superintendencia del Medio Ambiente. (Rol R-60-2026). Acceda al expediente electrónico de la causa en el siguiente link: Enl",
+      "extracto": "Supendida audiencia de fecha 15/12/2026 y hora 09:00 hrs. Acceda a la resolución que suspende audiencia: Enlace",
       "keywords_detectadas": [
         "Superintendencia del Medio Ambiente"
       ]
     },
     {
-      "fuente": "SMA",
-      "titular": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces y cita a declarar a representantes de la empresa",
-      "url": "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/",
-      "fecha": "2026-12-02",
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "07/01/2027: Fija audiencia en caso de «Australis Mar S.A con Superintendencia del Medio Ambiente», Rol: R-10-2026",
+      "url": "https://3ta.cl/audiencias/07-01-2027-fija-audiencia-en-caso-de-australis-mar-s-a-con-superintendencia-del-medio-ambiente-rol-r-10-2026/",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La Superintendencia ordenó reducir de inmediato las descargas hacia el río San Francisco y analizar a diario la calidad de las aguas. Tres ejecutivos de la compañía deberán declarar este jueves 3 de diciembre ante la autoridad. La Superintendencia de",
+      "extracto": "Se fija audiencia con fecha 07/01/2027 a las 09:00 hrs. Acceda a la resolución que fija audiencia: Enlace",
       "keywords_detectadas": [
-        "SMA"
+        "Superintendencia del Medio Ambiente"
       ]
     },
     {
-      "fuente": "La Tercera",
-      "titular": "SMA ordena a Anglo American reducir descargas en Río Mapocho y cita a declarar ejecutivos",
-      "url": "https://www.latercera.com/pulso/noticia/sma-ordena-a-anglo-american-reducir-descargas-en-rio-mapocho-y-cita-a-declarar-ejecutivos/",
-      "fecha": "2026-12-02",
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "17/12/2026: Suspende audiencia de «Australis Mar S.A con Superintendencia del Medio Ambiente», Rol: R-40-2026",
+      "url": "https://3ta.cl/audiencias/17-12-2026-suspende-audiencia-de-australis-mar-s-a-con-superintendencia-del-medio-ambiente-rol-r-40-2026/",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El superintendente de la SMA, Emanuel Ibarra, dijo que \"Anglo American deberá tomar todas las medidas operativas para que dicha descarga sea solo la última opción aplicable, según lo establece su autorización ambiental”. En una visita a la planta de ",
+      "extracto": "Supendida audiencia de fecha 17/12/2026 y hora 09:00 hrs. Acceda a la resolución que suspende audiencia: Enlace",
       "keywords_detectadas": [
-        "SMA"
+        "Superintendencia del Medio Ambiente"
       ]
     },
     {
-      "fuente": "Diario Constitucional",
-      "titular": "SMA ordena medidas urgentes a Anglo American por descargas de Los Bronces al río San Francisco",
-      "url": "https://www.diarioconstitucional.cl/ambiental/sma-ordena-medidas-urgentes-a-anglo-american-por-descargas-de-los-bronces-al-rio-san-francisco",
-      "fecha": "2026-12-02",
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "06/01/2027: Fija audiencia en caso de «Australis Mar S.A con Superintendencia del Medio Ambiente», Rol: R-40-2026",
+      "url": "https://3ta.cl/audiencias/06-01-2027-fija-audiencia-en-caso-de-australis-mar-s-a-con-superintendencia-del-medio-ambiente-rol-r-40-2026/",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La autoridad ambiental instruyó reducir de inmediato las descargas y monitorear diariamente la calidad de las aguas, ante el riesgo de una eventual afectación del suministro de agua potable. Además, citó a declarar a tres ejecutivos de la compañía pa",
+      "extracto": "Se fija audiencia con fecha 06/01/2027 a las 09:00 hrs. Acceda a la resolución que fija audiencia: Enlace",
+      "keywords_detectadas": [
+        "Superintendencia del Medio Ambiente"
+      ]
+    },
+    {
+      "fuente": "CIPER Chile",
+      "titular": "Detienen a 32 gendarmes de Colina II por corrupción; ministra Chomali promete cambios al programa de identidad de género, y la SMA formula cargos graves a minera de BHP",
+      "url": "https://www.ciperchile.cl/2026/12/03/detienen-a-32-gendarmes-de-colina-ii-por-corrupcion-ministra-chomali-promete-cambios-al-programa-de-identidad-de-genero-y-la-sma-formula-cargos-graves-a-minera-de-bhp/?utm_source=rss&utm_medium=rss&utm_campaign=detienen-a-32-gendarmes-de-colina-ii-por-corrupcion-ministra-chomali-promete-cambios-al-programa-de-identidad-de-genero-y-la-sma-formula-cargos-graves-a-minera-de-bhp",
+      "fecha": "2026-12-03",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La entrada Detienen a 32 gendarmes de Colina II por corrupción; ministra Chomali promete cambios al programa de identidad de género, y la SMA formula cargos graves a minera de BHP se publicó primero en CIPER Chile .",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
       "fuente": "Portal Minero",
-      "titular": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces",
-      "url": "https://www.portalminero.com/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces",
-      "fecha": "2026-12-02",
+      "titular": "Tribunal Ambiental establece condiciones para la continuidad operacional de Quiborax en el Salar de Surire",
+      "url": "https://www.portalminero.com/tribunal-ambiental-establece-condiciones-para-la-continuidad-operacional-de-quiborax-en-el-salar-de-surire",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La Superintendencia ordenó reducir de inmediato las descargas hacia el río San Francisco y analizar a diario la calidad de las aguas.",
+      "extracto": "La resolución permite mantener las actividades extractivas entre mayo y noviembre, fuera del Monumento Natural y de las zonas de exclusión, mientras se tramita la actualización del método de explotación ante Sernageomin.",
       "keywords_detectadas": [
-        "SMA"
+        "Tribunal Ambiental"
       ]
     },
     {
       "fuente": "Portal Minero",
-      "titular": "SEA ratifica la aprobación ambiental de planta desaladora de Collahuasi",
-      "url": "https://www.portalminero.com/sea-ratifica-la-aprobacion-ambiental-de-planta-desaladora-de-collahuasi",
-      "fecha": "2026-12-02",
+      "titular": "SMA formula cinco cargos contra Compañía Minera Cerro Colorado",
+      "url": "https://www.portalminero.com/sma-formula-cinco-cargos-contra-compania-minera-cerro-colorado",
+      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Con la resolución favorable del Servicio de Evaluación Ambiental, la compañía recupera íntegramente la autorización ambiental para operar su planta desaladora, que presenta un avance de obras superior al 95%. Con esta decisión, el proyecto recibe por",
-      "keywords_detectadas": [
-        "SEA"
-      ]
-    },
-    {
-      "fuente": "Nueva Minería",
-      "titular": "SMA ordena reducir de inmediato las descargas de Los Bronces y cita a declarar a tres ejecutivos de Anglo American",
-      "url": "https://www.nuevamineria.com/revista/sma-ordena-reducir-de-inmediato-las-descargas-de-los-bronces-y-cita-a-declarar-a-tres-ejecutivos-de-anglo-american/",
-      "fecha": "2026-12-02",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La autoridad constató una descarga de solución tratada de unos 150 litros por segundo al río San Francisco, afluente del Mapocho. La minera deberá redirigir parte del flujo hacia instalaciones de la propia faena y monitorear a diario la calidad del a",
+      "extracto": "El procedimiento sancionatorio se origina tras denuncias ciudadanas y fiscalizaciones realizadas junto a Sernageomin, el Consejo de Monumentos Nacionales y la Dirección General de Aguas.",
       "keywords_detectadas": [
         "SMA"
       ]
