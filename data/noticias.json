@@ -1,373 +1,69 @@
 {
-  "fecha_actualizacion": "2026-12-04T16:47:13.859521-03:00",
-  "total": 46,
+  "fecha_actualizacion": "2026-12-05T16:19:01.768844-03:00",
+  "total": 8,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "País Circular",
-      "titular": "Cuando las paralelas convergen: Juan Fernández enseña a Chile sobre conservación",
-      "url": "https://www.paiscircular.cl/opinion/cuando-las-paralelas-convergen-juan-fernandez-ensena-a-chile-sobre-conservacion/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "País Circular",
-      "titular": "Ministerio del Medio Ambiente abre periodo de información pública en el marco de proceso de homologación de Santuarios de la Naturaleza",
-      "url": "https://www.paiscircular.cl/biodiversidad/ministerio-del-medio-ambiente-abre-periodo-de-informacion-publica-en-el-marco-de-proceso-de-homologacion-de-santuarios-de-la-naturaleza/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "País Circular",
-      "titular": "Acuáticas OM: un joven TENS cambió el hospital por el cultivo de plantas en el agua",
-      "url": "https://www.paiscircular.cl/agua/acuaticas-om/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Codex Verde",
-      "titular": "Neumáticos mineros fuera de uso serán evaluados para su incorporación en mezclas asfálticas",
-      "url": "https://codexverde.cl/neumaticos-mineros-fuera-de-uso-seran-evaluados-para-su-incorporacion-en-mezclas-asfalticas/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CR2 - Centro de Ciencia del Clima",
-      "titular": "Los eventos extremos y la sobreexposición a imágenes de desastre alimentan la ecoansiedad (El Desconcierto)",
-      "url": "https://www.cr2.cl/los-eventos-extremos-y-la-sobreexposicion-a-imagenes-de-desastre-alimentan-la-ecoansiedad-el-desconcierto/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CR2 - Centro de Ciencia del Clima",
-      "titular": "Colorearte 2026 cerró “Paisajes del Cielo” con una jornada de encuentro en la Universidad de Chile (Colorearte)",
-      "url": "https://www.cr2.cl/colorearte-2026-cerro-paisajes-del-cielo-con-una-jornada-de-encuentro-en-la-universidad-de-chile-colorearte/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CR2 - Centro de Ciencia del Clima",
-      "titular": "Proyecto Colorearte 2026 cierra su edición “Paisajes del Cielo” con ceremonia en la U. de Chile (U. de Chile)",
-      "url": "https://www.cr2.cl/proyecto-colorearte-2026-cierra-su-edicion-paisajes-del-cielo-con-ceremonia-en-la-u-de-chile-u-de-chile/",
-      "fecha": "2026-12-04",
+      "fuente": "EFE Verde",
+      "titular": "El doctor Olea ve confirmados los daños que causan las sustancias químicas presentes en la vida cotidiana",
+      "url": "https://efeverde.com/danos-sustancias-quimicas-presentes-en-vida-cotidiana/",
+      "fecha": "2026-12-05",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "La explosión en una planta química de la Patagonia argentina contamina el océano Atlántico",
-      "url": "https://efeverde.com/explosion-en-planta-quimica-de-patagonia-argentina/",
-      "fecha": "2026-12-04",
+      "titular": "Cómo mejorar la salud del suelo, factor clave para el futuro de la agricultura",
+      "url": "https://efeverde.com/como-mejorar-salud-suelo/",
+      "fecha": "2026-12-05",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Confirman el archivo de la causa sobre los pozos de la Casa de Alba en el entorno de Doñana",
-      "url": "https://efeverde.com/confirman-archivo-causa-sobre-pozos-casa-de-alba-en-entorno-de-donana/",
-      "fecha": "2026-12-04",
+      "titular": "Las biocostras como clave para recuperar suelos afectados por incendios forestales",
+      "url": "https://efeverde.com/biocostras-clave-recuperar-suelos-afectados-incendios-forestales/",
+      "fecha": "2026-12-05",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Menos del 1 % de los residuos plásticos liberados en Europa alcanza la desembocadura de los ríos, según un estudio",
-      "url": "https://efeverde.com/residuos-plasticos-europa-desembocadura-rios/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "Un estudio revela cómo los genes determinan el colorido del pavo real",
-      "url": "https://efeverde.com/genes-determinan-colorido-pavo-real/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "Inauguran el puente para fauna silvestre más grande del mundo en California",
-      "url": "https://efeverde.com/inauguran-puente-para-fauna-silvestre-mas-grande-del-mundo-en-california/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "El jaguarzo del parque nacional de Doñana pierde terreno ante el romero, según un estudio",
-      "url": "https://efeverde.com/el-jaguarzo-del-parque-nacional-de-donana-pierde-terreno-ante-el-romero-segun-un-estudio/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "Pueblos indígenas de cinco países de América forman alianza frente a la crisis climática",
-      "url": "https://efeverde.com/pueblos-indigenas-de-cinco-paises-de-america-forman-alianza-frente-a-la-crisis-climatica/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[La Nueva Mirada] COP31 cambio climático / ¿Una agenda para Chile?",
-      "url": "https://www.terram.cl/la-nueva-mirada-cop31-cambio-climatico-una-agenda-para-chile/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[SMA] SMA formula cinco cargos contra Compañía Minera Cerro Colorado Ltda. por incumplimientos ambientales en fase de cierre en la Región de Tarapacá",
-      "url": "https://www.terram.cl/sma-sma-formula-cinco-cargos-contra-compania-minera-cerro-colorado-ltda-por-incumplimientos-ambientales-en-fase-de-cierre-en-la-region-de-tarapaca/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[The Clinic] SEA ratifica aprobación ambiental a desaladora de Collahuasi, que había sido impugnada por el Tribunal Ambiental",
-      "url": "https://www.terram.cl/the-clinic-sea-ratifica-aprobacion-ambiental-a-desaladora-de-collahuasi-que-habia-sido-impugnada-por-el-tribunal-ambiental/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[EMOL] SMA formula cinco cargos contra minera de BHP: Arriesga multas por hasta US$18 millones",
-      "url": "https://www.terram.cl/emol-sma-formula-cinco-cargos-contra-minera-de-bhp-arriesga-multas-por-hasta-us18-millones/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[Mongabay] La pesquería de kril antártico recibe certificación de sostenibilidad pese a las objeciones de organizaciones conservacionistas",
-      "url": "https://www.terram.cl/mongabay-la-pesqueria-de-kril-antartico-recibe-certificacion-de-sostenibilidad-pese-a-las-objeciones-de-organizaciones-conservacionistas/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[El Desconcierto] Carmelita en peligro de extinción en Chile: dónde vive y qué amenazas enfrenta este pequeño pez de agua dulce",
-      "url": "https://www.terram.cl/el-desconcierto-carmelita-en-peligro-de-extincion-en-chile-donde-vive-y-que-amenazas-enfrenta-este-pequeno-pez-de-agua-dulce/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "1er Tribunal Ambiental",
-      "titular": "Primer Tribunal Ambiental realiza jornadas de capacitación sobre acceso a la justicia ambiental en Arica e Iquique",
-      "url": "https://1ta.cl/primer-tribunal-ambiental-realiza-jornadas-de-capacitacion-sobre-acceso-a-la-justicia-ambiental-en-arica-e-iquique/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-realiza-jornadas-de-capacitacion-sobre-acceso-a-la-justicia-ambiental-en-arica-e-iquique",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "Gracias a iniciativa de CONAF  y la Primera Dama “Crecer Juntos” Parque Huechuraba sumó 300 nuevos árboles nativos",
-      "url": "https://www.conaf.cl/gracias-a-iniciativa-de-conaf-y-la-primera-dama-crecer-juntos-parque-huechuraba-sumo-300-nuevos-arboles-nativos/?utm_source=rss&utm_medium=rss&utm_campaign=gracias-a-iniciativa-de-conaf-y-la-primera-dama-crecer-juntos-parque-huechuraba-sumo-300-nuevos-arboles-nativos",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "SMA",
-      "titular": "SMA requiere el ingreso al SEIA a dos planteles de engorda de ganado bovino en la Región del Maule",
-      "url": "https://portal.sma.gob.cl/index.php/sma-requiere-el-ingreso-al-seia-a-dos-planteles-de-engorda-de-ganado-bovino-en-la-region-del-maule/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Comité Regional de Escazú realizó conversatorio sobre participación ciudadana y justicia ambiental en Biobío",
-      "url": "https://mma.gob.cl/comite-regional-de-escazu-realizo-conversatorio-sobre-participacion-ciudadana-y-justicia-ambiental-en-biobio/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Gobierno encabeza primera sesión del Comité Operativo Ampliado por elaboración Norma Secundaria de Calidad Ambiental Lago Vichuquén",
-      "url": "https://mma.gob.cl/gobierno-encabeza-primera-sesion-del-comite-operativo-ampliado-por-elaboracion-norma-secundaria-de-calidad-ambiental-lago-vichuquen/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Ministerio del Medio Ambiente abre periodo de información pública en el marco de proceso de homologación de Santuarios de la Naturaleza",
-      "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-abre-periodo-de-informacion-publica-en-el-marco-de-proceso-de-homologacion-de-santuarios-de-la-naturaleza/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Ministerio del Medio Ambiente inicia periodo de declaración REP 2026",
-      "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-inicia-periodo-de-declaracion-rep-2026/",
-      "fecha": "2026-12-04",
+      "titular": "El nuevo Código Técnico de la Edificación como motor de innovación y palanca para cumplir el ODS 13. Por Laura Barbero Cubero",
+      "url": "https://efeverde.com/el-nuevo-codigo-tecnico-de-la-edificacion-como-motor-de-innovacion-y-palanca-para-cumplir-el-ods-13-por-laura-barbero-cubero/",
+      "fecha": "2026-12-05",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "La Tercera",
-      "titular": "CNC agudiza disputa en el comercio y califica de desafortunados los motivos que utilizó la CCS para salir del gremio",
-      "url": "https://www.latercera.com/pulso/noticia/cnc-agudiza-disputa-en-el-comercio-y-califica-de-desafortunados-los-motivos-que-utilizo-la-ccs-para-salir-del-gremio/",
-      "fecha": "2026-12-04",
+      "titular": "Orrego pide una “cirugía mayor” al gabinete y espera que salida de Poduje no sea el último cambio ministerial",
+      "url": "https://www.latercera.com/politica/noticia/orrego-pide-una-cirugia-mayor-al-gabinete-y-espera-que-salida-de-poduje-no-sea-el-ultimo-cambio-ministerial/",
+      "fecha": "2026-12-05",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "La Tercera",
-      "titular": "SMA advierte que racionamiento del agua potable es “un escenario posible” ante prolongación de contaminación del río Mapocho",
-      "url": "https://www.latercera.com/nacional/noticia/sma-advierte-el-racionamiento-del-agua-potable-es-un-escenario-posible-ante-prolongacion-de-contaminacion-del-rio-mapocho/",
-      "fecha": "2026-12-04",
+      "titular": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
+      "url": "https://www.latercera.com/politica/noticia/alvarado-afirma-que-salida-de-poduje-respondio-a-la-necesidad-de-un-cambio-de-direccion-en-vivienda/",
+      "fecha": "2026-12-05",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "El Dínamo",
-      "titular": "Arrau adelantó posibles novedades en la muerte de Maximiliano Rosas: \"Vamos a tener noticias\"",
-      "url": "https://www.eldinamo.cl/pais/2026/12/04/arrau-adelanto-posibles-novedades-en-la-muerte-de-maximiliano-rosas-vamos-a-tener-noticias/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Incumplimientos en fase de cierre  SMA formula cinco cargos contra Minera Cerro Colorado por incumplimientos ambientales en Tarapacá",
-      "url": "https://www.diarioconstitucional.cl/ambiental/incumplimientos-en-fase-de-cierre-sma-formula-cinco-cargos-contra-minera-cerro-colorado-por",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Pulso",
-      "titular": "\"No corresponde descalificar las instituciones ni poner en duda su gobernanza porque una decisión adoptada democráticamente no sea del agrado de una parte de sus integrantes\", dijo la CNC, que también criticó la forma en que salió la CCS del gremio.",
-      "url": "https://www.pulso.cl/pulso/noticia/cnc-agudiza-disputa-en-el-comercio-y-califica-de-desafortunados-los-motivos-que-utilizo-la-ccs-para-salir-del-gremio/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "Minería Chilena (MCH)",
-      "titular": "Ingresa al SEIA planta para tratar y reutilizar las aguas servidas de Mejillones para la producción de amoníaco verde",
-      "url": "https://www.mch.cl/ingresa-al-seia-planta-para-tratar-y-reutilizar-las-aguas-servidas-de-mejillones-para-la-produccion-de-amoniaco-verde/",
-      "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "Ingresa al SEIA planta para tratar y reutilizar las aguas servidas de Mejillones para la producción de amoníaco verde",
-      "url": "https://www.revistaei.cl/ingresa-al-seia-planta-para-tratar-y-reutilizar-las-aguas-servidas-de-mejillones-para-la-produccion-de-amoniaco-verde/",
-      "fecha": "2026-12-04",
+      "fuente": "La Tercera",
+      "titular": "Pensar con radicalidad, decidir con gradualidad",
+      "url": "https://www.latercera.com/opinion/noticia/pensar-con-radicalidad-decidir-con-gradualidad/",
+      "fecha": "2026-12-05",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Nueva Minería",
-      "titular": "SMA formula cinco cargos contra Cerro Colorado por incumplimientos ambientales en fase de cierre",
-      "url": "https://www.nuevamineria.com/revista/sma-formula-cinco-cargos-contra-cerro-colorado-por-incumplimientos-ambientales-en-fase-de-cierre/",
+      "titular": "El Abra tendrá hasta marzo de 2027 para responder observaciones a su proyecto de continuidad operacional",
+      "url": "https://www.nuevamineria.com/revista/el-abra-tendra-hasta-marzo-de-2027-para-responder-observaciones-a-su-proyecto-de-continuidad-operacional/",
       "fecha": "2026-12-04",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CR2 - Centro de Ciencia del Clima",
-      "titular": "Quién es quién: los referentes de la acción climática en Chile (La Tercera)",
-      "url": "https://www.cr2.cl/quien-es-quien-los-referentes-de-la-accion-climatica-en-chile-la-tercera/",
-      "fecha": "2026-12-03",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "«Nos cansamos de que otra persona decidiera cuándo podíamos comer»: la semilla de UNIDOS frente al cambio climático",
-      "url": "https://efeverde.com/muzaliwa-semilla-unidos-frente-cambio-climatico-refugiados/",
-      "fecha": "2026-12-03",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "3er Tribunal Ambiental",
-      "titular": "15/12/2026: Suspende audiencia de «Australis Mar S.A con Superintendencia del Medio Ambiente», Rol: R-10-2026",
-      "url": "https://3ta.cl/audiencias/15-12-2026-suspende-audiencia-de-australis-mar-s-a-con-superintendencia-del-medio-ambiente-rol-r-10-2026/",
-      "fecha": "2026-12-03",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "3er Tribunal Ambiental",
-      "titular": "07/01/2027: Fija audiencia en caso de «Australis Mar S.A con Superintendencia del Medio Ambiente», Rol: R-10-2026",
-      "url": "https://3ta.cl/audiencias/07-01-2027-fija-audiencia-en-caso-de-australis-mar-s-a-con-superintendencia-del-medio-ambiente-rol-r-10-2026/",
-      "fecha": "2026-12-03",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "3er Tribunal Ambiental",
-      "titular": "17/12/2026: Suspende audiencia de «Australis Mar S.A con Superintendencia del Medio Ambiente», Rol: R-40-2026",
-      "url": "https://3ta.cl/audiencias/17-12-2026-suspende-audiencia-de-australis-mar-s-a-con-superintendencia-del-medio-ambiente-rol-r-40-2026/",
-      "fecha": "2026-12-03",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "3er Tribunal Ambiental",
-      "titular": "06/01/2027: Fija audiencia en caso de «Australis Mar S.A con Superintendencia del Medio Ambiente», Rol: R-40-2026",
-      "url": "https://3ta.cl/audiencias/06-01-2027-fija-audiencia-en-caso-de-australis-mar-s-a-con-superintendencia-del-medio-ambiente-rol-r-40-2026/",
-      "fecha": "2026-12-03",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Municipalidad de Olmué firma protocolo de compromiso por avanzar durante el año 2027 en la sustentabilidad de la comuna",
-      "url": "https://mma.gob.cl/municipalidad-de-olmue-firma-protocolo-de-compromiso-por-avanzar-durante-el-ano-2027-en-la-sustentabilidad-de-la-comuna/",
-      "fecha": "2026-12-03",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Circularidad en Ruta evaluará si los neumáticos mineros fuera de uso pueden usarse de forma segura en mezclas asfálticas",
-      "url": "https://mma.gob.cl/circularidad-en-ruta-evaluara-si-los-neumaticos-mineros-fuera-de-uso-pueden-usarse-de-forma-segura-en-mezclas-asfalticas/",
-      "fecha": "2026-12-03",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CIPER Chile",
-      "titular": "Detienen a 32 gendarmes de Colina II por corrupción; ministra Chomali promete cambios al programa de identidad de género, y la SMA formula cargos graves a minera de BHP",
-      "url": "https://www.ciperchile.cl/2026/12/03/detienen-a-32-gendarmes-de-colina-ii-por-corrupcion-ministra-chomali-promete-cambios-al-programa-de-identidad-de-genero-y-la-sma-formula-cargos-graves-a-minera-de-bhp/?utm_source=rss&utm_medium=rss&utm_campaign=detienen-a-32-gendarmes-de-colina-ii-por-corrupcion-ministra-chomali-promete-cambios-al-programa-de-identidad-de-genero-y-la-sma-formula-cargos-graves-a-minera-de-bhp",
-      "fecha": "2026-12-03",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Portal Minero",
-      "titular": "Tribunal Ambiental establece condiciones para la continuidad operacional de Quiborax en el Salar de Surire",
-      "url": "https://www.portalminero.com/tribunal-ambiental-establece-condiciones-para-la-continuidad-operacional-de-quiborax-en-el-salar-de-surire",
-      "fecha": "2026-12-03",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Portal Minero",
-      "titular": "SMA formula cinco cargos contra Compañía Minera Cerro Colorado",
-      "url": "https://www.portalminero.com/sma-formula-cinco-cargos-contra-compania-minera-cerro-colorado",
-      "fecha": "2026-12-03",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
