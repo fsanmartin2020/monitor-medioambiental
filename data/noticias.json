@@ -1,45 +1,261 @@
 {
-  "fecha_actualizacion": "2026-12-06T16:10:42.524238-03:00",
-  "total": 5,
+  "fecha_actualizacion": "2026-12-07T21:30:04.628975-03:00",
+  "total": 32,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "EFE Verde",
-      "titular": "La radio al servicio de las emergencias: REMER cumple 40 años con 3.000 voluntarios en activo",
-      "url": "https://efeverde.com/la-radio-al-servicio-de-las-emergencias-remer-cumple-40-anos/",
-      "fecha": "2026-12-06",
+      "fuente": "País Circular",
+      "titular": "Fotografía de un huillín en Valdivia gana el VII Concurso Nacional “Descubriendo los Humedales de Chile” 2026",
+      "url": "https://www.paiscircular.cl/agua/fotografia-de-un-huillin-en-valdivia-gana-el-vii-concurso-nacional-descubriendo-los-humedales-de-chile-2026/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "Humedales: una oportunidad para repensar el desarrollo",
+      "url": "https://www.paiscircular.cl/opinion/humedales-una-oportunidad-para-repensar-el-desarrollo/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "Ministerio del Medio Ambiente solicita a productores la información de todos los productos prioritarios de la Ley REP ingresados al país en 2025",
+      "url": "https://www.paiscircular.cl/economia-circular/ministerio-del-medio-ambiente-solicita-a-productores-la-informacion-de-todos-los-productos-prioritarios-de-la-ley-rep-ingresados-al-pais-en-2025/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "Rodrigo Sagaceta, sobre Wee Chile: “Uno de los fuertes de nuestra propuesta está en la incorporación de paneles fotovoltaicos”",
+      "url": "https://www.paiscircular.cl/economia-circular/rodrigo-sagaceta-sobre-wee-chile-uno-de-los-fuertes-de-nuestra-propuesta-esta-en-la-incorporacion-de-paneles-fotovoltaicos/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Chile Desarrollo Sustentable",
+      "titular": "Ministerio del Medio Ambiente abre periodo de información pública en el marco de proceso de homologación de Santuarios de la Naturaleza",
+      "url": "https://www.chiledesarrollosustentable.cl/ministerio-del-medio-ambiente-abre-periodo-de-informacion-publica-en-el-marco-de-proceso-de-homologacion-de-santuarios-de-la-naturaleza/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-del-medio-ambiente-abre-periodo-de-informacion-publica-en-el-marco-de-proceso-de-homologacion-de-santuarios-de-la-naturaleza",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Chile Desarrollo Sustentable",
+      "titular": "Cenco Malls inaugura en La Florida el parque urbano público-privado más grande de Chile",
+      "url": "https://www.chiledesarrollosustentable.cl/cenco-malls-inaugura-en-la-florida-el-parque-urbano-publico-privado-mas-grande-de-chile/?utm_source=rss&utm_medium=rss&utm_campaign=cenco-malls-inaugura-en-la-florida-el-parque-urbano-publico-privado-mas-grande-de-chile",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Codex Verde",
+      "titular": "Lo que el Mapocho no nos dice",
+      "url": "https://codexverde.cl/lo-que-el-mapocho-no-nos-dice/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Codex Verde",
+      "titular": "Vertederos de ropa en el desierto ya equivalen a 90 canchas de fútbol: estudio advierte sobre contaminación del aire",
+      "url": "https://codexverde.cl/vertederos-de-ropa-en-el-desierto-ya-equivalen-a-90-canchas-de-futbol-estudio-advierte-sobre-contaminacion-del-aire/",
+      "fecha": "2026-12-07",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "La Sociedad Española de Briología pide evitar recolectar musgo natural para los belenes por su valor ecológico",
-      "url": "https://efeverde.com/evitar-recolectar-musgo-natural-para-belenes/",
-      "fecha": "2026-12-06",
+      "titular": "El agujero de la capa de ozono de 2026, el tercero más grande registrado, se ha cerrado",
+      "url": "https://efeverde.com/se-cierra-el-agujero-de-la-capa-de-ozono/",
+      "fecha": "2026-12-07",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Avispa asiática: nidos activos en invierno y un control aún sin solución",
-      "url": "https://efeverde.com/avispa-asiatica-nidos-activos-en-invierno/",
-      "fecha": "2026-12-06",
+      "titular": "La UE avanza en descontaminación, pero peligran siete de sus once metas para 2030",
+      "url": "https://efeverde.com/la-ue-avanza-en-descontaminacion-pero-peligran-siete-de-sus-once-metas-para-2030/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Agua y estabilidad: convertir el riesgo en una agenda de soluciones financiables. Por Cristina Freijanes Presmanes",
+      "url": "https://efeverde.com/agua-y-estabilidad-convertir-el-riesgo-en-una-agenda-de-soluciones-financiables-por-cristina-freijanes-presmanes/",
+      "fecha": "2026-12-07",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "3er Tribunal Ambiental",
-      "titular": "Municipalidad de Concepción pidió revisar evaluación ambiental de proyecto inmobiliario en Concepción",
-      "url": "https://3ta.cl/noticias/municipalidad-de-concepcion-pidio-revisar-evaluacion-ambiental-de-proyecto-inmobiliario-en-concepcion/",
-      "fecha": "2026-12-06",
+      "titular": "Tribunal Ambiental acogió reclamaciones en contra de la SMA que aprobó Programa de Cumplimiento del Centro de Salmones “Obstrucción”",
+      "url": "https://3ta.cl/noticias/tribunal-ambiental-acogio-reclamaciones-en-contra-de-la-sma-que-aprobo-programa-de-cumplimiento-del-centro-de-salmones-obstruccion/",
+      "fecha": "2026-12-07",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
+      "fuente": "CONAF",
+      "titular": "CONAF prohíbe las quemas controladas en la Región de Los Lagos",
+      "url": "https://www.conaf.cl/conaf-prohibe-las-quemas-controladas-en-la-region-de-los-lagos/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-prohibe-las-quemas-controladas-en-la-region-de-los-lagos",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "Reserva Nacional Ñuble presentó Cuenta Pública 2026 relevando avances en conservación y gobernanza territorial",
+      "url": "https://www.conaf.cl/reserva-nacional-nuble-presento-cuenta-publica-2026-relevando-avances-en-conservacion-y-gobernanza-territorial/?utm_source=rss&utm_medium=rss&utm_campaign=reserva-nacional-nuble-presento-cuenta-publica-2026-relevando-avances-en-conservacion-y-gobernanza-territorial",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "Más de 400 estudiantes participaron en el Patatour de Educación Ambiental en el Parque Nacional Chiloé",
+      "url": "https://www.conaf.cl/mas-de-400-estudiantes-participaron-en-el-patatour-de-educacion-ambiental-en-el-parque-nacional-chiloe/?utm_source=rss&utm_medium=rss&utm_campaign=mas-de-400-estudiantes-participaron-en-el-patatour-de-educacion-ambiental-en-el-parque-nacional-chiloe",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y avanza con expediente de investigación",
+      "url": "https://portal.sma.gob.cl/index.php/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-avanza-con-expediente-de-investigacion/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA formula cargos contra Entidad Técnica de Fiscalización Ambiental Ecoingen por incumplimientos en mediciones de gases en fuente industrial de Pudahuel",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-entidad-tecnica-de-fiscalizacion-ambiental-ecoingen-por-incumplimientos-en-mediciones-de-gases-en-fuente-industrial-de-pudahuel/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Soluciones ambientales que nacen de la ciudadanía: estudiantes de Coyhaique se comprometen con el cuidado de los humedales",
+      "url": "https://mma.gob.cl/soluciones-ambientales-que-nacen-de-la-ciudadania-estudiantes-de-coyhaique-se-comprometen-con-el-cuidado-de-los-humedales/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "San Nicolás fue sede del lanzamiento regional del concurso “Comunidades por el Desarrollo Sostenible”",
+      "url": "https://mma.gob.cl/san-nicolas-fue-sede-del-lanzamiento-regional-del-concurso-comunidades-por-el-desarrollo-sostenible/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Instituciones de la región de Valparaíso se suman a Programa Oficina Verde del Ministerio del Medio Ambiente",
+      "url": "https://mma.gob.cl/instituciones-de-la-region-de-valparaiso-se-suman-a-programa-oficina-verde-del-ministerio-del-medio-ambiente/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Emol",
+      "titular": "\"Urgentes y transitorias\": SMA ordena nuevas medidas a Anglo American",
+      "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219365/sma-medidas-anglo-american.html",
+      "fecha": "2026-12-07",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
       "fuente": "La Tercera",
-      "titular": "Diego Pereira: “Chile es de los pocos países en la región con credibilidad fiscal para darse el lujo de pensar en el mediano y largo plazo”",
-      "url": "https://www.latercera.com/pulso/noticia/diego-pereira-chile-es-de-los-pocos-paises-en-la-region-con-credibilidad-fiscal-para-darse-el-lujo-de-pensar-en-el-mediano-y-largo-plazo/",
-      "fecha": "2026-12-06",
+      "titular": "SMA dicta nuevas medidas urgentes a Anglo American por contaminación del río Mapocho",
+      "url": "https://www.latercera.com/nacional/noticia/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contaminacion-del-rio-mapocho/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "SMA ordena nuevas medidas urgentes a Anglo American por descargas al río San Francisco y avanza en investigación",
+      "url": "https://www.diarioconstitucional.cl/ambiental/sma-ordena-nuevas-medidas-urgentes-a-anglo-american-por-descargas-al-rio-san-francisco-y-avanza-en",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y minera informa avances",
+      "url": "https://www.df.cl/empresas/mineria/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los",
+      "fecha": "2026-12-07",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "ADN Prensa",
+      "titular": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y avanza con expediente de investigación",
+      "url": "https://adprensa.cl/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-avanza-con-expediente-de-investigacion/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Tarapacá: Se califica favorablemente DIA de proyecto de continuidad operacional",
+      "url": "https://www.mch.cl/tarapaca-se-califica-favorablemente-dia-de-proyecto-de-continuidad-operacional/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "SEA aprueba 34 proyectos de inversión por US$3.092 millones durante noviembre",
+      "url": "https://www.mch.cl/sea-aprueba-34-proyectos-de-inversion-por-us3-092-millones-durante-noviembre/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "SEA deja sin vigencia dos criterios de evaluación ambiental del SEIA",
+      "url": "https://www.mch.cl/sea-deja-sin-vigencia-dos-criterios-de-evaluacion-ambiental-del-seia/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Primer Tribunal Ambiental realiza capacitaciones en Arica e Iquique",
+      "url": "https://www.mch.cl/primer-tribunal-ambiental-realiza-capacitaciones-en-arica-e-iquique/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Revista Electricidad e Industria",
+      "titular": "Proyecto BESS San Esteban ingresa al SEIA en medio de rechazo de autoridades comunales",
+      "url": "https://www.revistaei.cl/proyecto-bess-san-esteban-ingresa-al-seia-en-medio-de-rechazo-de-autoridades-comunales/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Chile supera su récord histórico de inversión aprobada ambientalmente con proyectos por US$46.413 millones",
+      "url": "https://www.redimin.cl/chile-supera-su-record-historico-de-inversion-aprobada-ambientalmente-con-proyectos-por-us-46-413-millones",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Nueva Minería",
+      "titular": "SEA deja sin vigencia dos criterios técnicos de evaluación ambiental",
+      "url": "https://www.nuevamineria.com/revista/sea-deja-sin-vigencia-dos-criterios-tecnicos-de-evaluacion-ambiental/",
+      "fecha": "2026-12-07",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }

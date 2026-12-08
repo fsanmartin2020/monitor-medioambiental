@@ -1,5 +1,188 @@
 {
-  "fecha_generacion": "2026-12-06T16:10:42.533432-03:00",
-  "total_alertas": 0,
-  "alertas": []
+  "fecha_generacion": "2026-12-07T21:30:04.639985-03:00",
+  "total_alertas": 15,
+  "alertas": [
+    {
+      "fuente": "País Circular",
+      "titular": "Ministerio del Medio Ambiente solicita a productores la información de todos los productos prioritarios de la Ley REP ingresados al país en 2025",
+      "url": "https://www.paiscircular.cl/economia-circular/ministerio-del-medio-ambiente-solicita-a-productores-la-informacion-de-todos-los-productos-prioritarios-de-la-ley-rep-ingresados-al-pais-en-2025/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Hasta el 31 de diciembre próximo tienen plazo los productores regulados por la Ley 20.920 para hacer entrega de los datos exigidos. El MMA realizó el requerimiento mediante la resolución exenta N°6.792, donde se incluye entre los obligados a quienes ",
+      "keywords_detectadas": [
+        "Ley REP"
+      ]
+    },
+    {
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "Tribunal Ambiental acogió reclamaciones en contra de la SMA que aprobó Programa de Cumplimiento del Centro de Salmones “Obstrucción”",
+      "url": "https://3ta.cl/noticias/tribunal-ambiental-acogio-reclamaciones-en-contra-de-la-sma-que-aprobo-programa-de-cumplimiento-del-centro-de-salmones-obstruccion/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La SMA aprobó y corrigió de oficio el Programa de Cumplimiento (PdC) presentado por Australis Mar S.A. en el marco del procedimiento administrativo sancionador por sobreproducción. Dos reclamaciones de ilegalidad fueron presentadas ante el Tercer Tri",
+      "keywords_detectadas": [
+        "SMA",
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y avanza con expediente de investigación",
+      "url": "https://portal.sma.gob.cl/index.php/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-avanza-con-expediente-de-investigacion/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Las medidas complementarias exigen mantener los reportes diarios de caudales y calidad de agua hasta siete días después del cese total de las descargas; presentar en 3 días hábiles un Programa de Vigilancia Operacional del sistema de conducción de fl",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA formula cargos contra Entidad Técnica de Fiscalización Ambiental Ecoingen por incumplimientos en mediciones de gases en fuente industrial de Pudahuel",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-entidad-tecnica-de-fiscalizacion-ambiental-ecoingen-por-incumplimientos-en-mediciones-de-gases-en-fuente-industrial-de-pudahuel/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El procedimiento sancionatorio involucra una infracción grave y dos leves contra el titular tras constatar deficiencias en la medición continua de gases de un horno de secado, falta de claridad técnica sobre la capacidad de la fuente y la no subsanac",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Emol",
+      "titular": "\"Urgentes y transitorias\": SMA ordena nuevas medidas a Anglo American",
+      "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219365/sma-medidas-anglo-american.html",
+      "fecha": "2026-12-07",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "SMA dicta nuevas medidas urgentes a Anglo American por contaminación del río Mapocho",
+      "url": "https://www.latercera.com/nacional/noticia/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contaminacion-del-rio-mapocho/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El organismo fiscalizador instruyó a la compañía minera extender los monitoreos de calidad del agua y presentar planes preventivos frente a eventos meteorológicos y fallas operacionales. En paralelo, mantiene abierta una investigación para determinar",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "SMA ordena nuevas medidas urgentes a Anglo American por descargas al río San Francisco y avanza en investigación",
+      "url": "https://www.diarioconstitucional.cl/ambiental/sma-ordena-nuevas-medidas-urgentes-a-anglo-american-por-descargas-al-rio-san-francisco-y-avanza-en",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La autoridad ambiental instruyó extender los monitoreos de caudales y calidad del agua, reforzar la vigilancia de las instalaciones del proyecto Los Bronces y adoptar medidas preventivas frente a eventos meteorológicos y fallas operacionales. Paralel",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y minera informa avances",
+      "url": "https://www.df.cl/empresas/mineria/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los",
+      "fecha": "2026-12-07",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "ADN Prensa",
+      "titular": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y avanza con expediente de investigación",
+      "url": "https://adprensa.cl/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-avanza-con-expediente-de-investigacion/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Las medidas complementarias exigen mantener los reportes diarios de caudales y calidad de agua hasta siete días después del cese total de las descargas; presentar en 3 días hábiles un Programa de Vigilancia Operacional del sistema de conducción de fl",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Tarapacá: Se califica favorablemente DIA de proyecto de continuidad operacional",
+      "url": "https://www.mch.cl/tarapaca-se-califica-favorablemente-dia-de-proyecto-de-continuidad-operacional/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Se contemplan obras de adecuación y rehabilitación de instalaciones, con miras a la explotación de la mina subterránea. La entrada Tarapacá: Se califica favorablemente DIA de proyecto de continuidad operacional se publicó primero en Mch .",
+      "keywords_detectadas": [
+        "DIA"
+      ]
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "SEA aprueba 34 proyectos de inversión por US$3.092 millones durante noviembre",
+      "url": "https://www.mch.cl/sea-aprueba-34-proyectos-de-inversion-por-us3-092-millones-durante-noviembre/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Las iniciativas obtuvieron su Resolución de Calificación Ambiental (RCA) favorable y corresponden principalmente a los sectores de minería, energía, infraestructura de transporte e inmobiliario. La entrada SEA aprueba 34 proyectos de inversión por US",
+      "keywords_detectadas": [
+        "SEA"
+      ]
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "SEA deja sin vigencia dos criterios de evaluación ambiental del SEIA",
+      "url": "https://www.mch.cl/sea-deja-sin-vigencia-dos-criterios-de-evaluacion-ambiental-del-seia/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La decisión afecta a los lineamientos sobre evaluación de impactos ambientales y objetos de protección, cuyos contenidos ya están desarrollados en guías metodológicas más específicas del organismo. La entrada SEA deja sin vigencia dos criterios de ev",
+      "keywords_detectadas": [
+        "SEA",
+        "SEIA"
+      ]
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Primer Tribunal Ambiental realiza capacitaciones en Arica e Iquique",
+      "url": "https://www.mch.cl/primer-tribunal-ambiental-realiza-capacitaciones-en-arica-e-iquique/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Las actividades convocaron a distintos actores del ámbito público, académico y de la sociedad civil. La entrada Primer Tribunal Ambiental realiza capacitaciones en Arica e Iquique se publicó primero en Mch .",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "Revista Electricidad e Industria",
+      "titular": "Proyecto BESS San Esteban ingresa al SEIA en medio de rechazo de autoridades comunales",
+      "url": "https://www.revistaei.cl/proyecto-bess-san-esteban-ingresa-al-seia-en-medio-de-rechazo-de-autoridades-comunales/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La iniciativa de US$380 millones contempla un sistema de almacenamiento de 383 MW de potencia instalada y 2.298 MWh de capacidad, además de una subestación eléctrica y una línea de transmisión. La entrada Proyecto BESS San Esteban ingresa al SEIA en ",
+      "keywords_detectadas": [
+        "SEIA"
+      ]
+    },
+    {
+      "fuente": "Nueva Minería",
+      "titular": "SEA deja sin vigencia dos criterios técnicos de evaluación ambiental",
+      "url": "https://www.nuevamineria.com/revista/sea-deja-sin-vigencia-dos-criterios-tecnicos-de-evaluacion-ambiental/",
+      "fecha": "2026-12-07",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Las resoluciones publicadas el 4 de diciembre retiran dos documentos que orientaban la evaluación de impactos y la identificación de los elementos que podrían verse afectados por un proyecto. El Servicio de Evaluación Ambiental señala que sus conteni",
+      "keywords_detectadas": [
+        "SEA"
+      ]
+    }
+  ]
 }
