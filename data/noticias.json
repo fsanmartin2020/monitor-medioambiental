@@ -1,77 +1,333 @@
 {
-  "fecha_actualizacion": "2026-12-08T19:29:19.358408-03:00",
-  "total": 9,
+  "fecha_actualizacion": "2026-12-09T22:28:39.769167-03:00",
+  "total": 41,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "EFE Verde",
-      "titular": "Apadrinar animales en lugar de adoptarlos, una buena alternativa para las fechas navideñas",
-      "url": "https://efeverde.com/apadrinar-animales-en-lugar-de-adoptarlos-buena-alternativa-para-fechas-navidenas/",
-      "fecha": "2026-12-08",
+      "fuente": "País Circular",
+      "titular": "Legzo Casino y la protección de datos personales",
+      "url": "https://www.paiscircular.cl/tendencias/legzo-casino-y-la-proteccion-de-datos-personales/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "Trading con margen: cómo utilizar el apalancamiento en el mercado de criptomonedas",
+      "url": "https://www.paiscircular.cl/tendencias/trading-con-margen-como-utilizar-el-apalancamiento-en-el-mercado-de-criptomonedas/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "Del centro de datos al teléfono: el recorrido ambiental de nuestro entretenimiento digital",
+      "url": "https://www.paiscircular.cl/tendencias/del-centro-de-datos-al-telefono-el-recorrido-ambiental-de-nuestro-entretenimiento-digital/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "Guía de Gestión Circular Empresarial llega a su cuarta edición y ya suma 36 experiencias de empresas en Chile",
+      "url": "https://www.paiscircular.cl/empresa-e-innovacion/guia-de-gestion-circular-empresarial-llega-a-su-cuarta-edicion-y-ya-suma-36-experiencias-de-empresas-en-chile/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "LATAM implementa innovador software que optimiza la velocidad y altitud de sus vuelos: Podría ahorrar hasta 7 millones de galones de combustible al año",
+      "url": "https://www.paiscircular.cl/empresa-e-innovacion/latam-implementa-innovador-software-que-optimiza-la-velocidad-y-altitud-de-sus-vuelos-podria-ahorrar-hasta-7-millones-de-galones-de-combustible-al-ano/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "Expertos analizaron desafíos emergentes de la transición energética, como soluciones basadas en la naturaleza y nuevas herramientas jurídicas",
+      "url": "https://www.paiscircular.cl/transicion-energetica/expertos-analizaron-desafios-emergentes-de-la-transicion-energetica-como-soluciones-basadas-en-la-naturaleza-y-nuevas-herramientas-juridicas/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Chile Desarrollo Sustentable",
+      "titular": "Atlas Renewable Energy logra por primera vez “encender” una red eléctrica propia con baterías",
+      "url": "https://www.chiledesarrollosustentable.cl/atlas-renewable-energy-logra-por-primera-vez-encender-una-red-electrica-propia-con-baterias/?utm_source=rss&utm_medium=rss&utm_campaign=atlas-renewable-energy-logra-por-primera-vez-encender-una-red-electrica-propia-con-baterias",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Chile Desarrollo Sustentable",
+      "titular": "Una feria dedicada a las parras centenarias de Chile",
+      "url": "https://www.chiledesarrollosustentable.cl/una-feria-dedicada-a-las-parras-centenarias-de-chile/?utm_source=rss&utm_medium=rss&utm_campaign=una-feria-dedicada-a-las-parras-centenarias-de-chile",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Codex Verde",
+      "titular": "Ranitas de Darwin: Chile y Argentina fijan metas de conservación hasta 2040",
+      "url": "https://codexverde.cl/ranitas-de-darwin-chile-y-argentina-fijan-metas-de-conservacion-hasta-2040/",
+      "fecha": "2026-12-09",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Más de 500 tortugas gigantes regresan a su hábitat en dos islas de Galápagos",
-      "url": "https://efeverde.com/tortugas-gigantes-regresan-habitat-en-dos-islas-galapagos/",
-      "fecha": "2026-12-08",
+      "titular": "La edad de las mariposas. Por May",
+      "url": "https://efeverde.com/edad-mariposas-may-mundomay/",
+      "fecha": "2026-12-09",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Arranca la Conferencia del Agua de la ONU en Abu Dabi con la escasez hídrica como foco",
-      "url": "https://efeverde.com/conferencia-del-agua-onu-en-abu-dabi/",
-      "fecha": "2026-12-08",
+      "titular": "Ganadería intensiva y transporte sostenible en Mangas Verdes 509",
+      "url": "https://efeverde.com/ganaderia-intensiva-transporte-sostenible-mangas-verdes-509/",
+      "fecha": "2026-12-09",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "La Tercera",
-      "titular": "Chile y Argentina: alinear las piezas en el austro",
-      "url": "https://www.latercera.com/opinion/noticia/chile-y-argentina-alinear-las-piezas-en-el-austro/",
-      "fecha": "2026-12-08",
+      "fuente": "EFE Verde",
+      "titular": "Productores de combustibles fósiles baten récord en 2025 con 35.000 millones de toneladas de gases de efecto invernadero",
+      "url": "https://efeverde.com/productores-combustibles-fosiles-2025-toneladas-de-gases-de-efecto-invernadero/",
+      "fecha": "2026-12-09",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "La Tercera",
-      "titular": "DPR descarta riesgo inminente de racionamiento de agua potable en la RM tras contingencia en Los Bronces",
-      "url": "https://www.latercera.com/nacional/noticia/dpr-descarta-riesgo-inminente-de-racionamiento-de-agua-potable-en-la-rm-tras-contingencia-en-los-bronces/",
-      "fecha": "2026-12-08",
+      "fuente": "EFE Verde",
+      "titular": "La edad de las mariposas deja de ser un misterio gracias a una nueva técnica",
+      "url": "https://efeverde.com/edad-mariposas/",
+      "fecha": "2026-12-09",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "La Tercera",
-      "titular": "SMA confirma cese de descarga en río San Francisco y mantiene investigación por eventual responsabilidad de Anglo American",
-      "url": "https://www.latercera.com/nacional/noticia/sma-confirma-cese-de-descarga-en-rio-san-francisco-y-mantiene-investigacion-por-eventual-responsabilidad-de-anglo-american/",
-      "fecha": "2026-12-08",
+      "fuente": "EFE Verde",
+      "titular": "El periodismo ambiental, hoy más necesario que nunca. Por Arturo Larena (embajador del Pacto Climático de la UE)",
+      "url": "https://efeverde.com/el-periodismo-ambiental-hoy-mas-necesario-que-nunca-por-arturo-larena/",
+      "fecha": "2026-12-09",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "El Dínamo",
-      "titular": "Los Bronces: SMA confirma cese de descarga en río San Francisco y Codina descarta \"riesgo de racionamiento\"",
-      "url": "https://www.eldinamo.cl/sociedad/medio-ambiente/2026/12/08/los-bronces-sma-confirma-cese-de-descarga-en-rio-san-francisco-y-codina-descarta-riesgo-de-racionamiento/",
-      "fecha": "2026-12-08",
+      "fuente": "EFE Verde",
+      "titular": "El Ártico del Pacífico se acidifica 4 veces más rápido que el promedio, según informe",
+      "url": "https://efeverde.com/el-artico-del-pacifico-se-acidifica-4-veces-mas-rapido-que-el-promedio-segun-informe/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Elaboran un decálogo antibulos para una gestion fluvial basada en el funcionamiento real de los ríos",
+      "url": "https://efeverde.com/elaboran-un-decalogo-antibulos-para-una-gestion-fluival-basada-en-el-funcionamiento-real-de-los-rios/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Las muertes por calor extremo se han duplicado en Latinoamérica en los últimos años",
+      "url": "https://efeverde.com/las-muertes-por-calor-extremo-se-han-duplicado-en-latinoamerica-en-los-ultimos-anos/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[El Desconcierto] Esclerófilo, un bosque poco valorado",
+      "url": "https://www.terram.cl/el-desconcierto-esclerofilo-un-bosque-poco-valorado/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[EMOL] Estudio detecta residuos de pruebas nucleares de la Guerra Fría en sedimentos de lagos de Chile y otros países de Sudamérica",
+      "url": "https://www.terram.cl/emol-estudio-detecta-residuos-de-pruebas-nucleares-de-la-guerra-fria-en-sedimentos-de-lagos-de-chile-y-otros-paises-de-sudamerica/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[CodexVerde] Financiamiento de la biodiversidad en Chile: visita de experto británico impulsa diálogo sobre créditos para la conservación",
+      "url": "https://www.terram.cl/codexverde-financiamiento-de-la-biodiversidad-en-chile-visita-de-experto-britanico-impulsa-dialogo-sobre-creditos-para-la-conservacion/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[Diario Sostenible] Tras denuncia ciudadana retiran basural bajo puente Damas en Osorno",
+      "url": "https://www.terram.cl/diario-sostenible-tras-denuncia-ciudadana-retiran-basural-bajo-puente-damas-en-osorno/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[Ladera Sur] Coquimbo se ilumina de azul: nuevos registros de la bioluminiscencia que transforma sus costas",
+      "url": "https://www.terram.cl/ladera-sur-coquimbo-se-ilumina-de-azul-nuevos-registros-de-la-bioluminiscencia-que-transforma-sus-costas/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[Austerra] Descubren en Atacama una nueva especie de chinita que vive sobre los 3.600 metros de altura y no puede volar",
+      "url": "https://www.terram.cl/austerra-descubren-en-atacama-una-nueva-especie-de-chinita-que-vive-sobre-los-3-600-metros-de-altura-y-no-puede-volar/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "Primer Tribunal Ambiental rechaza reclamación interpuesta por Interchile S.A. para rebaja de multa impuesta por la SMA",
+      "url": "https://1ta.cl/primer-tribunal-ambiental-rechaza-reclamacion-interpuesta-por-interchile-s-a-para-rebaja-de-multa-impuesta-por-la-sma/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-rechaza-reclamacion-interpuesta-por-interchile-s-a-para-rebaja-de-multa-impuesta-por-la-sma",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "Admítase a trámite «Crossville Fabric Chile S.A con Superintendencia del Medio Ambiente». Rol: R-59-2026",
+      "url": "https://3ta.cl/avisos-sgc/admitase-a-tramite-crossville-fabric-chile-s-a-con-superintendencia-del-medio-ambiente-rol-r-59-2026/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "Transmisión audiencia causa R-36-2026 «Patricio Segura Ortíz y otros con Servicio de Evaluación Ambiental»",
+      "url": "https://3ta.cl/noticias/transmision-audiencia-causa-r-36-2026-patricio-segura-ortiz-y-otros-con-servicio-de-evaluacion-ambiental/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "Programa de Empleo de CONAF realiza labores preventivas de incendios forestales en cerro Cementerio de Mulchén",
+      "url": "https://www.conaf.cl/programa-de-empleo-de-conaf-realiza-labores-preventivas-de-incendios-forestales-en-cerro-cementerio-de-mulchen/?utm_source=rss&utm_medium=rss&utm_campaign=programa-de-empleo-de-conaf-realiza-labores-preventivas-de-incendios-forestales-en-cerro-cementerio-de-mulchen",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "CONAF presentó Cuenta Pública 2026 de la Reserva Nacional Pampa del Tamarugal junto a comunidades del territorio",
+      "url": "https://www.conaf.cl/conaf-presento-cuenta-publica-2026-de-la-reserva-nacional-pampa-del-tamarugal-junto-a-comunidades-del-territorio/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-presento-cuenta-publica-2026-de-la-reserva-nacional-pampa-del-tamarugal-junto-a-comunidades-del-territorio",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "CONAF Ñuble dota de 124 nuevos árboles y áreas de sombra al Balneario Municipal El Carmen",
+      "url": "https://www.conaf.cl/conaf-nuble-dota-de-124-nuevos-arboles-y-areas-de-sombra-al-balneario-municipal-el-carmen/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-nuble-dota-de-124-nuevos-arboles-y-areas-de-sombra-al-balneario-municipal-el-carmen",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "CONAF Los Ríos presenta Cuenta Pública 2025–2026 del Santuario de la Naturaleza Río Cruces y Chorocamayo",
+      "url": "https://www.conaf.cl/conaf-los-rios-presenta-cuenta-publica-2025-2026-del-santuario-de-la-naturaleza-rio-cruces-y-chorocamayo/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-los-rios-presenta-cuenta-publica-2025-2026-del-santuario-de-la-naturaleza-rio-cruces-y-chorocamayo",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "Ñuble registra 74% de avance en la limpieza de caminos para prevenir incendios forestales",
+      "url": "https://www.conaf.cl/nuble-registra-74-de-avance-en-la-limpieza-de-caminos-para-prevenir-incendios-forestales/?utm_source=rss&utm_medium=rss&utm_campaign=nuble-registra-74-de-avance-en-la-limpieza-de-caminos-para-prevenir-incendios-forestales",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Organización META presenta proyecto de formación ambiental para adolescentes Parque Escuela de Valparaíso",
+      "url": "https://mma.gob.cl/organizacion-meta-presenta-proyecto-de-formacion-ambiental-para-adolescentes-parque-escuela-de-valparaiso/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Seremi del Medio Ambiente llama a productores de Ñuble a realizar declaración REP 2026",
+      "url": "https://mma.gob.cl/seremi-del-medio-ambiente-llama-a-productores-de-nuble-a-realizar-declaracion-rep-2026/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Ministerio del Medio Ambiente inicia proceso de homologación de cuatro áreas protegidas y abre período de información pública",
+      "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-inicia-proceso-de-homologacion-de-cuatro-areas-protegidas-y-abre-periodo-de-informacion-publica/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Comunidades de Futrono, Panguipulli y Lago Ranco se suman al debate sobre la protección de los lagos nor-patagónicos",
+      "url": "https://mma.gob.cl/comunidades-de-futrono-panguipulli-y-lago-ranco-se-suman-al-debate-sobre-la-proteccion-de-los-lagos-nor-patagonicos/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "BioBioChile",
+      "titular": "Un gobierno que resiste el embate de las olas y que aspira a seguir navegando como sea",
+      "url": "https://www.biobiochile.cl/biobiotv/programas/causa-y-efecto/2026/12/09/un-gobierno-que-resiste-el-embate-de-las-olas-y-que-aspira-a-seguir-navegando-como-sea.shtml",
+      "fecha": "2026-12-09",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos"
+    },
+    {
+      "fuente": "Cooperativa",
+      "titular": "Ministro Mas: Esperamos que Navidad sea el inicio de un verano que genere mayor empleo",
+      "url": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/ministro-mas-esperamos-que-navidad-sea-el-inicio-de-un-verano-que/2026-12-09/140609.html",
+      "fecha": "2026-12-09",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags"
     },
     {
       "fuente": "Diario Financiero",
-      "titular": "Superintendencia del Medio Ambiente dice que Anglo American detiene descarga hacia río local",
-      "url": "https://www.df.cl/empresas/mineria/superintendencia-del-medio-ambiente-dice-que-anglo-american-detiene",
-      "fecha": "2026-12-08",
+      "titular": "Los Bronces: persiste preocupación por deshielos y SMA refuerza fiscalización ante nuevo sistema frontal en la RM",
+      "url": "https://www.df.cl/empresas/mineria/los-bronces-persiste-preocupacion-por-deshielos-y-sma-refuerza",
+      "fecha": "2026-12-09",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags"
     },
     {
-      "fuente": "El Ciudadano",
-      "titular": "Dictan nuevas medidas urgentes a Anglo American por contaminación de las aguas: “Determinaremos posibles responsabilidades”, señala SMA",
-      "url": "https://www.elciudadano.com/actualidad/dictan-nuevas-medidas-urgentes-a-anglo-american-por-contaminacion-de-las-aguas-determinaremos-posibles-responsabilidades-senala-sma/12/08/",
-      "fecha": "2026-12-08",
+      "fuente": "Diario Financiero",
+      "titular": "DF al Cierre | SMA dicta medidas urgentes a Anglo American por Los Bronces y Microsoft llama a regular la IA",
+      "url": "https://www.df.cl/df-stream/podcast/df-al-cierre-sma-dicta-medidas-urgentes-a-anglo-american-por-los-bronces",
+      "fecha": "2026-12-09",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Revista Electricidad e Industria",
+      "titular": "SEA presenta a nuevo director regional del Maule y destaca avance en calificación de proyectos renovables",
+      "url": "https://www.revistaei.cl/sea-presenta-a-nuevo-director-regional-del-maule-y-destaca-avance-en-calificacion-de-proyectos-renovables/",
+      "fecha": "2026-12-09",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Mina de cobre paralizada desde 2015 obtiene su RCA y proyecta volver a producir en 2028 con hasta 570 trabajadores",
+      "url": "https://www.redimin.cl/mina-de-cobre-paralizada-desde-2015-obtiene-su-rca-y-proyecta-volver-a-producir-en-2028-con-hasta-570-trabajadores",
+      "fecha": "2026-12-09",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
