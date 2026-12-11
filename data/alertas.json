@@ -1,49 +1,24 @@
 {
-  "fecha_generacion": "2026-12-09T22:28:39.784406-03:00",
-  "total_alertas": 9,
+  "fecha_generacion": "2026-12-11T01:19:45.600141-03:00",
+  "total_alertas": 8,
   "alertas": [
     {
-      "fuente": "1er Tribunal Ambiental",
-      "titular": "Primer Tribunal Ambiental rechaza reclamación interpuesta por Interchile S.A. para rebaja de multa impuesta por la SMA",
-      "url": "https://1ta.cl/primer-tribunal-ambiental-rechaza-reclamacion-interpuesta-por-interchile-s-a-para-rebaja-de-multa-impuesta-por-la-sma/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-rechaza-reclamacion-interpuesta-por-interchile-s-a-para-rebaja-de-multa-impuesta-por-la-sma",
-      "fecha": "2026-12-09",
+      "fuente": "Codex Verde",
+      "titular": "SMA formula cargos a tres sistemas por incumplir metas de neumáticos en 2024",
+      "url": "https://codexverde.cl/sma-formula-cargos-a-tres-sistemas-por-incumplir-metas-de-neumaticos-en-2024/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La sentencia recae en la causa Rol R-148/2025, caratulada “Interchile S.A. con Superintendencia del Medio Ambiente”, la cual se inicia con una acción de Interchile contra la Res. Ex. N°... The post Primer Tribunal Ambiental rechaza reclamación interp",
+      "extracto": "La Superintendencia del Medio Ambiente (SMA) formuló cargos contra tres sistemas de gestión por incumplimiento de metas de neumáticos fuera de uso (NFU) categoría A durante 2024: la Corporación Sistema Colectivo de Gestión de Neumáticos Usados y Fuer",
       "keywords_detectadas": [
-        "SMA",
-        "Tribunal Ambiental"
+        "SMA"
       ]
     },
     {
-      "fuente": "3er Tribunal Ambiental",
-      "titular": "Admítase a trámite «Crossville Fabric Chile S.A con Superintendencia del Medio Ambiente». Rol: R-59-2026",
-      "url": "https://3ta.cl/avisos-sgc/admitase-a-tramite-crossville-fabric-chile-s-a-con-superintendencia-del-medio-ambiente-rol-r-59-2026/",
-      "fecha": "2026-12-09",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Con fecha 09 de diciembre de 2026, admítase a trámite la Reclamación identificada como Crossville Fabric Chile S.A con Superintendencia del Medio Ambiente. (Rol R-59-2026). Acceda al expediente electrónico de la causa en el siguiente link: Enlace",
-      "keywords_detectadas": [
-        "Superintendencia del Medio Ambiente"
-      ]
-    },
-    {
-      "fuente": "3er Tribunal Ambiental",
-      "titular": "Transmisión audiencia causa R-36-2026 «Patricio Segura Ortíz y otros con Servicio de Evaluación Ambiental»",
-      "url": "https://3ta.cl/noticias/transmision-audiencia-causa-r-36-2026-patricio-segura-ortiz-y-otros-con-servicio-de-evaluacion-ambiental/",
-      "fecha": "2026-12-09",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El Tercer Tribunal Ambiental pone a su disposición la transmisión de la audiencia de alegatos, modalidad híbrida, de la causa R-36-2026 «Patricio Segura Ortíz y otros con Servicio de Evaluación Ambiental», el jueves 10 de diciembre, a las 9.00 hrs. M",
-      "keywords_detectadas": [
-        "Servicio de Evaluación Ambiental"
-      ]
-    },
-    {
-      "fuente": "BioBioChile",
-      "titular": "Un gobierno que resiste el embate de las olas y que aspira a seguir navegando como sea",
-      "url": "https://www.biobiochile.cl/biobiotv/programas/causa-y-efecto/2026/12/09/un-gobierno-que-resiste-el-embate-de-las-olas-y-que-aspira-a-seguir-navegando-como-sea.shtml",
-      "fecha": "2026-12-09",
+      "fuente": "Reporte Minero",
+      "titular": "SEA aprobó 34 proyectos por US$3.092 millones en noviembre",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/sea-aprobo-34-proyectos-inversion-us3092-millones-noviembre-2026",
+      "fecha": "2026-12-11",
       "fecha_confiable": false,
       "metodo_extraccion": "links-genericos",
       "extracto": "",
@@ -52,63 +27,78 @@
       ]
     },
     {
-      "fuente": "Cooperativa",
-      "titular": "Ministro Mas: Esperamos que Navidad sea el inicio de un verano que genere mayor empleo",
-      "url": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/ministro-mas-esperamos-que-navidad-sea-el-inicio-de-un-verano-que/2026-12-09/140609.html",
-      "fecha": "2026-12-09",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
+      "fuente": "País Circular",
+      "titular": "SMA formula cargos contra tres sistemas de gestión por incumplimiento de metas de neumáticos en el marco de la Ley REP",
+      "url": "https://www.paiscircular.cl/economia-circular/sma-formula-cargos-contra-tres-sistemas-de-gestion-por-incumplimiento-de-metas-de-neumaticos-en-el-marco-de-la-ley-rep/",
+      "fecha": "2026-12-10",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Las infracciones se clasifican como graves, por lo que los titulares arriesgan multas de hasta 5.000 Unidades Tributarias Anuales (UTA) cada uno, además de la opción de presentar un Programa de Cumplimiento. The post SMA formula cargos contra tres si",
       "keywords_detectadas": [
-        "SEA"
+        "SMA",
+        "Ley REP"
       ]
     },
     {
-      "fuente": "Diario Financiero",
-      "titular": "Los Bronces: persiste preocupación por deshielos y SMA refuerza fiscalización ante nuevo sistema frontal en la RM",
-      "url": "https://www.df.cl/empresas/mineria/los-bronces-persiste-preocupacion-por-deshielos-y-sma-refuerza",
-      "fecha": "2026-12-09",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "La autoridad realizó una nueva inspección para verificar las medidas preventivas de Anglo American, en la faena que actualmente sigue operando,",
+      "fuente": "2do Tribunal Ambiental",
+      "titular": "AHORA: audiencia en reclamación contra la SMA por archivo de denuncia contra cinerario ubicado en Talca",
+      "url": "https://tribunalambiental.cl/audiencia-r-608-2026-archivo-denuncia-cinerario-talca-sma/",
+      "fecha": "2026-12-10",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Estamos desarrollando audiencia en reclamación contra el archivo de una denuncia, por posible elusión al Sistema de Evaluación de Impacto Ambiental (SEIA) del cinerario del cementerio Parque Las Rosas, en Talca. Antecedentes El proyecto consiste en l",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
-      "fuente": "Diario Financiero",
-      "titular": "DF al Cierre | SMA dicta medidas urgentes a Anglo American por Los Bronces y Microsoft llama a regular la IA",
-      "url": "https://www.df.cl/df-stream/podcast/df-al-cierre-sma-dicta-medidas-urgentes-a-anglo-american-por-los-bronces",
-      "fecha": "2026-12-09",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
+      "fuente": "SMA",
+      "titular": "SMA formula cargos contra tres sistemas de gestión por incumplimiento de metas de neumáticos en el marco de la Ley REP",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-tres-sistemas-de-gestion-por-incumplimiento-de-metas-de-neumaticos-en-el-marco-de-la-ley-rep/",
+      "fecha": "2026-12-10",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Se trata de la Corporación Sistema Colectivo de Gestión de Neumáticos Usados y Fuera de Uso NEUVOL, el Sistema Individual de Gestión Sandvik Chile S.A. y el Sistema Individual de Gestión Comercial Agroimec SpA. Las infracciones se clasifican como gra",
       "keywords_detectadas": [
-        "SMA"
+        "SMA",
+        "Ley REP"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Tribunal Ambiental da luz verde a megaproyecto inmobiliario por US$100 millones en Quilicura",
+      "url": "https://www.latercera.com/pulso/noticia/tribunal-rechaza-reclamaciones-de-la-municipalidad-de-quilicura-y-vecinos-contra-proyecto-inmobiliario-por-us100-millones/",
+      "fecha": "2026-12-10",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La iniciativa consiste en la construcción de un conjunto de 50 edificios residenciales de 8 pisos de altura cada uno, los cuales comprenden un total de 1.600 viviendas de uso residencial.",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
       ]
     },
     {
       "fuente": "Revista Electricidad e Industria",
-      "titular": "SEA presenta a nuevo director regional del Maule y destaca avance en calificación de proyectos renovables",
-      "url": "https://www.revistaei.cl/sea-presenta-a-nuevo-director-regional-del-maule-y-destaca-avance-en-calificacion-de-proyectos-renovables/",
-      "fecha": "2026-12-09",
+      "titular": "Tribunal Ambiental rechaza reclamación de Interchile contra la SMA",
+      "url": "https://www.revistaei.cl/tribunal-ambiental-rechaza-reclamacion-de-interchile-contra-la-sma/",
+      "fecha": "2026-12-10",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El ejecutivo, elegido tras un concurso de Alta Dirección Pública, cuenta con más de una década de experiencia en el sector público. La entrada SEA presenta a nuevo director regional del Maule y destaca avance en calificación de proyectos renovables s",
+      "extracto": "La empresa buscaba acceder a una reducción de la sanción por incumplimientos relacionados con el monitoreo de ruido durante la construcción de una línea de transmisión. La entrada Tribunal Ambiental rechaza reclamación de Interchile contra la SMA se ",
       "keywords_detectadas": [
-        "SEA"
+        "SMA",
+        "Tribunal Ambiental"
       ]
     },
     {
-      "fuente": "REDIMIN",
-      "titular": "Mina de cobre paralizada desde 2015 obtiene su RCA y proyecta volver a producir en 2028 con hasta 570 trabajadores",
-      "url": "https://www.redimin.cl/mina-de-cobre-paralizada-desde-2015-obtiene-su-rca-y-proyecta-volver-a-producir-en-2028-con-hasta-570-trabajadores",
-      "fecha": "2026-12-09",
+      "fuente": "Revista Electricidad e Industria",
+      "titular": "Firma alemana SMA presenta solución híbrida para fortalecer la estabilidad del sistema eléctrico chileno",
+      "url": "https://www.revistaei.cl/firma-alemana-sma-presenta-solucion-hibrida-para-fortalecer-la-estabilidad-del-sistema-electrico-chileno/",
+      "fecha": "2026-12-10",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La RCA despeja un trámite, pero Sagasca aún debe rehabilitar una infraestructura minera que lleva más de una década sin operar.",
+      "extracto": "El lanzamiento reunió a autoridades, representantes de la industria y especialistas del sector energético. La entrada Firma alemana SMA presenta solución híbrida para fortalecer la estabilidad del sistema eléctrico chileno se publicó primero en Revis",
       "keywords_detectadas": [
-        "RCA"
+        "SMA"
       ]
     }
   ]
