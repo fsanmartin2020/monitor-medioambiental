@@ -1,104 +1,102 @@
 {
-  "fecha_generacion": "2026-12-11T01:19:45.600141-03:00",
+  "fecha_generacion": "2026-12-12T01:15:14.081533-03:00",
   "total_alertas": 8,
   "alertas": [
     {
-      "fuente": "Codex Verde",
-      "titular": "SMA formula cargos a tres sistemas por incumplir metas de neumáticos en 2024",
-      "url": "https://codexverde.cl/sma-formula-cargos-a-tres-sistemas-por-incumplir-metas-de-neumaticos-en-2024/",
-      "fecha": "2026-12-11",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La Superintendencia del Medio Ambiente (SMA) formuló cargos contra tres sistemas de gestión por incumplimiento de metas de neumáticos fuera de uso (NFU) categoría A durante 2024: la Corporación Sistema Colectivo de Gestión de Neumáticos Usados y Fuer",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "Reporte Minero",
-      "titular": "SEA aprobó 34 proyectos por US$3.092 millones en noviembre",
-      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/sea-aprobo-34-proyectos-inversion-us3092-millones-noviembre-2026",
-      "fecha": "2026-12-11",
+      "fuente": "El Mostrador",
+      "titular": "Contaminación del Mapocho: SMA cita nuevamente a declarar a tres ejecutivos de Los Bronces",
+      "url": "https://www.elmostrador.cl/noticias/pais/2026/12/11/contaminacion-del-mapocho-sma-cita-nuevamente-a-declarar-a-tres-ejecutivos-de-los-bronces/",
+      "fecha": "2026-12-12",
       "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos",
+      "metodo_extraccion": "article-tags",
       "extracto": "",
       "keywords_detectadas": [
-        "SEA"
-      ]
-    },
-    {
-      "fuente": "País Circular",
-      "titular": "SMA formula cargos contra tres sistemas de gestión por incumplimiento de metas de neumáticos en el marco de la Ley REP",
-      "url": "https://www.paiscircular.cl/economia-circular/sma-formula-cargos-contra-tres-sistemas-de-gestion-por-incumplimiento-de-metas-de-neumaticos-en-el-marco-de-la-ley-rep/",
-      "fecha": "2026-12-10",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Las infracciones se clasifican como graves, por lo que los titulares arriesgan multas de hasta 5.000 Unidades Tributarias Anuales (UTA) cada uno, además de la opción de presentar un Programa de Cumplimiento. The post SMA formula cargos contra tres si",
-      "keywords_detectadas": [
-        "SMA",
-        "Ley REP"
-      ]
-    },
-    {
-      "fuente": "2do Tribunal Ambiental",
-      "titular": "AHORA: audiencia en reclamación contra la SMA por archivo de denuncia contra cinerario ubicado en Talca",
-      "url": "https://tribunalambiental.cl/audiencia-r-608-2026-archivo-denuncia-cinerario-talca-sma/",
-      "fecha": "2026-12-10",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Estamos desarrollando audiencia en reclamación contra el archivo de una denuncia, por posible elusión al Sistema de Evaluación de Impacto Ambiental (SEIA) del cinerario del cementerio Parque Las Rosas, en Talca. Antecedentes El proyecto consiste en l",
-      "keywords_detectadas": [
         "SMA"
       ]
     },
     {
-      "fuente": "SMA",
-      "titular": "SMA formula cargos contra tres sistemas de gestión por incumplimiento de metas de neumáticos en el marco de la Ley REP",
-      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-tres-sistemas-de-gestion-por-incumplimiento-de-metas-de-neumaticos-en-el-marco-de-la-ley-rep/",
-      "fecha": "2026-12-10",
+      "fuente": "Terram",
+      "titular": "[Tercer Tribunal Ambiental] Tribunal Ambiental acogió reclamaciones en contra de la SMA que aprobó Programa de Cumplimiento del Centro de Salmones “Obstrucción”",
+      "url": "https://www.terram.cl/tercer-tribunal-ambiental-tribunal-ambiental-acogio-reclamaciones-en-contra-de-la-sma-que-aprobo-programa-de-cumplimiento-del-centro-de-salmones-obstruccion/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Se trata de la Corporación Sistema Colectivo de Gestión de Neumáticos Usados y Fuera de Uso NEUVOL, el Sistema Individual de Gestión Sandvik Chile S.A. y el Sistema Individual de Gestión Comercial Agroimec SpA. Las infracciones se clasifican como gra",
+      "extracto": "La SMA aprobó y corrigió de oficio el Programa de Cumplimiento (PdC) presentado por Australis Mar S.A. en el marco del procedimiento administrativo sancionador por sobreproducción. Fuente: Tribunal Ambiental, 7 de diciembre de 2026.",
       "keywords_detectadas": [
         "SMA",
-        "Ley REP"
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "Australis Mar S.A. busca revertir el rechazo de la Superintendencia del Medio Ambiente a su Programa de Cumplimiento en CES Moraleda",
+      "url": "https://3ta.cl/noticias/australis-mar-s-a-busca-revertir-el-rechazo-de-la-superintendencia-del-medio-ambiente-a-su-programa-de-cumplimiento-en-ces-moraleda/",
+      "fecha": "2026-12-11",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La Superintendencia del Medio Ambiente rechazó el recurso administrativo de reposición presentado por la empresa, en el marco de un procedimiento de autodenuncia por sobreproducción en el Centro de Salmones “Moraleda” en Aysén. En la audiencia realiz",
+      "keywords_detectadas": [
+        "Superintendencia del Medio Ambiente"
       ]
     },
     {
       "fuente": "La Tercera",
-      "titular": "Tribunal Ambiental da luz verde a megaproyecto inmobiliario por US$100 millones en Quilicura",
-      "url": "https://www.latercera.com/pulso/noticia/tribunal-rechaza-reclamaciones-de-la-municipalidad-de-quilicura-y-vecinos-contra-proyecto-inmobiliario-por-us100-millones/",
-      "fecha": "2026-12-10",
+      "titular": "Contaminación del río Mapocho: vecinos denuncian a Anglo American ante la SMA solicitando sanciones y medidas urgentes",
+      "url": "https://www.latercera.com/nacional/noticia/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-solicitando-sanciones-y-medidas-urgentes/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La iniciativa consiste en la construcción de un conjunto de 50 edificios residenciales de 8 pisos de altura cada uno, los cuales comprenden un total de 1.600 viviendas de uso residencial.",
-      "keywords_detectadas": [
-        "Tribunal Ambiental"
-      ]
-    },
-    {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "Tribunal Ambiental rechaza reclamación de Interchile contra la SMA",
-      "url": "https://www.revistaei.cl/tribunal-ambiental-rechaza-reclamacion-de-interchile-contra-la-sma/",
-      "fecha": "2026-12-10",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La empresa buscaba acceder a una reducción de la sanción por incumplimientos relacionados con el monitoreo de ruido durante la construcción de una línea de transmisión. La entrada Tribunal Ambiental rechaza reclamación de Interchile contra la SMA se ",
-      "keywords_detectadas": [
-        "SMA",
-        "Tribunal Ambiental"
-      ]
-    },
-    {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "Firma alemana SMA presenta solución híbrida para fortalecer la estabilidad del sistema eléctrico chileno",
-      "url": "https://www.revistaei.cl/firma-alemana-sma-presenta-solucion-hibrida-para-fortalecer-la-estabilidad-del-sistema-electrico-chileno/",
-      "fecha": "2026-12-10",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El lanzamiento reunió a autoridades, representantes de la industria y especialistas del sector energético. La entrada Firma alemana SMA presenta solución híbrida para fortalecer la estabilidad del sistema eléctrico chileno se publicó primero en Revis",
+      "extracto": "En la denuncia también se plantea implementar monitoreos ambientales independientes e investigar la eventual contaminación de las aguas subterráneas, así como remitir los antecedentes al Ministerio Público para investigar eventuales delitos ambiental",
       "keywords_detectadas": [
         "SMA"
+      ]
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Australis Mar impugna rechazo de la SMA a su programa de cumplimiento por sobreproducción de salmones en Aysén",
+      "url": "https://www.diarioconstitucional.cl/ambiental/australis-mar-impugna-rechazo-de-la-sma-a-su-programa-de-cumplimiento-por-sobreproduccion-de",
+      "fecha": "2026-12-11",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La empresa cuestionó la evaluación de las medidas propuestas para abordar la sobreproducción en el centro de cultivo Moraleda, alegó la prescripción de uno de los cargos y solicitó retrotraer el procedimiento sancionatorio. La autoridad ambiental def",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Revista Electricidad e Industria",
+      "titular": "Segundo Tribunal Ambiental aborda los desafíos de la justicia ante la transición energética en foro internacional",
+      "url": "https://www.revistaei.cl/segundo-tribunal-ambiental-aborda-los-desafios-de-la-justicia-ante-la-transicion-energetica-en-foro-internacional/",
+      "fecha": "2026-12-11",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El encuentro se desarrolló en cuatro paneles temáticos, en el que confluyeron las distintas perspectivas jurídicas, científicas, económicas y territoriales. La entrada Segundo Tribunal Ambiental aborda los desafíos de la justicia ante la transición e",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Los Bronces enfrenta un nuevo riesgo por las lluvias y el deshielo: SMA intensifica fiscalización y Anglo American construye cuatro diques",
+      "url": "https://www.redimin.cl/los-bronces-enfrenta-un-nuevo-riesgo-por-las-lluvias-y-el-deshielo-sma-intensifica-fiscalizacion-y-anglo-american-construye-cuatro-diques",
+      "fecha": "2026-12-11",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La SMA inspeccionó Los Bronces el 9 de diciembre tras cesar las descargas al río San Francisco; el ingreso de agua por deshielos subió de 800 a 2.800 m³/h y Anglo American construye cuatro diques ante lluvias previstas del 11 al 13.",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Deep Sea Minerals avanza en su plan para explorar 147.368 kilómetros cuadrados del fondo marino en busca de minerales críticos",
+      "url": "https://www.redimin.cl/deep-sea-minerals-avanza-en-su-plan-para-explorar-147-368-kilometros-cuadrados-del-fondo-marino-en-busca-de-minerales-criticos",
+      "fecha": "2026-12-11",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "NOAA consideró completa la información de American Deep Sea Minerals para tramitar la exploración de 147.368 km² en Clarion-Clipperton; aún no es una licencia y la empresa espera una decisión de certificación antes de abril de 2027.",
+      "keywords_detectadas": [
+        "SEA"
       ]
     }
   ]

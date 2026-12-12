@@ -1,301 +1,269 @@
 {
-  "fecha_actualizacion": "2026-12-11T01:19:45.581427-03:00",
-  "total": 37,
+  "fecha_actualizacion": "2026-12-12T01:15:14.069432-03:00",
+  "total": 33,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "Codex Verde",
-      "titular": "SMA formula cargos a tres sistemas por incumplir metas de neumáticos en 2024",
-      "url": "https://codexverde.cl/sma-formula-cargos-a-tres-sistemas-por-incumplir-metas-de-neumaticos-en-2024/",
-      "fecha": "2026-12-11",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Reporte Minero",
-      "titular": "SEA aprobó 34 proyectos por US$3.092 millones en noviembre",
-      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/sea-aprobo-34-proyectos-inversion-us3092-millones-noviembre-2026",
-      "fecha": "2026-12-11",
+      "fuente": "El Mostrador",
+      "titular": "Contaminación del Mapocho: SMA cita nuevamente a declarar a tres ejecutivos de Los Bronces",
+      "url": "https://www.elmostrador.cl/noticias/pais/2026/12/11/contaminacion-del-mapocho-sma-cita-nuevamente-a-declarar-a-tres-ejecutivos-de-los-bronces/",
+      "fecha": "2026-12-12",
       "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos"
+      "metodo_extraccion": "article-tags"
     },
     {
       "fuente": "País Circular",
-      "titular": "Bioelements amplía su negocio de empaques sostenibles con llegada a Europa y uso de IA predictiva",
-      "url": "https://www.paiscircular.cl/empresa-e-innovacion/bioelements-amplia-su-negocio-de-empaques-sostenibles-con-llegada-a-europa-y-uso-de-ia-predictiva/",
-      "fecha": "2026-12-10",
+      "titular": "Cómo descargar aplicaciones de casino y apuestas en Android (APK) e iOS en Chile de forma segura",
+      "url": "https://www.paiscircular.cl/tendencias/como-descargar-aplicaciones-de-casino-y-apuestas-en-android-apk-e-ios-en-chile-de-forma-segura/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "País Circular",
-      "titular": "SMA formula cargos contra tres sistemas de gestión por incumplimiento de metas de neumáticos en el marco de la Ley REP",
-      "url": "https://www.paiscircular.cl/economia-circular/sma-formula-cargos-contra-tres-sistemas-de-gestion-por-incumplimiento-de-metas-de-neumaticos-en-el-marco-de-la-ley-rep/",
-      "fecha": "2026-12-10",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "País Circular",
-      "titular": "Alianza Chile-Bélgica: Las claves tras la carrera por llevar la Secretaría del Tratado de Alta Mar a Valparaíso",
-      "url": "https://www.paiscircular.cl/biodiversidad/alianza-chile-belgica-las-claves-tras-la-carrera-por-llevar-la-secretaria-del-tratado-de-alta-mar-a-valparaiso/",
-      "fecha": "2026-12-10",
+      "titular": "Decopalets: el emprendimiento magallánico que convierte palets en desuso en productos para hogar y empresas",
+      "url": "https://www.paiscircular.cl/economia-circular/decopalets/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Chile Desarrollo Sustentable",
-      "titular": "Ministerio del Medio Ambiente inicia proceso de homologación de cuatro áreas protegidas y abre período de información pública",
-      "url": "https://www.chiledesarrollosustentable.cl/ministerio-del-medio-ambiente-inicia-proceso-de-homologacion-de-cuatro-areas-protegidas-y-abre-periodo-de-informacion-publica/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-del-medio-ambiente-inicia-proceso-de-homologacion-de-cuatro-areas-protegidas-y-abre-periodo-de-informacion-publica",
-      "fecha": "2026-12-10",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Chile Desarrollo Sustentable",
-      "titular": "Energía y Desarrollo Social y Familia llaman a postular al Subsidio Eléctrico y detallan canales presenciales de solicitud",
-      "url": "https://www.chiledesarrollosustentable.cl/energia-y-desarrollo-social-y-familia-llaman-a-postular-al-subsidio-electrico-y-detallan-canales-presenciales-de-solicitud/?utm_source=rss&utm_medium=rss&utm_campaign=energia-y-desarrollo-social-y-familia-llaman-a-postular-al-subsidio-electrico-y-detallan-canales-presenciales-de-solicitud",
-      "fecha": "2026-12-10",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Codex Verde",
-      "titular": "Personas defensoras ambientales en Chile: 72 agresiones y un proyecto de protección aún en estudio",
-      "url": "https://codexverde.cl/personas-defensoras-ambientales-en-chile-72-agresiones-y-un-proyecto-de-proteccion-aun-en-estudio/",
-      "fecha": "2026-12-10",
+      "titular": "Día Internacional de las Montañas 2026",
+      "url": "https://www.chiledesarrollosustentable.cl/dia-internacional-de-las-montanas-2026/?utm_source=rss&utm_medium=rss&utm_campaign=dia-internacional-de-las-montanas-2026",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "CR2 - Centro de Ciencia del Clima",
-      "titular": "Investigadores del CR2, junto a municipios y funcionarios de emergencias analizaron propuesta científica para perfeccionar las evacuaciones ante incendios de interfaz urbano-rural",
-      "url": "https://www.cr2.cl/investigadores-del-cr2-junto-a-municipios-y-funcionarios-de-emergencias-analizaron-propuesta-cientifica-para-perfeccionar-las-evacuaciones-ante-incendios-de-interfaz-urbano-rural/",
-      "fecha": "2026-12-10",
+      "titular": "U. de Chile, municipios y equipos de emergencia analizan propuesta científica para mejorar evacuaciones ante incendios de interfaz (U. de Chile)",
+      "url": "https://www.cr2.cl/u-de-chile-municipios-y-equipos-de-emergencia-analizan-propuesta-cientifica-para-mejorar-evacuaciones-ante-incendios-de-interfaz-u-de-chile/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "SEOBirdLife publica el primer censo de aves reproductoras de alta montaña",
-      "url": "https://efeverde.com/seobirdlife-primer-censo-aves-reproductoras-alta-montana/",
-      "fecha": "2026-12-10",
+      "titular": "Más de 2.600 investigadores piden mantener un Ministerio de Ciencia para liderar reformas",
+      "url": "https://efeverde.com/investigadores-piden-mantener-ministerio-de-ciencia-para-liderar-reformas/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "La Conferencia de la ONU sobre el Agua cierra con la advertencia del impacto de conflictos en la seguridad hídrica",
-      "url": "https://efeverde.com/conferencia-onu-sobre-agua-cierra-impacto-conflictos-en-seguridad-hidrica/",
-      "fecha": "2026-12-10",
+      "titular": "Detectan una mancha de productos oleosos durante los trabajos de nivelación del Med Emre",
+      "url": "https://efeverde.com/detectan-mancha-productos-oleosos-med-emre/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "La ONU alerta de que la degradación de la tierra y la sequía amenazan el suministro de alimentos",
-      "url": "https://efeverde.com/onu-alerta-degradacion-tierra-sequia-amenazan-suministro-alimentos/",
-      "fecha": "2026-12-10",
+      "titular": "Drones: un recurso para instalar balizas y proteger a las aves en las Marismas de Santoña (Cantabria)",
+      "url": "https://efeverde.com/drones-recurso-para-instalar-balizas-y-proteger-aves-en-marismas-santona/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Noviembre de 2026, el quinto más cálido de serie histórica en España con 11,3 grados de temperatura media",
-      "url": "https://efeverde.com/noviembre-2026-quinto-mas-calido-de-serie-historica-en-espana/",
-      "fecha": "2026-12-10",
+      "titular": "Muere Punch, el macaco japonés que se viralizó por su peluche",
+      "url": "https://efeverde.com/muere-punch-macaco-japones-peluche/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Los incendios de Indonesia queman más de 3,5 millones de hectáreas, un récord histórico",
-      "url": "https://efeverde.com/los-incendios-de-indonesia-queman-mas-de-35-millones-de-hectareas-un-record-historico/",
-      "fecha": "2026-12-10",
+      "titular": "Los mosquitos prefieren a las personas que beben cerveza y comparten cama",
+      "url": "https://efeverde.com/mosquitos-prefieren-personas-que-beben-cerveza-y-comparten-cama/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "‘Matar a un oso’: la serie sobre el caso de Cachou que retrata las fracturas sociales",
-      "url": "https://efeverde.com/matar-a-un-oso-la-serie-sobre-el-caso-de-cachou-que-retrata-las-fracturas-sociales/",
-      "fecha": "2026-12-10",
+      "titular": "Reclaman la creación de un Comisario de la Naturaleza que defienda las directivas de Aves y Hábitats",
+      "url": "https://efeverde.com/reclaman-la-creacion-de-un-comisario-de-la-naturaleza-que-defienda-las-directivas-de-aves-y-habitats/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "El 2027 será «con seguridad» el año más caluroso jamás registrado, según la Oficina de Meterología de  Reino Unido",
-      "url": "https://efeverde.com/el-2027-sera-con-seguridad-el-ano-mas-caluroso-jamas-registrado-segun-la-oficina-de-meterologia-de-reino-unido/",
-      "fecha": "2026-12-10",
+      "titular": "‘AvesMaps’: una aplicación que vigila las amenazas a las aves en España",
+      "url": "https://efeverde.com/avesmaps-una-aplicacion-que-vigila-las-amenazas-a-las-aves-en-espana/",
+      "fecha": "2026-12-11",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "El lince, solitario pero no tanto. Un estudio revela que establece vínculos más allá de la madre",
+      "url": "https://efeverde.com/el-lince-solitario-pero-no-tanto-un-estudio-revela-que-establece-vinculos-mas-alla-de-la-madre/",
+      "fecha": "2026-12-11",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "El Parlamento de Canarias asume «la tarea suprema» de legislar para proteger su Biodiversidad",
+      "url": "https://efeverde.com/el-parlamento-de-canarias-asume-la-tarea-suprema-de-legislar-para-proteger-su-biodiversidad/",
+      "fecha": "2026-12-11",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Centros de datos en España: al menos 29 proyectos barajan funcionar con gas natural",
+      "url": "https://efeverde.com/centros-de-datos-en-espana-29-proyectos-barajan-funcionar-con-gas-natural/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[BiobioChile] Ácido en ladera, agua limpia a los desechos y medidor roto: la cifra que Anglo American debió corregir",
-      "url": "https://www.terram.cl/biobiochile-acido-en-ladera-agua-limpia-a-los-desechos-y-medidor-roto-la-cifra-que-anglo-american-debio-corregir/",
-      "fecha": "2026-12-10",
+      "titular": "[Tercer Tribunal Ambiental] Tribunal Ambiental acogió reclamaciones en contra de la SMA que aprobó Programa de Cumplimiento del Centro de Salmones “Obstrucción”",
+      "url": "https://www.terram.cl/tercer-tribunal-ambiental-tribunal-ambiental-acogio-reclamaciones-en-contra-de-la-sma-que-aprobo-programa-de-cumplimiento-del-centro-de-salmones-obstruccion/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[El Desconcierto] Satélite detecta desde el espacio contaminación de planta que abastece a gran data center de una IA",
-      "url": "https://www.terram.cl/el-desconcierto-satelite-detecta-desde-el-espacio-contaminacion-de-planta-que-abastece-a-gran-data-center-de-una-ia/",
-      "fecha": "2026-12-10",
+      "titular": "[El Mostrador] Santa Juana concentra el mayor número de solicitudes de concesiones de exploración vinculadas a tierras raras del país",
+      "url": "https://www.terram.cl/el-mostrador-santa-juana-concentra-el-mayor-numero-de-solicitudes-de-concesiones-de-exploracion-vinculadas-a-tierras-raras-del-pais/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[Ladera Sur] ¿Qué está pasando en el humedal de Batuco? Preocupación por manchas en el agua y muerte de fauna",
-      "url": "https://www.terram.cl/ladera-sur-que-esta-pasando-en-el-humedal-de-batuco-preocupacion-por-manchas-en-el-agua-y-muerte-de-fauna/",
-      "fecha": "2026-12-10",
+      "titular": "[MMA] Ministerio del Medio Ambiente inicia proceso de homologación de cuatro áreas protegidas y abre período de información pública",
+      "url": "https://www.terram.cl/mma-ministerio-del-medio-ambiente-inicia-proceso-de-homologacion-de-cuatro-areas-protegidas-y-abre-periodo-de-informacion-publica/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[Austerra] La escasa protección de los ríos de Chile: solo el 11,3% de su superficie está dentro de áreas protegidas",
-      "url": "https://www.terram.cl/austerra-la-escasa-proteccion-de-los-rios-de-chile-solo-el-113-de-su-superficie-esta-dentro-de-areas-protegidas/",
-      "fecha": "2026-12-10",
+      "titular": "[El Desconcierto] Contaminación en río Mapocho: Organizaciones ingresan denuncia contra Anglo American por riesgo de salud en la RM",
+      "url": "https://www.terram.cl/el-desconcierto-contaminacion-en-rio-mapocho-organizaciones-ingresan-denuncia-contra-anglo-american-por-riesgo-de-salud-en-la-rm/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[U de Chile] Estudio preliminar identifica seis especies de plantas amenazadas y un alto nivel de endemismo en Las Cardas",
-      "url": "https://www.terram.cl/u-de-chile-estudio-preliminar-identifica-seis-especies-de-plantas-amenazadas-y-un-alto-nivel-de-endemismo-en-las-cardas/",
-      "fecha": "2026-12-10",
+      "titular": "[Cooperativa Ciencia] La vida secreta del huiro gigante, al descubierto gracias a estudio chileno",
+      "url": "https://www.terram.cl/cooperativa-ciencia-la-vida-secreta-del-huiro-gigante-al-descubierto-gracias-a-estudio-chileno/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[EFE VERDE] El agujero de la capa de ozono de 2026, el tercero más grande registrado, se ha cerrado",
-      "url": "https://www.terram.cl/efe-verdeel-agujero-de-la-capa-de-ozono-de-2026-el-tercero-mas-grande-registrado-se-ha-cerrado/",
-      "fecha": "2026-12-10",
+      "titular": "[Mongabay] El Niño en Latinoamérica: Perú y Ecuador bajo el agua mientras se advierten sequías en Colombia, Centroamérica y la Amazonía",
+      "url": "https://www.terram.cl/mongabay-el-nino-en-latinoamerica-peru-y-ecuador-bajo-el-agua-mientras-se-advierten-sequias-en-colombia-centroamerica-y-la-amazonia/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "2do Tribunal Ambiental",
-      "titular": "AHORA: audiencia en reclamación contra la SMA por archivo de denuncia contra cinerario ubicado en Talca",
-      "url": "https://tribunalambiental.cl/audiencia-r-608-2026-archivo-denuncia-cinerario-talca-sma/",
-      "fecha": "2026-12-10",
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "Se abren concursos públicos para relator/a grado 10 y asesor/a en ciencias grado 10",
+      "url": "https://1ta.cl/se-abren-concursos-publicos-para-relator-a-grado-10-y-asesor-a-en-ciencias-grado-10/?utm_source=rss&utm_medium=rss&utm_campaign=se-abren-concursos-publicos-para-relator-a-grado-10-y-asesor-a-en-ciencias-grado-10",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "3er Tribunal Ambiental",
-      "titular": "Turno medidas provisionales 30/11/2026",
-      "url": "https://3ta.cl/turno-de-ministros/turno-medidas-provisionales-30-11-2026/",
-      "fecha": "2026-12-10",
+      "titular": "Australis Mar S.A. busca revertir el rechazo de la Superintendencia del Medio Ambiente a su Programa de Cumplimiento en CES Moraleda",
+      "url": "https://3ta.cl/noticias/australis-mar-s-a-busca-revertir-el-rechazo-de-la-superintendencia-del-medio-ambiente-a-su-programa-de-cumplimiento-en-ces-moraleda/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "SERNAPESCA",
-      "titular": "Proceso de seleccion para la provision del cargo de profesional de apoyo de la unidad de finanzas subdireccion administrativa a contrata asimilado a grado 15 de la e u s direccion nacional",
-      "url": "https://www.sernapesca.cl/trabaje-con-nosotros/proceso-de-seleccion-para-la-provision-del-cargo-de-profesional-de-apoyo-de-la-unidad-de-finanzas-subdireccion-administrativa-a-contrata-asimilado-a-grado-15-de-la-e-u-s-direccion-nacional/",
-      "fecha": "2026-12-10",
+      "titular": "Consejos de la sociedad civil cosoc",
+      "url": "https://www.sernapesca.cl/participacion_ciudadana/consejos-de-la-sociedad-civil-cosoc/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "sitemap"
     },
     {
-      "fuente": "CONAF",
-      "titular": "Entregan cuatro camionetas 4×4 a CONAF Atacama",
-      "url": "https://www.conaf.cl/entregan-cuatro-camionetas-4x4-a-conaf-atacama/?utm_source=rss&utm_medium=rss&utm_campaign=entregan-cuatro-camionetas-4x4-a-conaf-atacama",
-      "fecha": "2026-12-10",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "Ministerio de Agricultura llama a productores a contratar a tiempo el seguro forestal con subsidio estatal de Agroseguros",
-      "url": "https://www.conaf.cl/ministerio-de-agricultura-llama-a-productores-a-contratar-a-tiempo-el-seguro-forestal-con-subsidio-estatal-de-agroseguros/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-de-agricultura-llama-a-productores-a-contratar-a-tiempo-el-seguro-forestal-con-subsidio-estatal-de-agroseguros",
-      "fecha": "2026-12-10",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "Mujeres mapuche-huilliche de Osorno aprenden a elaborar aceites esenciales con plantas nativas",
-      "url": "https://www.conaf.cl/mujeres-mapuche-huilliche-de-osorno-aprenden-a-elaborar-aceites-esenciales-con-plantas-nativas/?utm_source=rss&utm_medium=rss&utm_campaign=mujeres-mapuche-huilliche-de-osorno-aprenden-a-elaborar-aceites-esenciales-con-plantas-nativas",
-      "fecha": "2026-12-10",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "SMA",
-      "titular": "SMA formula cargos contra tres sistemas de gestión por incumplimiento de metas de neumáticos en el marco de la Ley REP",
-      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-tres-sistemas-de-gestion-por-incumplimiento-de-metas-de-neumaticos-en-el-marco-de-la-ley-rep/",
-      "fecha": "2026-12-10",
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Nueve proyectos ambientales fueron ejecutados por organizaciones de Ñuble con apoyo del Ministerio del Medio Ambiente",
+      "url": "https://mma.gob.cl/nueve-proyectos-ambientales-fueron-ejecutados-por-organizaciones-de-nuble-con-apoyo-del-ministerio-del-medio-ambiente/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Inauguran mural educativo en la Escuela Laura Matus de Doñihue para promover la protección de los gruñidores de la zona central",
-      "url": "https://mma.gob.cl/inauguran-mural-educativo-en-la-escuela-laura-matus-de-donihue-para-promover-la-proteccion-de-los-grunidores-de-la-zona-central/",
-      "fecha": "2026-12-10",
+      "titular": "Pescadores artesanales de Chepu inauguran Zona Voluntaria de Protección para recuperar ecosistemas marino-costeros",
+      "url": "https://mma.gob.cl/pescadores-artesanales-de-chepu-inauguran-zona-voluntaria-de-proteccion-para-recuperar-ecosistemas-marino-costeros/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Seremi del Medio Ambiente impulsa agenda REgenera Chile en gira con gestores de residuos de Aysén",
-      "url": "https://mma.gob.cl/seremi-del-medio-ambiente-impulsa-agenda-regenera-chile-en-gira-con-gestores-de-residuos-de-aysen/",
-      "fecha": "2026-12-10",
+      "titular": "Comunidades costeras de Aysén proyectan desafíos de desarrollo sostenible tras cierre del proyecto GEF- FAO Gobernanza Marino-Costera",
+      "url": "https://mma.gob.cl/comunidades-costeras-de-aysen-proyectan-desafios-de-desarrollo-sostenible-tras-cierre-del-proyecto-gef-fao-gobernanza-marino-costera/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Finaliza proyecto FPA que promueve la valorización de residuos orgánicos en San Clemente",
-      "url": "https://mma.gob.cl/finaliza-proyecto-fpa-que-promueve-la-valorizacion-de-residuos-organicos-en-san-clemente/",
-      "fecha": "2026-12-10",
+      "titular": "Colegio de Villa Alemana inaugura suculentario educativo para fortalecer la educación ambiental y uso eficiente del agua",
+      "url": "https://mma.gob.cl/colegio-de-villa-alemana-inaugura-suculentario-educativo-para-fortalecer-la-educacion-ambiental-y-uso-eficiente-del-agua/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "La Tercera",
-      "titular": "Por el doblete: Colo Colo supera de principio a fin a O’Higgins y se encontrará con la U en la final de la Copa Chile",
-      "url": "https://www.latercera.com/el-deportivo/noticia/por-el-doblete-colo-colo-supera-de-principio-a-fin-a-ohiggins-y-se-encontrara-con-la-u-en-la-final-de-la-copa-chile/",
-      "fecha": "2026-12-10",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Tribunal Ambiental da luz verde a megaproyecto inmobiliario por US$100 millones en Quilicura",
-      "url": "https://www.latercera.com/pulso/noticia/tribunal-rechaza-reclamaciones-de-la-municipalidad-de-quilicura-y-vecinos-contra-proyecto-inmobiliario-por-us100-millones/",
-      "fecha": "2026-12-10",
+      "titular": "Contaminación del río Mapocho: vecinos denuncian a Anglo American ante la SMA solicitando sanciones y medidas urgentes",
+      "url": "https://www.latercera.com/nacional/noticia/contaminacion-del-rio-mapocho-vecinos-denuncian-a-anglo-american-ante-la-sma-solicitando-sanciones-y-medidas-urgentes/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Diario Constitucional",
-      "titular": "Condenan a 10 años y un día de presidio efectivo a hombre que abusó sexualmente de su tía adulta mayor con alzheimer en San Fernando",
-      "url": "https://www.diarioconstitucional.cl/judicial/condenan-a-10-anos-y-un-dia-de-presidio-efectivo-a-hombre-que-abuso-sexualmente-de-su-tia-adulta",
-      "fecha": "2026-12-10",
+      "titular": "Australis Mar impugna rechazo de la SMA a su programa de cumplimiento por sobreproducción de salmones en Aysén",
+      "url": "https://www.diarioconstitucional.cl/ambiental/australis-mar-impugna-rechazo-de-la-sma-a-su-programa-de-cumplimiento-por-sobreproduccion-de",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Revista Electricidad e Industria",
-      "titular": "Tribunal Ambiental rechaza reclamación de Interchile contra la SMA",
-      "url": "https://www.revistaei.cl/tribunal-ambiental-rechaza-reclamacion-de-interchile-contra-la-sma/",
-      "fecha": "2026-12-10",
+      "titular": "Segundo Tribunal Ambiental aborda los desafíos de la justicia ante la transición energética en foro internacional",
+      "url": "https://www.revistaei.cl/segundo-tribunal-ambiental-aborda-los-desafios-de-la-justicia-ante-la-transicion-energetica-en-foro-internacional/",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "Firma alemana SMA presenta solución híbrida para fortalecer la estabilidad del sistema eléctrico chileno",
-      "url": "https://www.revistaei.cl/firma-alemana-sma-presenta-solucion-hibrida-para-fortalecer-la-estabilidad-del-sistema-electrico-chileno/",
-      "fecha": "2026-12-10",
+      "fuente": "REDIMIN",
+      "titular": "Los Bronces enfrenta un nuevo riesgo por las lluvias y el deshielo: SMA intensifica fiscalización y Anglo American construye cuatro diques",
+      "url": "https://www.redimin.cl/los-bronces-enfrenta-un-nuevo-riesgo-por-las-lluvias-y-el-deshielo-sma-intensifica-fiscalizacion-y-anglo-american-construye-cuatro-diques",
+      "fecha": "2026-12-11",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Deep Sea Minerals avanza en su plan para explorar 147.368 kilómetros cuadrados del fondo marino en busca de minerales críticos",
+      "url": "https://www.redimin.cl/deep-sea-minerals-avanza-en-su-plan-para-explorar-147-368-kilometros-cuadrados-del-fondo-marino-en-busca-de-minerales-criticos",
+      "fecha": "2026-12-11",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
