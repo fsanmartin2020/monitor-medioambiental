@@ -1,41 +1,17 @@
 {
-  "fecha_generacion": "2026-12-12T23:43:54.758954-03:00",
-  "total_alertas": 3,
+  "fecha_generacion": "2026-12-13T23:33:55.941504-03:00",
+  "total_alertas": 1,
   "alertas": [
     {
-      "fuente": "Cooperativa",
-      "titular": "SMA citó a Anglo American para que entregue antecedentes de Los Bronces",
-      "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/sma-cito-a-anglo-american-para-que-entregue-antecedentes-de-los-bronces/2026-12-12/134525.html",
-      "fecha": "2026-12-12",
+      "fuente": "El Dínamo",
+      "titular": "Luisa Durán toma distancia de eventuales retornos de Bachelet y Boric: \"No creo que sea bueno que la gente vuelva\"",
+      "url": "https://www.eldinamo.cl/politica/2026/12/13/luisa-duran-toma-distancia-de-eventuales-retornos-de-bachelet-y-boric-no-creo-que-sea-bueno-que-la-gente-vuelva/",
+      "fecha": "2026-12-13",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
-      "extracto": "",
+      "extracto": "La esposa de Ricardo Lagos y ex primera dama también repasó la historia entre su marido y Gabriel Boric. “No lo sé, tendría que verlo”, dijo cuando se le consultó si votaría por el expresidente.",
       "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Segundo Tribunal Ambiental mantiene aprobación de proyecto inmobiliario de 1.600 viviendas en Quilicura",
-      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-mantiene-aprobacion-de-proyecto-inmobiliario-de-1600-viviendas-en",
-      "fecha": "2026-12-12",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El Tribunal rechazó las reclamaciones presentadas por la municipalidad y un grupo de vecinos de la comuna, al concluir que la evaluación ambiental abordó adecuadamente los potenciales impactos asociados a las emisiones atmosféricas, el recurso hídric",
-      "keywords_detectadas": [
-        "Tribunal Ambiental"
-      ]
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Los Bronces: SMA avanza hacia el cierre de la investigación sobre las responsabilidades de Anglo American",
-      "url": "https://www.redimin.cl/los-bronces-sma-avanza-hacia-el-cierre-de-la-investigacion-sobre-las-responsabilidades-de-anglo-american",
-      "fecha": "2026-12-12",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La SMA completó la segunda ronda de declaraciones a tres ejecutivos de Anglo American por contingencias de noviembre en Los Bronces que afectaron al río San Francisco; realizó siete fiscalizaciones y evalúa cerrar la investigación.",
-      "keywords_detectadas": [
-        "SMA"
+        "SEA"
       ]
     }
   ]

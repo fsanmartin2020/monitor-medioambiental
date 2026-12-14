@@ -1,111 +1,95 @@
 {
-  "fecha_actualizacion": "2026-12-12T23:43:54.746478-03:00",
-  "total": 13,
+  "fecha_actualizacion": "2026-12-13T23:33:55.932938-03:00",
+  "total": 11,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "País Circular",
-      "titular": "Cama 2 plazas en un dormitorio pequeño: cómo distribuir y decorar la pieza",
-      "url": "https://www.paiscircular.cl/tendencias/cama-2-plazas-en-un-dormitorio-pequeno-como-distribuir-y-decorar-la-pieza/",
-      "fecha": "2026-12-12",
+      "fuente": "EFE Verde",
+      "titular": "València tendrá un mapa sobre el riesgo de inundación de cada calle de la ciudad",
+      "url": "https://efeverde.com/valencia-tendra-un-mapa-sobre-el-riesgo-de-inundacion-de-cada-calle-de-la-ciudad/",
+      "fecha": "2026-12-13",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Los guerreros masáis celebran sus olimpiadas bienales para proteger a los leones en Kenia",
-      "url": "https://efeverde.com/los-guerreros-masais-celebran-sus-olimpiadas-bienales-para-proteger-a-los-leones-en-kenia/",
-      "fecha": "2026-12-12",
+      "titular": "Punch. Por Víctor Solís (@Visoor)",
+      "url": "https://efeverde.com/punch-por-victor-solis-visoor/",
+      "fecha": "2026-12-13",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Los países de la UE no llegan a un acuerdo sobre la reforma del mercado de CO2",
-      "url": "https://efeverde.com/los-paises-de-la-ue-no-llegan-a-un-acuerdo-sobre-la-reforma-del-mercado-de-co2/",
-      "fecha": "2026-12-12",
+      "titular": "El Supremo anula las autorizaciones de interconexión eléctrica con Ceuta por insufiente evaluación de impacto ambiental",
+      "url": "https://efeverde.com/el-supremo-anula-las-autorizaciones-de-interconexion-electrica-con-ceuta-por-insufiente-evaluacion-de-impacto-ambiental/",
+      "fecha": "2026-12-13",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "El lince ibérico, cada vez más lejos de la extinción pero con amenazas por resolver que comprometen su futuro",
-      "url": "https://efeverde.com/el-lince-iberico-cada-vez-mas-lejos-de-la-extincion-pero-con-amenazas-por-resolver-que-comprometen-su-futuro/",
-      "fecha": "2026-12-12",
+      "titular": "Sin campo no hay turismo rural. Por Arturo Crosby",
+      "url": "https://efeverde.com/sin-campo-no-hay-turismo-rural-por-arturo-crosby/",
+      "fecha": "2026-12-13",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "México quiere abastecer al mundo de minerales críticos. Primero, debe atender los suyos propios. Por Alancay Morales Garro y Helene Saadoun",
-      "url": "https://efeverde.com/mexico-quiere-abastecer-al-mundo-de-minerales-criticos-primero-debe-atender-los-suyos-propios-por-alancay-morales-garro-y-helene-saadoun/",
-      "fecha": "2026-12-12",
+      "titular": "Indonesia cierra 2026 con incendios récord y un Gobierno señalado en busca de culpables",
+      "url": "https://efeverde.com/indonesia-cierra-2026-con-incendios-record-y-un-gobierno-senalado-en-busca-de-culpables/",
+      "fecha": "2026-12-13",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Los glaciares de Perú siguen derritiéndose y acumulan una pérdida del 59,15 % desde 1962",
-      "url": "https://efeverde.com/los-glaciares-de-peru-siguen-derritiendose-y-acumulan-una-perdida-del-5915-desde-1962/",
-      "fecha": "2026-12-12",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "Los científicos elevan de 36 a 49 los ‘puntos críticos’ más vulnerables para la biodiversidad",
-      "url": "https://efeverde.com/los-cientificos-elevan-de-36-a-49-los-puntos-criticos-mas-vulnerables-para-la-biodiversidad/",
-      "fecha": "2026-12-12",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "La recuperación de las vías pecuarias, clave para conectar naturaleza y pueblos",
-      "url": "https://efeverde.com/la-recuperacion-de-las-vias-pecuarias-clave-para-conectar-naturaleza-y-pueblos/",
-      "fecha": "2026-12-12",
+      "titular": "La FAO advierte: el impacto de El Niño en la agricultura mundial puede durar años y requiere «anticipación»",
+      "url": "https://efeverde.com/la-fao-advierte-el-impacto-de-el-nino-en-la-agricultura-mundial-puede-durar-anos-y-requiere-anticipacion/",
+      "fecha": "2026-12-13",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "La Tercera",
-      "titular": "Alessandri pide “máximas sanciones” a Anglo American tras nueva citación de ejecutivos por contaminación del río San Francisco",
-      "url": "https://www.latercera.com/nacional/noticia/alessandri-pide-maximas-sanciones-a-anglo-american-tras-nueva-citacion-de-ejecutivos-por-contaminacion-del-rio-san-francisco/",
-      "fecha": "2026-12-12",
+      "titular": "Zelenski llama a no olvidar que Rusia es “el agresor” previo a cumbre del G20 en Miami",
+      "url": "https://www.latercera.com/mundo/noticia/zelenski-llama-a-no-olvidar-que-rusia-es-el-agresor-previo-a-cumbre-del-g20-en-miami/",
+      "fecha": "2026-12-13",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Cooperativa",
-      "titular": "SMA citó a Anglo American para que entregue antecedentes de Los Bronces",
-      "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/sma-cito-a-anglo-american-para-que-entregue-antecedentes-de-los-bronces/2026-12-12/134525.html",
-      "fecha": "2026-12-12",
+      "fuente": "La Tercera",
+      "titular": "Sebastián Kreis, CEO de Xepelin: “Con la IA la economía no va a ser igual que antes y las compañías tienen que operar con esa nueva realidad”",
+      "url": "https://www.latercera.com/emprendimiento/noticia/sebastian-kreis-ceo-de-xepelin-con-la-ia-la-economia-no-va-a-ser-igual-que-antes-y-las-companias-tienen-que-operar-con-esa-nueva-realidad/",
+      "fecha": "2026-12-13",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "El urgente llamado a la paz de la historia: símbolos de Colo Colo y la U piden una final sin violencia en las gradas",
+      "url": "https://www.latercera.com/el-deportivo/noticia/el-urgente-llamado-a-la-paz-de-la-historia-simbolos-de-colo-colo-y-la-u-piden-una-final-sin-violencia-en-las-gradas/",
+      "fecha": "2026-12-13",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "El Dínamo",
+      "titular": "Luisa Durán toma distancia de eventuales retornos de Bachelet y Boric: \"No creo que sea bueno que la gente vuelva\"",
+      "url": "https://www.eldinamo.cl/politica/2026/12/13/luisa-duran-toma-distancia-de-eventuales-retornos-de-bachelet-y-boric-no-creo-que-sea-bueno-que-la-gente-vuelva/",
+      "fecha": "2026-12-13",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags"
     },
     {
-      "fuente": "Diario Constitucional",
-      "titular": "Segundo Tribunal Ambiental mantiene aprobación de proyecto inmobiliario de 1.600 viviendas en Quilicura",
-      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-mantiene-aprobacion-de-proyecto-inmobiliario-de-1600-viviendas-en",
-      "fecha": "2026-12-12",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Contaminación del Mapocho: ¿Estamos preparados para una emergencia hídrica?",
-      "url": "https://www.diarioconstitucional.cl/cartas-al-director/contaminacion-del-mapocho-estamos-preparados-para-una-emergencia-hidrica",
-      "fecha": "2026-12-12",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Los Bronces: SMA avanza hacia el cierre de la investigación sobre las responsabilidades de Anglo American",
-      "url": "https://www.redimin.cl/los-bronces-sma-avanza-hacia-el-cierre-de-la-investigacion-sobre-las-responsabilidades-de-anglo-american",
-      "fecha": "2026-12-12",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
+      "fuente": "Interferencia",
+      "titular": "Los Bronces y el Mapocho: Anglo American suma denuncias por la contaminación del río, un año después de la alerta de la DGA",
+      "url": "https://interferencia.cl/articulos/los-bronces-y-el-mapocho-anglo-american-suma-denuncias-por-la-contaminacion-del-rio-un-ano",
+      "fecha": "2026-12-13",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
     }
   ]
 }
