@@ -1,17 +1,126 @@
 {
-  "fecha_generacion": "2026-12-13T23:33:55.941504-03:00",
-  "total_alertas": 1,
+  "fecha_generacion": "2026-12-15T05:27:28.608151-03:00",
+  "total_alertas": 10,
   "alertas": [
     {
-      "fuente": "El Dínamo",
-      "titular": "Luisa Durán toma distancia de eventuales retornos de Bachelet y Boric: \"No creo que sea bueno que la gente vuelva\"",
-      "url": "https://www.eldinamo.cl/politica/2026/12/13/luisa-duran-toma-distancia-de-eventuales-retornos-de-bachelet-y-boric-no-creo-que-sea-bueno-que-la-gente-vuelva/",
-      "fecha": "2026-12-13",
+      "fuente": "BioBioChile",
+      "titular": "Comisión investigadora y denuncia ante la SMA: arrecia ofensiva contra Anglo American por Los Bronces",
+      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/15/comision-investigadora-y-denuncia-ante-la-sma-arrecia-ofensiva-contra-anglo-american-por-los-bronces.shtml",
+      "fecha": "2026-12-15",
       "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "La esposa de Ricardo Lagos y ex primera dama también repasó la historia entre su marido y Gabriel Boric. “No lo sé, tendría que verlo”, dijo cuando se le consultó si votaría por el expresidente.",
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[InduAmbiente] Ley REP: SMA formula cargos contra tres sistemas de gestión por incumplir metas de neumáticos",
+      "url": "https://www.terram.cl/induambiente-ley-rep-sma-formula-cargos-contra-tres-sistemas-de-gestion-por-incumplir-metas-de-neumaticos/",
+      "fecha": "2026-12-14",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La autoridad clasificó las infracciones de Neuvol, Sandvik y Agroimec como graves, por lo que los titulares arriesgan multas de hasta 5.000 Unidades Tributarias Anuales (UTA) cada uno, además de la opción de presentar un Programa de Cumplimiento. Fue",
+      "keywords_detectadas": [
+        "SMA",
+        "Ley REP"
+      ]
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA inicia nueve procedimientos sancionatorios por superación de producción en centros de cultivo de mitílidos en la Región de Los Lagos",
+      "url": "https://portal.sma.gob.cl/index.php/sma-inicia-nueve-procedimientos-sancionatorios-por-superacion-de-produccion-en-centros-de-cultivo-de-mitilidos-en-la-region-de-los-lagos/",
+      "fecha": "2026-12-14",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Los procedimientos sancionatorios involucran a seis unidades fiscalizables de Empresa Pesquera Apiao S.A. y tres de Inversiones Coihuín Limitada. Las infracciones se sustentan en análisis de información remitida por Sernapesca y denuncias ciudadanas,",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA formula cargos contra Alto Son – Ex Kamanga por reiteración de incumplimientos a la norma de ruidos",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-alto-son-ex-kamanga-por-reiteracion-de-incumplimientos-a-la-norma-de-ruidos/",
+      "fecha": "2026-12-14",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La Superintendencia clasificó preliminarmente la infracción como grave, al tratarse de una persistente reiteración de infracciones leves, constatadas en dos procedimientos sancionatorios previos contra el mismo titular y establecimiento, que operaba ",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "SMA alista resolución de pesquisa contra Anglo American y alcaldes sondean a un exministro para tomar acciones legales",
+      "url": "https://www.latercera.com/nacional/noticia/sma-alista-resolucion-de-pesquisa-contra-anglo-american-y-alcaldes-sondean-a-un-exministro-para-tomar-acciones-legales/",
+      "fecha": "2026-12-14",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El superintendente del Medio Ambiente, Emanuel Ibarra, reveló ante el Senado que se constató una nueva descarga desde Los Bronces, lo que motivó la citación a declarar de tres ejecutivos de la minera. Los alcaldes de Lo Barnechea, Vitacura y Las Cond",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "SMA anunciará la próxima semana decisión sobre responsabilidad de Los Bronces por contaminación del Río Mapocho",
+      "url": "https://www.latercera.com/pulso/noticia/sma-anunciara-la-proxima-semana-decision-sobre-responsabilidad-de-los-bronces-en-contaminacion-del-rio-mapocho/",
+      "fecha": "2026-12-14",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "En tanto, el gerente general de Aguas Andinas, José Saéz, dijo que, en caso de tener que aplicarse restricciones en el suministro de agua, éstas solo afectarían a sectores específicos de Las Condes, Vitacura y Lo Barnechea, y no a la totalidad de dic",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "SEA: Conozca las recomendaciones para planificar el ingreso de Declaraciones de Impacto Ambiental",
+      "url": "https://www.mch.cl/sea-conozca-las-recomendaciones-para-planificar-el-ingreso-de-declaraciones-de-impacto-ambiental/",
+      "fecha": "2026-12-14",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Guía permite reducir tiempos para la publicación de los listados de proyectos que requieren de procesos de Participación Ciudadana. La entrada SEA: Conozca las recomendaciones para planificar el ingreso de Declaraciones de Impacto Ambiental se public",
       "keywords_detectadas": [
         "SEA"
+      ]
+    },
+    {
+      "fuente": "Revista Electricidad e Industria",
+      "titular": "Enex ingresa al SEIA proyecto para ampliar capacidad de almacenamiento de combustibles en planta de Maipú",
+      "url": "https://www.revistaei.cl/enex-ingresa-al-seia-proyecto-para-ampliar-capacidad-de-almacenamiento-de-combustibles-en-planta-de-maipu/",
+      "fecha": "2026-12-14",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La iniciativa contempla la construcción de 13 estanques con una capacidad conjunta de 35.800 m³, además de instalaciones complementarias y una nueva isla de carga para camiones. La entrada Enex ingresa al SEIA proyecto para ampliar capacidad de almac",
+      "keywords_detectadas": [
+        "SEIA"
+      ]
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Los Bronces: SMA revela daños en el sistema de neutralización y municipios exigen un plan de contingencia",
+      "url": "https://www.redimin.cl/los-bronces-sma-revela-danos-en-el-sistema-de-neutralizacion-y-municipios-exigen-un-plan-de-contingencia",
+      "fecha": "2026-12-14",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La SMA detectó daños y roturas en el sistema de neutralización de Los Bronces tras tres descargas entre el 25 de noviembre y el 11 de diciembre. Tres municipios exigen a Anglo American un plan de contingencia verificable.",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "SMA definirá la próxima semana las eventuales responsabilidades de Los Bronces por contaminación del Mapocho",
+      "url": "https://www.redimin.cl/sma-definira-la-proxima-semana-las-eventuales-responsabilidades-de-los-bronces-por-contaminacion-del-mapocho",
+      "fecha": "2026-12-14",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La SMA espera concluir a inicios de la semana del 21 de diciembre la investigación sobre Anglo American Sur por descargas de Los Bronces al Mapocho. Seis plantas siguen detenidas: el manganeso supera 7 mg/L (umbral: 0,6).",
+      "keywords_detectadas": [
+        "SMA"
       ]
     }
   ]
