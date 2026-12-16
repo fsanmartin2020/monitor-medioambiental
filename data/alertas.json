@@ -1,126 +1,150 @@
 {
-  "fecha_generacion": "2026-12-15T05:27:28.608151-03:00",
-  "total_alertas": 10,
+  "fecha_generacion": "2026-12-16T02:12:46.808725-03:00",
+  "total_alertas": 12,
   "alertas": [
     {
-      "fuente": "BioBioChile",
-      "titular": "Comisión investigadora y denuncia ante la SMA: arrecia ofensiva contra Anglo American por Los Bronces",
-      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/15/comision-investigadora-y-denuncia-ante-la-sma-arrecia-ofensiva-contra-anglo-american-por-los-bronces.shtml",
-      "fecha": "2026-12-15",
+      "fuente": "Reporte Minero",
+      "titular": "Tribunal Ambiental anula Parque Desierto Florido por omisión de audiencia a mineras",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/tribunal-ambiental-anula-parque-desierto-florido-mineras-atacama",
+      "fecha": "2026-12-16",
       "fecha_confiable": false,
       "metodo_extraccion": "links-genericos",
       "extracto": "",
       "keywords_detectadas": [
-        "SMA"
+        "Tribunal Ambiental"
       ]
     },
     {
-      "fuente": "Terram",
-      "titular": "[InduAmbiente] Ley REP: SMA formula cargos contra tres sistemas de gestión por incumplir metas de neumáticos",
-      "url": "https://www.terram.cl/induambiente-ley-rep-sma-formula-cargos-contra-tres-sistemas-de-gestion-por-incumplir-metas-de-neumaticos/",
-      "fecha": "2026-12-14",
+      "fuente": "País Circular",
+      "titular": "Ley REP: ¿Estamos generando los incentivos correctos?",
+      "url": "https://www.paiscircular.cl/opinion/ley-rep-estamos-generando-los-incentivos-correctos/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La autoridad clasificó las infracciones de Neuvol, Sandvik y Agroimec como graves, por lo que los titulares arriesgan multas de hasta 5.000 Unidades Tributarias Anuales (UTA) cada uno, además de la opción de presentar un Programa de Cumplimiento. Fue",
+      "extracto": "\"Transcurridos casi cuatro años desde el inicio de las obligaciones REP para neumáticos, aún no se encuentran disponibles públicamente ni los datos completos y actualizados de las líneas base declaradas por los sistemas de gestión, ni el listado de l",
       "keywords_detectadas": [
-        "SMA",
         "Ley REP"
       ]
     },
     {
-      "fuente": "SMA",
-      "titular": "SMA inicia nueve procedimientos sancionatorios por superación de producción en centros de cultivo de mitílidos en la Región de Los Lagos",
-      "url": "https://portal.sma.gob.cl/index.php/sma-inicia-nueve-procedimientos-sancionatorios-por-superacion-de-produccion-en-centros-de-cultivo-de-mitilidos-en-la-region-de-los-lagos/",
-      "fecha": "2026-12-14",
+      "fuente": "Terram",
+      "titular": "[Diario UChile] SMA cita a ejecutivos de Los Bronces y prepara definiciones por contaminación del Mapocho",
+      "url": "https://www.terram.cl/diario-uchile-sma-cita-a-ejecutivos-de-los-bronces-y-prepara-definiciones-por-contaminacion-del-mapocho/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Los procedimientos sancionatorios involucran a seis unidades fiscalizables de Empresa Pesquera Apiao S.A. y tres de Inversiones Coihuín Limitada. Las infracciones se sustentan en análisis de información remitida por Sernapesca y denuncias ciudadanas,",
+      "extracto": "La investigación sumó una nueva descarga detectada en la faena de Anglo American. Los municipios de Lo Barnechea, Vitacura y Las Condes también analizan acciones judiciales con apoyo del exministro Javier Naranjo. Fuente: Radio UChile, 15 de diciembr",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
-      "fuente": "SMA",
-      "titular": "SMA formula cargos contra Alto Son – Ex Kamanga por reiteración de incumplimientos a la norma de ruidos",
-      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-alto-son-ex-kamanga-por-reiteracion-de-incumplimientos-a-la-norma-de-ruidos/",
-      "fecha": "2026-12-14",
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "Primer Tribunal Ambiental inspecciona campamentos de Minera Escondida en el marco de reclamaciones de sindicatos contra aprobación de proyecto minero",
+      "url": "https://1ta.cl/primer-tribunal-ambiental-inspecciona-campamentos-de-minera-escondida-en-el-marco-de-reclamaciones-de-sindicatos-contra-aprobacion-de-proyecto-minero/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-inspecciona-campamentos-de-minera-escondida-en-el-marco-de-reclamaciones-de-sindicatos-contra-aprobacion-de-proyecto-minero",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La Superintendencia clasificó preliminarmente la infracción como grave, al tratarse de una persistente reiteración de infracciones leves, constatadas en dos procedimientos sancionatorios previos contra el mismo titular y establecimiento, que operaba ",
+      "extracto": "El 10 de diciembre de 2026, el equipo del Primer Tribunal Ambiental, liderado por el ministro titular en Ciencias, Marcelo Hernández Rojas, recorrió las instalaciones de los campamentos Villa San... The post Primer Tribunal Ambiental inspecciona camp",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "Primer Tribunal Ambiental rechaza demanda por daño ambiental interpuesta contra el Fisco de Chile por contaminación con polimetales en Arica y ordena medidas cautelares de control y seguimiento sanitario",
+      "url": "https://1ta.cl/primer-tribunal-ambiental-rechaza-demanda-por-dano-ambiental-interpuesta-contra-el-fisco-de-chile-por-contaminacion-con-polimetales-en-arica-y-ordena-medidas-cautelares-de-control-y-seguimiento-sanita/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-rechaza-demanda-por-dano-ambiental-interpuesta-contra-el-fisco-de-chile-por-contaminacion-con-polimetales-en-arica-y-ordena-medidas-cautelares-de-control-y-seguimiento-sanita",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El Primer Tribunal Ambiental rechazó la demanda de reparación por daño ambiental presentada por la Fundación Mamitas del Plomo en contra del Fisco de Chile, esto al concluir que no... The post Primer Tribunal Ambiental rechaza demanda por daño ambien",
+      "keywords_detectadas": [
+        "Tribunal Ambiental",
+        "daño ambiental"
+      ]
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA formula cargos contra Hell Street Bar en Iquique por reiteración de incumplimientos a la norma de ruidos",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-hell-street-bar-en-iquique-por-reiteracion-de-incumplimientos-a-la-norma-de-ruidos/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La Superintendencia clasificó preliminarmente la infracción como grave, al constatar una persistente reiteración de superaciones al límite normativo, pese a una sanción anterior y a la dictación de medidas provisionales previas. La Superintendencia d",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
       "fuente": "La Tercera",
-      "titular": "SMA alista resolución de pesquisa contra Anglo American y alcaldes sondean a un exministro para tomar acciones legales",
-      "url": "https://www.latercera.com/nacional/noticia/sma-alista-resolucion-de-pesquisa-contra-anglo-american-y-alcaldes-sondean-a-un-exministro-para-tomar-acciones-legales/",
-      "fecha": "2026-12-14",
+      "titular": "Tribunal Ambiental deja sin efecto el decreto que creó el Parque Nacional Desierto Florido en 2023",
+      "url": "https://www.latercera.com/pulso/noticia/segundo-tribunal-ambiental-deja-sin-efecto-el-decreto-que-crea-el-parque-nacional-desierto-florido/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El superintendente del Medio Ambiente, Emanuel Ibarra, reveló ante el Senado que se constató una nueva descarga desde Los Bronces, lo que motivó la citación a declarar de tres ejecutivos de la minera. Los alcaldes de Lo Barnechea, Vitacura y Las Cond",
+      "extracto": "La solicitud de invalidación había sido presentada por Sonami por los proyectos mineros que se verían afectados por la medida, según dijo el gremio minero. El tribunal consideró que no se ponderaron las alegaciones de los titulares de concesiones min",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Contraloría entra al ruedo por contaminación al Mapocho y SMA revela que la investigación está en su fase final",
+      "url": "https://www.latercera.com/nacional/noticia/contraloria-entra-al-ruedo-por-contaminacion-al-mapocho-y-sma-revela-que-la-investigacion-esta-en-su-fase-final/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El organismo contralor ofició a ambas superintendencias para recabar información sobre su actuación frente a la emergencia ambiental provocada por Anglo American. En tanto, desde el fiscalizador medioambiental confirman que la pesquisa a la minera qu",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
       "fuente": "La Tercera",
-      "titular": "SMA anunciará la próxima semana decisión sobre responsabilidad de Los Bronces por contaminación del Río Mapocho",
-      "url": "https://www.latercera.com/pulso/noticia/sma-anunciara-la-proxima-semana-decision-sobre-responsabilidad-de-los-bronces-en-contaminacion-del-rio-mapocho/",
-      "fecha": "2026-12-14",
+      "titular": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
+      "url": "https://www.latercera.com/politica/noticia/arrau-y-llamado-de-mirosevic-a-comision-antes-de-navidad-es-curioso-que-sea-noticia-que-el-senador-va-a-trabajar-un-dia-habil/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "En tanto, el gerente general de Aguas Andinas, José Saéz, dijo que, en caso de tener que aplicarse restricciones en el suministro de agua, éstas solo afectarían a sectores específicos de Las Condes, Vitacura y Lo Barnechea, y no a la totalidad de dic",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "Minería Chilena (MCH)",
-      "titular": "SEA: Conozca las recomendaciones para planificar el ingreso de Declaraciones de Impacto Ambiental",
-      "url": "https://www.mch.cl/sea-conozca-las-recomendaciones-para-planificar-el-ingreso-de-declaraciones-de-impacto-ambiental/",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Guía permite reducir tiempos para la publicación de los listados de proyectos que requieren de procesos de Participación Ciudadana. La entrada SEA: Conozca las recomendaciones para planificar el ingreso de Declaraciones de Impacto Ambiental se public",
+      "extracto": "El ministro de Seguridad confirmó que asistiría el 24 de diciembre al llamado realizado por el presidente de la Comisión de Constitución para revisar el proyecto que amplía el plazo de detención de migrantes en situación irregular",
       "keywords_detectadas": [
         "SEA"
       ]
     },
     {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "Enex ingresa al SEIA proyecto para ampliar capacidad de almacenamiento de combustibles en planta de Maipú",
-      "url": "https://www.revistaei.cl/enex-ingresa-al-seia-proyecto-para-ampliar-capacidad-de-almacenamiento-de-combustibles-en-planta-de-maipu/",
-      "fecha": "2026-12-14",
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Tribunal Ambiental acoge reclamación de Sonami contra declaratoria del Parque Nacional Desierto Florido",
+      "url": "https://www.mch.cl/tribunal-ambiental-acoge-reclamacion-de-sonami-contra-declaratoria-del-parque-nacional-desierto-florido/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La iniciativa contempla la construcción de 13 estanques con una capacidad conjunta de 35.800 m³, además de instalaciones complementarias y una nueva isla de carga para camiones. La entrada Enex ingresa al SEIA proyecto para ampliar capacidad de almac",
+      "extracto": "Institución concluyó que dicho procedimiento no se ajustó a derecho. La entrada Tribunal Ambiental acoge reclamación de Sonami contra declaratoria del Parque Nacional Desierto Florido se publicó primero en Mch .",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Contaminación por polimetales: Tribunal rechaza demanda por daño ambiental contra el Fisco",
+      "url": "https://www.mch.cl/contaminacion-por-polimetales-tribunal-rechaza-demanda-por-dano-ambiental-contra-el-fisco/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El fallo concluyó que no se acreditó una afectación significativa en los sectores examinados. Sin embargo, dispuso inspecciones, obras de confinamiento y un programa de seguimiento del riesgo sanitario. La entrada Contaminación por polimetales: Tribu",
+      "keywords_detectadas": [
+        "daño ambiental"
+      ]
+    },
+    {
+      "fuente": "Nueva Minería",
+      "titular": "Solo 15 proyectos concentran el 44% de las observaciones ciudadanas ingresadas al SEIA desde 2015",
+      "url": "https://www.nuevamineria.com/revista/solo-15-proyectos-concentran-el-44-de-las-observaciones-ciudadanas-ingresadas-al-seia-desde-2015/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Un estudio de Dinámica Plataforma, que analizó más de 112 mil documentos de observación, revela que el 95,5% de los participantes se pronunció sobre una única iniciativa. Los sectores energético y minero reúnen siete de los 15 proyectos con mayor par",
       "keywords_detectadas": [
         "SEIA"
-      ]
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Los Bronces: SMA revela daños en el sistema de neutralización y municipios exigen un plan de contingencia",
-      "url": "https://www.redimin.cl/los-bronces-sma-revela-danos-en-el-sistema-de-neutralizacion-y-municipios-exigen-un-plan-de-contingencia",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La SMA detectó daños y roturas en el sistema de neutralización de Los Bronces tras tres descargas entre el 25 de noviembre y el 11 de diciembre. Tres municipios exigen a Anglo American un plan de contingencia verificable.",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "SMA definirá la próxima semana las eventuales responsabilidades de Los Bronces por contaminación del Mapocho",
-      "url": "https://www.redimin.cl/sma-definira-la-proxima-semana-las-eventuales-responsabilidades-de-los-bronces-por-contaminacion-del-mapocho",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La SMA espera concluir a inicios de la semana del 21 de diciembre la investigación sobre Anglo American Sur por descargas de Los Bronces al Mapocho. Seis plantas siguen detenidas: el manganeso supera 7 mg/L (umbral: 0,6).",
-      "keywords_detectadas": [
-        "SMA"
       ]
     }
   ]

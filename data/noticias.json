@@ -1,317 +1,365 @@
 {
-  "fecha_actualizacion": "2026-12-15T05:27:28.593032-03:00",
-  "total": 39,
+  "fecha_actualizacion": "2026-12-16T02:12:46.792199-03:00",
+  "total": 45,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "EFE Verde",
-      "titular": "Liberan a 19 cocodrilos del Orinoco, especie en peligro crítico de extinción en Colombia",
-      "url": "https://efeverde.com/liberan-a-19-cocodrilos-del-orinoco-especie-en-peligro-critico-de-extincion-en-colombia/",
-      "fecha": "2026-12-15",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "La minería ilegal deforesta más de 152.000 hectáreas de bosques amazónicos en Perú",
-      "url": "https://efeverde.com/la-mineria-ilegal-deforesta-mas-de-152-000-hectareas-de-bosques-amazonicos-en-peru/",
-      "fecha": "2026-12-15",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "BioBioChile",
-      "titular": "Comisión investigadora y denuncia ante la SMA: arrecia ofensiva contra Anglo American por Los Bronces",
-      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/15/comision-investigadora-y-denuncia-ante-la-sma-arrecia-ofensiva-contra-anglo-american-por-los-bronces.shtml",
-      "fecha": "2026-12-15",
+      "fuente": "Reporte Minero",
+      "titular": "Tribunal Ambiental anula Parque Desierto Florido por omisión de audiencia a mineras",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/tribunal-ambiental-anula-parque-desierto-florido-mineras-atacama",
+      "fecha": "2026-12-16",
       "fecha_confiable": false,
       "metodo_extraccion": "links-genericos"
     },
     {
       "fuente": "País Circular",
-      "titular": "Representantes del mundo financiero, empresarial y académico debaten sobre capital natural y su contribución al desarrollo económico",
-      "url": "https://www.paiscircular.cl/empresa-e-innovacion/representantes-del-mundo-financiero-empresarial-y-academico-debaten-sobre-capital-natural-y-su-contribucion-al-desarrollo-economico/",
-      "fecha": "2026-12-14",
+      "titular": "Ley REP: ¿Estamos generando los incentivos correctos?",
+      "url": "https://www.paiscircular.cl/opinion/ley-rep-estamos-generando-los-incentivos-correctos/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "Transforma Cambio Climático reconocerá a empresas que impulsan la transformación productiva sostenible: ha movilizado $7.853 millones en acción climática",
+      "url": "https://www.paiscircular.cl/medio-ambiente/transforma-cambio-climatico-reconocera-a-empresas-que-impulsan-la-transformacion-productiva-sostenible-ha-movilizado-7-853-millones-en-accion-climatica/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Chile Desarrollo Sustentable",
-      "titular": "Chile inaugura el Observatorio Vera C. Rubin, hogar de la cámara digital más grande construida para la astronomía",
-      "url": "https://www.chiledesarrollosustentable.cl/chile-inaugura-el-observatorio-vera-c-rubin-hogar-de-la-camara-digital-mas-grande-construida-para-la-astronomia/?utm_source=rss&utm_medium=rss&utm_campaign=chile-inaugura-el-observatorio-vera-c-rubin-hogar-de-la-camara-digital-mas-grande-construida-para-la-astronomia",
-      "fecha": "2026-12-14",
+      "titular": "Más de 22 mil fotos y casi dos mil especies identificadas dejó el registro del Desierto Florido 2026",
+      "url": "https://www.chiledesarrollosustentable.cl/mas-de-22-mil-fotos-y-casi-dos-mil-especies-identificadas-dejo-el-registro-del-desierto-florido-2026/?utm_source=rss&utm_medium=rss&utm_campaign=mas-de-22-mil-fotos-y-casi-dos-mil-especies-identificadas-dejo-el-registro-del-desierto-florido-2026",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Codex Verde",
-      "titular": "Independencia transforma un antiguo microbasural en un bosque Miyawaki de casi 4.000 m²",
-      "url": "https://codexverde.cl/independencia-transforma-un-antiguo-microbasural-en-un-bosque-miyawaki-de-casi-4-000-m%c2%b2/",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CR2 - Centro de Ciencia del Clima",
-      "titular": "El clima no va a esperar a que nos pongamos de acuerdo (El País)",
-      "url": "https://www.cr2.cl/el-clima-no-va-a-esperar-a-que-nos-pongamos-de-acuerdo-el-pais/",
-      "fecha": "2026-12-14",
+      "titular": "Estudio en 146 restaurantes de la Región Metropolitana identifica las principales causas del desperdicio de alimentos",
+      "url": "https://codexverde.cl/estudio-en-146-restaurantes-de-la-region-metropolitana-identifica-las-principales-causas-del-desperdicio-de-alimentos/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Deforestación, minería ilegal y El Niño: las presiones ambientales de Colombia en 2026",
-      "url": "https://efeverde.com/deforestacion-mineria-ilegal-y-el-nino-presiones-ambientales-de-colombia-en-2026/",
-      "fecha": "2026-12-14",
+      "titular": "Tipifican el delito de ecocidio en Croacia con penas de entre diez años y cadena perpetua",
+      "url": "https://efeverde.com/tipifican-delito-ecocidio-en-croacia/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "El BCE elige el diseño de aves y ríos para los próximos billetes de euro",
-      "url": "https://efeverde.com/bce-aves-proximos-billetes-de-euro/",
-      "fecha": "2026-12-14",
+      "titular": "El 9 % de las naranjas y mandarinas españolas se descartan, en parte por motivos estéticos",
+      "url": "https://efeverde.com/naranjas-mandarinas-espanolas-se-descartan-motivos-esteticos/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Los rorcuales cruzan Gibraltar y buscan alimento en el Atlántico, según un estudio",
-      "url": "https://efeverde.com/rorcuales-cruzan-gibraltar-y-buscan-alimento-en-atlantico/",
-      "fecha": "2026-12-14",
+      "titular": "Alargar la vida de electrodomésticos en España equivaldría a ahorrar la electricidad de los hogares de Zaragoza durante un siglo",
+      "url": "https://efeverde.com/alargar-vida-electrodomesticos-ahorrar-electricidad-hogares-zaragoza/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "La Comisión Europea propone un mercado único del reciclaje y reducir la fuga de materias primas críticas",
+      "url": "https://efeverde.com/comision-europea-propone-mercado-unico-reciclaje/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Cientos de buques petroleros falsean su ubicación, según una investigación de SkyTruth",
+      "url": "https://efeverde.com/cientos-petroleros-falsean-ubicacion-investigacion-skytruth/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "El Parlamento Europeo aboga por acabar con el veto al motor de combustión en 2035",
+      "url": "https://efeverde.com/parlamento-europeo-aboga-por-acabar-con-veto-al-motor-de-combustion-en-2035/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Lima marca por segunda vez en 3 días récord de noche más cálida, con 26,1 grados de mínima",
+      "url": "https://efeverde.com/lima-record-noche-mas-calida/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Del treparriscos al alcatraz: las 6 aves que pondrán rostro a los nuevos billetes de euro",
+      "url": "https://efeverde.com/aves-rostro-a-nuevos-billetes-euro/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[Interferencia] Los Bronces y el Mapocho: Anglo American suma denuncias por la contaminación del río, un año después de la alerta de la DGA",
-      "url": "https://www.terram.cl/interferencia-los-bronces-y-el-mapocho-anglo-american-suma-denuncias-por-la-contaminacion-del-rio-un-ano-despues-de-la-alerta-de-la-dga/",
-      "fecha": "2026-12-14",
+      "titular": "[El Desconcierto] Los vínculos de Fadechi con Dominga: el sindicato investigado por crimen organizado que firmó acuerdos con Andes Iron",
+      "url": "https://www.terram.cl/el-desconcierto-los-vinculos-de-fadechi-con-dominga-el-sindicato-investigado-por-crimen-organizado-que-firmo-acuerdos-con-andes-iron/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[CodexVerde] Personas defensoras ambientales en Chile: 72 agresiones y un proyecto de protección aún en estudio",
-      "url": "https://www.terram.cl/codexverde-personas-defensoras-ambientales-en-chile-72-agresiones-y-un-proyecto-de-proteccion-aun-en-estudio/",
-      "fecha": "2026-12-14",
+      "titular": "[Diario UChile] SMA cita a ejecutivos de Los Bronces y prepara definiciones por contaminación del Mapocho",
+      "url": "https://www.terram.cl/diario-uchile-sma-cita-a-ejecutivos-de-los-bronces-y-prepara-definiciones-por-contaminacion-del-mapocho/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[El Desconcierto] Futura planta de tratamiento de agua en Lican Ray genera alerta entre vecinos y gobernador regional",
-      "url": "https://www.terram.cl/el-desconcierto-futura-planta-de-tratamiento-de-agua-en-lican-ray-genera-alerta-entre-vecinos-y-gobernador-regional/",
-      "fecha": "2026-12-14",
+      "titular": "[La Prensa Austral] Siete concesiones salmoneras de Magallanes del grupo AquaChile se salvarán de la caducidad con mecanismo de la megarreforma",
+      "url": "https://www.terram.cl/la-prensa-austral-siete-concesiones-salmoneras-de-magallanes-del-grupo-aquachile-se-salvaran-de-la-caducidad-con-mecanismo-de-la-megarreforma/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[InduAmbiente] Ley REP: SMA formula cargos contra tres sistemas de gestión por incumplir metas de neumáticos",
-      "url": "https://www.terram.cl/induambiente-ley-rep-sma-formula-cargos-contra-tres-sistemas-de-gestion-por-incumplir-metas-de-neumaticos/",
-      "fecha": "2026-12-14",
+      "titular": "[País Circular] Alianza Chile-Bélgica: Las claves tras la carrera por llevar la Secretaría del Tratado de Alta Mar a Valparaíso",
+      "url": "https://www.terram.cl/pais-circular-alianza-chile-belgica-las-claves-tras-la-carrera-por-llevar-la-secretaria-del-tratado-de-alta-mar-a-valparaiso/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[Cooperativa Ciencia] La lucha por la vida de guanacos, cóndores y colocolos en el Valle del Huasco",
-      "url": "https://www.terram.cl/cooperativa-ciencia-la-lucha-por-la-vida-de-guanacos-condores-y-colocolos-en-el-valle-del-huasco/",
-      "fecha": "2026-12-14",
+      "titular": "[Cooperativa Ciencia] Investigación caracterizó, de cordillera al mar, al agua de la cuenca del río Rapel",
+      "url": "https://www.terram.cl/cooperativa-ciencia-investigacion-caracterizo-de-cordillera-al-mar-al-agua-de-la-cuenca-del-rio-rapel/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Terram",
-      "titular": "[Ladera Sur] “Su hallazgo es una señal de alerta temprana”: la pequeña planta invasora de flores amarillas que llegó a Parque Torres del Paine",
-      "url": "https://www.terram.cl/ladera-sur-su-hallazgo-es-una-senal-de-alerta-temprana-la-pequena-planta-invasora-de-flores-amarillas-que-llego-a-parque-torres-del-paine/",
-      "fecha": "2026-12-14",
+      "titular": "[Diario Concepción] Proyecto penquista recibió galardón en la VII Bienal Latinoamericana de Arquitectura de Paisaje",
+      "url": "https://www.terram.cl/diario-concepcion-proyecto-penquista-recibio-galardon-en-la-vii-bienal-latinoamericana-de-arquitectura-de-paisaje/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "FIMA",
+      "titular": "¡Que viva la policía (administrativa)!",
+      "url": "https://www.fima.cl/2026/12/15/que-viva-la-policia-administrativa/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "FIMA",
+      "titular": "Universidad de Chile y ONG FIMA sellan alianza para fortalecer la defensa ambiental y el acceso a la justicia",
+      "url": "https://www.fima.cl/2026/12/15/universidad-de-chile-y-ong-fima-sellan-alianza-para-fortalecer-la-defensa-ambiental-y-el-acceso-a-la-justicia/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "FIMA",
+      "titular": "Por una ley de defensores ambientales",
+      "url": "https://www.fima.cl/2026/12/15/por-una-ley-de-defensores-ambientales/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "FIMA",
+      "titular": "La ludopatía de la inversión: certeza para el capital, riesgos para los demás",
+      "url": "https://www.fima.cl/2026/12/15/la-ludopatia-de-la-inversion-certeza-para-el-capital-riesgos-para-los-demas/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "Primer Tribunal Ambiental inspecciona campamentos de Minera Escondida en el marco de reclamaciones de sindicatos contra aprobación de proyecto minero",
+      "url": "https://1ta.cl/primer-tribunal-ambiental-inspecciona-campamentos-de-minera-escondida-en-el-marco-de-reclamaciones-de-sindicatos-contra-aprobacion-de-proyecto-minero/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-inspecciona-campamentos-de-minera-escondida-en-el-marco-de-reclamaciones-de-sindicatos-contra-aprobacion-de-proyecto-minero",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "Primer Tribunal Ambiental rechaza demanda por daño ambiental interpuesta contra el Fisco de Chile por contaminación con polimetales en Arica y ordena medidas cautelares de control y seguimiento sanitario",
+      "url": "https://1ta.cl/primer-tribunal-ambiental-rechaza-demanda-por-dano-ambiental-interpuesta-contra-el-fisco-de-chile-por-contaminacion-con-polimetales-en-arica-y-ordena-medidas-cautelares-de-control-y-seguimiento-sanita/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-rechaza-demanda-por-dano-ambiental-interpuesta-contra-el-fisco-de-chile-por-contaminacion-con-polimetales-en-arica-y-ordena-medidas-cautelares-de-control-y-seguimiento-sanita",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "SERNAPESCA",
+      "titular": "Proceso de seleccion para la provision del cargo de fiscalizador de certificacion de desembarque escalafon administrativo a contrata asimilado a grado 21 de la e u s of de licanten region d",
+      "url": "https://www.sernapesca.cl/trabaje-con-nosotros/proceso-de-seleccion-para-la-provision-del-cargo-de-fiscalizador-de-certificacion-de-desembarque-escalafon-administrativo-a-contrata-asimilado-a-grado-21-de-la-e-u-s-of-de-licanten-region-d/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "sitemap"
+    },
+    {
+      "fuente": "SERNAPESCA",
+      "titular": "Proceso de seleccion para la provision del cargo tecnico de apoyo regional escalafon tecnico a contrata asimilado a grado 18 de la e u s de la unidad de inocuidad y certificacion de la of",
+      "url": "https://www.sernapesca.cl/trabaje-con-nosotros/proceso-de-seleccion-para-la-provision-del-cargo-tecnico-de-apoyo-regional-escalafon-tecnico-a-contrata-asimilado-a-grado-18-de-la-e-u-s-de-la-unidad-de-inocuidad-y-certificacion-de-la-of/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "sitemap"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "Contralora General y directora ejecutiva de CONAF acuerdan plan de trabajo para la instalación del Servicio Nacional Forestal",
+      "url": "https://www.conaf.cl/contralora-general-y-directora-ejecutiva-de-conaf-acuerdan-plan-de-trabajo-para-la-instalacion-del-servicio-nacional-forestal/?utm_source=rss&utm_medium=rss&utm_campaign=contralora-general-y-directora-ejecutiva-de-conaf-acuerdan-plan-de-trabajo-para-la-instalacion-del-servicio-nacional-forestal",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "CONAF",
-      "titular": "Calbuco: infraccionan a dos transportistas por trasladar madera nativa sin acreditar su origen legal",
-      "url": "https://www.conaf.cl/calbuco-infraccionan-a-dos-transportistas-por-trasladar-madera-nativa-sin-acreditar-su-origen-legal/?utm_source=rss&utm_medium=rss&utm_campaign=calbuco-infraccionan-a-dos-transportistas-por-trasladar-madera-nativa-sin-acreditar-su-origen-legal",
-      "fecha": "2026-12-14",
+      "titular": "Desarrollan trabajos preventivos contra incendios forestales en cárcel El Manzano",
+      "url": "https://www.conaf.cl/desarrollan-trabajos-preventivos-contra-incendios-forestales-en-carcel-el-manzano/?utm_source=rss&utm_medium=rss&utm_campaign=desarrollan-trabajos-preventivos-contra-incendios-forestales-en-carcel-el-manzano",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "CONAF",
-      "titular": "CONAF Ñuble participa en coordinación de acciones para proteger infraestructura de telecomunicaciones en el cerro Cayumanqui",
-      "url": "https://www.conaf.cl/conaf-nuble-participa-en-coordinacion-de-acciones-para-proteger-infraestructura-de-telecomunicaciones-en-el-cerro-cayumanqui/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-nuble-participa-en-coordinacion-de-acciones-para-proteger-infraestructura-de-telecomunicaciones-en-el-cerro-cayumanqui",
-      "fecha": "2026-12-14",
+      "titular": "CONAF Tarapacá expuso avances en conservación y vinculación comunitaria en el Parque Nacional Volcán Isluga",
+      "url": "https://www.conaf.cl/conaf-tarapaca-expuso-avances-en-conservacion-y-vinculacion-comunitaria-en-el-parque-nacional-volcan-isluga/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-tarapaca-expuso-avances-en-conservacion-y-vinculacion-comunitaria-en-el-parque-nacional-volcan-isluga",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "CONAF",
-      "titular": "CONAF construye obras de conservación de agua y suelo en 223 hectáreas de la Región de O´Higgins",
-      "url": "https://www.conaf.cl/conaf-construye-obras-de-conservacion-de-agua-y-suelo-en-223-hectareas-de-la-region-de-ohiggins/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-construye-obras-de-conservacion-de-agua-y-suelo-en-223-hectareas-de-la-region-de-ohiggins",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "CONAF y Ministerio de Energía visitan sitios destinados a la continuidad y preservación del guayacán y algarrobo",
-      "url": "https://www.conaf.cl/conaf-y-ministerio-de-energia-visitan-sitios-destinados-a-la-continuidad-y-preservacion-del-guayacan-y-algarrobo/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-y-ministerio-de-energia-visitan-sitios-destinados-a-la-continuidad-y-preservacion-del-guayacan-y-algarrobo",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "“Baños de Naturaleza” al servicio de la comunidad en Puerto Montt",
-      "url": "https://www.conaf.cl/banos-de-naturaleza-al-servicio-de-la-comunidad-en-puerto-montt-2/?utm_source=rss&utm_medium=rss&utm_campaign=banos-de-naturaleza-al-servicio-de-la-comunidad-en-puerto-montt-2",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "Registros de huemules, auge de visitantes y gobernanza local marcan la Cuenta Pública 2026 de la Reserva Los Huemules del Niblinto",
-      "url": "https://www.conaf.cl/registros-de-huemules-auge-de-visitantes-y-gobernanza-local-marcan-la-cuenta-publica-2026-de-la-reserva-los-huemules-del-niblinto-2/?utm_source=rss&utm_medium=rss&utm_campaign=registros-de-huemules-auge-de-visitantes-y-gobernanza-local-marcan-la-cuenta-publica-2026-de-la-reserva-los-huemules-del-niblinto-2",
-      "fecha": "2026-12-14",
+      "titular": "CONAF Arica y Parinacota evalúa nuevas técnicas de captación de aguas lluvia para restaurar ecosistemas altoandinos",
+      "url": "https://www.conaf.cl/conaf-arica-y-parinacota-evalua-nuevas-tecnicas-de-captacion-de-aguas-lluvia-para-restaurar-ecosistemas-altoandinos/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-arica-y-parinacota-evalua-nuevas-tecnicas-de-captacion-de-aguas-lluvia-para-restaurar-ecosistemas-altoandinos",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "SMA",
-      "titular": "SMA inicia nueve procedimientos sancionatorios por superación de producción en centros de cultivo de mitílidos en la Región de Los Lagos",
-      "url": "https://portal.sma.gob.cl/index.php/sma-inicia-nueve-procedimientos-sancionatorios-por-superacion-de-produccion-en-centros-de-cultivo-de-mitilidos-en-la-region-de-los-lagos/",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "SMA",
-      "titular": "SMA formula cargos contra Alto Son – Ex Kamanga por reiteración de incumplimientos a la norma de ruidos",
-      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-alto-son-ex-kamanga-por-reiteracion-de-incumplimientos-a-la-norma-de-ruidos/",
-      "fecha": "2026-12-14",
+      "titular": "SMA formula cargos contra Hell Street Bar en Iquique por reiteración de incumplimientos a la norma de ruidos",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-hell-street-bar-en-iquique-por-reiteracion-de-incumplimientos-a-la-norma-de-ruidos/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "SERNAGEOMIN",
-      "titular": "Más de 50 profesionales de Sernageomin participan en el XVII Congreso Geológico Chileno",
-      "url": "https://www.sernageomin.cl/mas-de-50-profesionales-de-sernageomin-participan-en-el-xvii-congreso-geologico-chileno/",
-      "fecha": "2026-12-14",
+      "titular": "Ministerio de Minería convoca a empresas y gremios del sector para reforzar seguridad y coordinar acciones preventivas ante deshielos y próximo invierno altiplánico",
+      "url": "https://www.sernageomin.cl/ministerio-de-mineria-convoca-a-empresas-y-gremios-del-sector-para-reforzar-seguridad-y-coordinar-acciones-preventivas-ante-deshielos-y-proximo-invierno-altiplanico/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "DGA - MOP",
+      "titular": "DGA mantiene despliegue en terreno para fiscalización, vigilancia y monitoreo de los recursos hídricos",
+      "url": "https://dga.mop.gob.cl/dga-mantiene-despliegue-en-terreno-para-fiscalizacion-vigilancia-y-monitoreo-de-los-recursos-hidricos/",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "DGA - MOP",
+      "titular": "DGA instala dos estaciones meteorológicas en Juan Fernández",
+      "url": "https://dga.mop.gob.cl/dga-instala-dos-estaciones-meteorologicas-en-juan-fernandez/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Ministerio del Medio Ambiente invirtió $12 millones en soluciones hídricas para sectores rurales de Empedrado",
-      "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-invirtio-12-millones-en-soluciones-hidricas-para-sectores-rurales-de-empedrado/",
-      "fecha": "2026-12-14",
+      "titular": "Ministerio del Medio Ambiente capacita a 200 funcionarios y usuarios del sistema de salud pública de Concón, Quintero y Puchuncaví, en temas de calidad del aire y contaminación",
+      "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-capacita-a-200-funcionarios-y-usuarios-del-sistema-de-salud-publica-de-concon-quintero-y-puchuncavi-en-temas-de-calidad-del-aire-y-contaminacion/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Comunidad aymara de Cancosa rescata saberes ancestrales para proteger la biodiversidad altoandina",
-      "url": "https://mma.gob.cl/comunidad-aymara-de-cancosa-rescata-saberes-ancestrales-para-proteger-la-biodiversidad-altoandina/",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Colegio Champagnat de Villa Alemana estrena vivero educativo y plan de educación ambiental para la comunidad escolar y su entorno",
-      "url": "https://mma.gob.cl/colegio-champagnat-de-villa-alemana-estrena-vivero-educativo-y-plan-de-educacion-ambiental-para-la-comunidad-escolar-y-su-entorno/",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "SEREMI del Medio Ambiente impulsa Mesa Regional de Gestión de Olores en Ñuble",
-      "url": "https://mma.gob.cl/seremi-del-medio-ambiente-impulsa-mesa-regional-de-gestion-de-olores-en-nuble/",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Economía circular, innovación y educación ambiental marcaron visita del Subsecretario del Medio Ambiente a la Región de Coquimbo",
-      "url": "https://mma.gob.cl/economia-circular-innovacion-y-educacion-ambiental-marcaron-visita-del-subsecretario-del-medio-ambiente-a-la-region-de-coquimbo/",
-      "fecha": "2026-12-14",
+      "titular": "Más de 22 mil fotos y casi dos mil especies identificadas dejó el registro del Desierto Florido 2026",
+      "url": "https://mma.gob.cl/mas-de-22-mil-fotos-y-casi-dos-mil-especies-identificadas-dejo-el-registro-del-desierto-florido-2026/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "La Tercera",
-      "titular": "SMA alista resolución de pesquisa contra Anglo American y alcaldes sondean a un exministro para tomar acciones legales",
-      "url": "https://www.latercera.com/nacional/noticia/sma-alista-resolucion-de-pesquisa-contra-anglo-american-y-alcaldes-sondean-a-un-exministro-para-tomar-acciones-legales/",
-      "fecha": "2026-12-14",
+      "titular": "Tribunal Ambiental deja sin efecto el decreto que creó el Parque Nacional Desierto Florido en 2023",
+      "url": "https://www.latercera.com/pulso/noticia/segundo-tribunal-ambiental-deja-sin-efecto-el-decreto-que-crea-el-parque-nacional-desierto-florido/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "La Tercera",
-      "titular": "Acertado pragmatismo en política migratoria",
-      "url": "https://www.latercera.com/editorial/noticia/acertado-pragmatismo-en-politica-migratoria/",
-      "fecha": "2026-12-14",
+      "titular": "Contraloría entra al ruedo por contaminación al Mapocho y SMA revela que la investigación está en su fase final",
+      "url": "https://www.latercera.com/nacional/noticia/contraloria-entra-al-ruedo-por-contaminacion-al-mapocho-y-sma-revela-que-la-investigacion-esta-en-su-fase-final/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "La Tercera",
-      "titular": "SMA anunciará la próxima semana decisión sobre responsabilidad de Los Bronces por contaminación del Río Mapocho",
-      "url": "https://www.latercera.com/pulso/noticia/sma-anunciara-la-proxima-semana-decision-sobre-responsabilidad-de-los-bronces-en-contaminacion-del-rio-mapocho/",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "ADN Prensa",
-      "titular": "Sichel y Desbordes impulsan cuatro cambios legales para combatir la delincuencia desde los municipios",
-      "url": "https://adprensa.cl/sichel-y-desbordes-impulsan-cuatro-cambios-legales-para-combatir-la-delincuencia-desde-los-municipios/",
-      "fecha": "2026-12-14",
+      "titular": "Arrau y llamado de Mirosevic a comisión antes de Navidad: “Es curioso que sea noticia que el senador va a trabajar un día hábil”",
+      "url": "https://www.latercera.com/politica/noticia/arrau-y-llamado-de-mirosevic-a-comision-antes-de-navidad-es-curioso-que-sea-noticia-que-el-senador-va-a-trabajar-un-dia-habil/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Minería Chilena (MCH)",
-      "titular": "SEA: Conozca las recomendaciones para planificar el ingreso de Declaraciones de Impacto Ambiental",
-      "url": "https://www.mch.cl/sea-conozca-las-recomendaciones-para-planificar-el-ingreso-de-declaraciones-de-impacto-ambiental/",
-      "fecha": "2026-12-14",
+      "titular": "Tribunal Ambiental acoge reclamación de Sonami contra declaratoria del Parque Nacional Desierto Florido",
+      "url": "https://www.mch.cl/tribunal-ambiental-acoge-reclamacion-de-sonami-contra-declaratoria-del-parque-nacional-desierto-florido/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "Enex ingresa al SEIA proyecto para ampliar capacidad de almacenamiento de combustibles en planta de Maipú",
-      "url": "https://www.revistaei.cl/enex-ingresa-al-seia-proyecto-para-ampliar-capacidad-de-almacenamiento-de-combustibles-en-planta-de-maipu/",
-      "fecha": "2026-12-14",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Los Bronces: SMA revela daños en el sistema de neutralización y municipios exigen un plan de contingencia",
-      "url": "https://www.redimin.cl/los-bronces-sma-revela-danos-en-el-sistema-de-neutralizacion-y-municipios-exigen-un-plan-de-contingencia",
-      "fecha": "2026-12-14",
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Contaminación por polimetales: Tribunal rechaza demanda por daño ambiental contra el Fisco",
+      "url": "https://www.mch.cl/contaminacion-por-polimetales-tribunal-rechaza-demanda-por-dano-ambiental-contra-el-fisco/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "REDIMIN",
-      "titular": "SMA definirá la próxima semana las eventuales responsabilidades de Los Bronces por contaminación del Mapocho",
-      "url": "https://www.redimin.cl/sma-definira-la-proxima-semana-las-eventuales-responsabilidades-de-los-bronces-por-contaminacion-del-mapocho",
-      "fecha": "2026-12-14",
+      "titular": "Proyecto de US$380 millones busca almacenar seis horas de energía renovable en Los Andes",
+      "url": "https://www.redimin.cl/proyecto-de-us-380-millones-busca-almacenar-seis-horas-de-energia-renovable-en-los-andes",
+      "fecha": "2026-12-15",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Contraloría interviene por contaminación del Mapocho y exige aclarar cuándo se activaron las alertas",
+      "url": "https://www.redimin.cl/contraloria-interviene-por-contaminacion-del-mapocho-y-exige-aclarar-cuando-se-activaron-las-alertas",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Nueva Minería",
-      "titular": "Concentración Solar de Potencia: Pieza clave",
-      "url": "https://www.nuevamineria.com/revista/concentracion-solar-de-potencia-pieza-clave/",
-      "fecha": "2026-12-14",
+      "titular": "Solo 15 proyectos concentran el 44% de las observaciones ciudadanas ingresadas al SEIA desde 2015",
+      "url": "https://www.nuevamineria.com/revista/solo-15-proyectos-concentran-el-44-de-las-observaciones-ciudadanas-ingresadas-al-seia-desde-2015/",
+      "fecha": "2026-12-15",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
