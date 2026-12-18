@@ -1,23 +1,146 @@
 {
-  "fecha_generacion": "2026-12-17T14:24:58.138889-03:00",
-  "total_alertas": 19,
+  "fecha_generacion": "2026-12-18T13:54:06.245533-03:00",
+  "total_alertas": 17,
   "alertas": [
     {
       "fuente": "Terram",
-      "titular": "[Diario Sostenible] Inmobiliaria de proyecto en Bahía Coique pide hacerse parte en la Corte Suprema para revertir fallo",
-      "url": "https://www.terram.cl/diario-sostenible-inmobiliaria-de-proyecto-en-bahia-coique-pide-hacerse-parte-en-la-corte-suprema-para-revertir-fallo/",
-      "fecha": "2026-12-17",
+      "titular": "[BiobioChile] Los Bronces arriesga clausura: SMA formula cargo gravísimo a Anglo American tras derrame minero",
+      "url": "https://www.terram.cl/biobiochile-los-bronces-arriesga-clausura-sma-formula-cargo-gravisimo-a-anglo-american-tras-derrame-minero/",
+      "fecha": "2026-12-18",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La empresa ingresó un escrito ante el máximo tribunal para apoyar la apelación y frenar la orden de realizar una consulta indígena por la iniciativa. Fuente: Diario Sostenible, 16 de diciembre de 2026.",
+      "extracto": "La Superintendencia del Medio Ambiente imputó tres cargos a Anglo American Sur por las descargas al estero San Francisco, afluente del Mapocho. El más grave apunta a que la minera informó fuera de plazo y de forma incompleta la contingencia. La empre",
       "keywords_detectadas": [
-        "Corte Suprema"
+        "SMA",
+        "derrame"
       ]
     },
     {
-      "fuente": "SMA",
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "Primer Tribunal Ambiental publica nuevo número de su Boletín de Actualidad Ambiental (N°11)",
+      "url": "https://1ta.cl/primer-tribunal-ambiental-publica-nuevo-numero-de-su-boletin-de-actualidad-ambiental-n11/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-publica-nuevo-numero-de-su-boletin-de-actualidad-ambiental-n11",
+      "fecha": "2026-12-18",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El Primer Tribunal Ambiental informa que ya está disponible el N° 11-2026 de su Boletín de Actualidad Ambiental. Esta última edición contiene información ambiental relevante de lo ocurrido durante octubre... The post Primer Tribunal Ambiental publica",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "28/01/2027: Fija audiencia en caso de «Claudio Marcelo Gómez Paredes y otros con Dirección Ejecutiva del Servicio de Evaluación Ambiental», Rol: R-30-2026",
+      "url": "https://3ta.cl/audiencias/28-01-2027-fija-audiencia-en-caso-de-claudio-marcelo-gomez-paredes-y-otros-con-direccion-ejecutiva-del-servicio-de-evaluacion-ambiental-rol-r-30-2026/",
+      "fecha": "2026-12-18",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Se fija audiencia con fecha 28/01/2027 a las 09:00 hrs. Acceda a la resolución que fija audiencia: Enlace",
+      "keywords_detectadas": [
+        "Servicio de Evaluación Ambiental"
+      ]
+    },
+    {
+      "fuente": "Emol",
+      "titular": "SMA por contaminación del Mapocho: \"No recordamos un episodio como este\"",
+      "url": "https://www.emol.com/noticias/Nacional/2026/12/18/1220359/superintendente-medioambiente-por-los-bronces.html",
+      "fecha": "2026-12-18",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "12:44 |El superintendente dijo que ha generado \"alarma pública\".",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Cooperativa",
+      "titular": "Los Bronces: SMA formuló tres cargos contra Anglo American y lleva el caso a Fiscalía",
+      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/los-bronces-sma-formulo-tres-cargos-contra-anglo-american-y-lleva-el/2026-12-17/140453.html",
+      "fecha": "2026-12-18",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "El Ciudadano",
+      "titular": "Contaminación del Mapocho: Anglo American arriesga clausura de Los Bronces por cargos de daño ambiental y obstrucción deliberada a la SMA",
+      "url": "https://www.elciudadano.com/medio-ambiente/contaminacion-del-mapocho-anglo-american-arriesga-clausura-de-los-bronces-por-cargos-de-dano-ambiental-y-obstruccion-deliberada-a-la-sma/12/18/",
+      "fecha": "2026-12-18",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El Ciudadano La SM A formuló tres cargos contra Anglo American, tras determinar infracciones a su Resolución de Calificación Ambiental que derivaron en el vertimiento de sustancias al estero San Francisco, alterando las aguas del río Mapocho y forzan",
+      "keywords_detectadas": [
+        "SMA",
+        "daño ambiental"
+      ]
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Tribunal Ambiental rechaza tres reclamaciones contra procedimiento de evaluación de proyecto minero",
+      "url": "https://www.mch.cl/tribunal-ambiental-rechaza-tres-reclamaciones-contra-procedimiento-de-evaluacion-de-proyecto-minero/",
+      "fecha": "2026-12-18",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Entre otros puntos, la sentencia resolvió que las resoluciones reclamadas se encuentran ajustadas a derecho. La entrada Tribunal Ambiental rechaza tres reclamaciones contra procedimiento de evaluación de proyecto minero se publicó primero en Mch .",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Anglo American analiza cargos de la SMA por contingencia ambiental en Los Bronces",
+      "url": "https://www.mch.cl/anglo-american-analiza-cargos-de-la-sma-por-contingencia-ambiental-en-los-bronces/",
+      "fecha": "2026-12-18",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La compañía afirmó que responderá dentro de los plazos establecidos por la normativa y sostuvo que ha entregado oportunamente los antecedentes requeridos por la autoridad. La entrada Anglo American analiza cargos de la SMA por contingencia ambiental ",
+      "keywords_detectadas": [
+        "SMA",
+        "contingencia ambiental"
+      ]
+    },
+    {
+      "fuente": "Reporte Minero",
+      "titular": "SCM Carola ingresa EIA por US$ 340 millones para duplicar extracción de mineral",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/scm-carola-ingresa-eia-340-millones-duplica-extraccion-atacama",
+      "fecha": "2026-12-18",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
+      "keywords_detectadas": [
+        "EIA"
+      ]
+    },
+    {
+      "fuente": "Revista Electricidad e Industria",
+      "titular": "SEA: En Tarapacá se encuentran en evaluación proyectos minero energéticos por US$2.200 millones",
+      "url": "https://www.revistaei.cl/sea-en-tarapaca-se-encuentran-en-evaluacion-proyectos-minero-energeticos-por-us2-200-millones/",
+      "fecha": "2026-12-18",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Director ejecutivo de la institución se trasladó a dicha región para sostener una serie de reuniones de trabajo. La entrada SEA: En Tarapacá se encuentran en evaluación proyectos minero energéticos por US$2.200 millones se publicó primero en Revista ",
+      "keywords_detectadas": [
+        "SEA"
+      ]
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Derrame de Los Bronces elevó el manganeso del Mapocho a casi 12 veces el límite operativo de las plantas de agua potable",
+      "url": "https://www.redimin.cl/derrame-de-los-bronces-elevo-el-manganeso-del-mapocho-a-casi-12-veces-el-limite-operativo-de-las-plantas-de-agua-potable",
+      "fecha": "2026-12-18",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La SMA formuló tres cargos, uno gravísimo, contra Anglo American por descargas de Los Bronces: el manganeso llegó a 7,012 mg/L en el estero San Francisco, casi 12 veces el umbral operativo de 0,6 mg/L.",
+      "keywords_detectadas": [
+        "derrame"
+      ]
+    },
+    {
+      "fuente": "País Circular",
       "titular": "SMA formula cargos a Anglo American Los Bronces por descargas al estero San Francisco que habrían causado daño ambiental y por el reporte tardío e incompleto de la contingencia",
-      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-a-anglo-american-los-bronces-por-descargas-al-estero-san-francisco-que-habrian-causado-dano-ambiental-y-por-el-reporte-tardio-e-incompleto-de-la-contingencia/",
+      "url": "https://www.paiscircular.cl/agua/sma-formula-cargos-a-anglo-american-los-bronces-por-descargas-al-estero-san-francisco-que-habrian-causado-dano-ambiental-y-por-el-reporte-tardio-e-incompleto-de-la-contingencia/",
       "fecha": "2026-12-17",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
@@ -28,211 +151,63 @@
       ]
     },
     {
-      "fuente": "Emol",
-      "titular": "Daño ambiental e \"indicio de delitos\": SMA formula cargos \"gravísimos\" contra Anglo por contaminación del Mapocho",
-      "url": "https://www.emol.com/noticias/Nacional/2026/12/17/1220275/medio-ambiente-por-emergencia-losbronces.html",
-      "fecha": "2026-12-17",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "12:56 |Aclaró que \"no hay riesgo en la salud de las personas\".",
-      "keywords_detectadas": [
-        "SMA",
-        "daño ambiental"
-      ]
-    },
-    {
-      "fuente": "La Segunda",
-      "titular": "Jorge Lavandero: \"Tal vez esta sea la última vez\"",
-      "url": "https://www.lasegunda.com/Noticias/Top-Secret/2026/12/1117534/exsenador-lavandero-libro-96-anos",
-      "fecha": "2026-12-17",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
-      "keywords_detectadas": [
-        "SEA"
-      ]
-    },
-    {
-      "fuente": "La Segunda",
-      "titular": "Jorge Lavandero: \"Tal vez esta sea la última vez\"",
-      "url": "https://www.lasegunda.com/Noticias/Top-Secret/2026/12/1117534/exsenador-lavandero-libro-96-anos",
-      "fecha": "2026-12-17",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
-      "keywords_detectadas": [
-        "SEA"
-      ]
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Decretar alerta sanitaria y compensaciones: las secuelas de la formulación de cargos de la SMA por contaminación del Río Mapocho",
-      "url": "https://www.latercera.com/nacional/noticia/decretar-alerta-sanitaria-y-compensaciones-las-secuelas-de-la-formulacion-de-cargos-de-la-sma-por-contaminacion-del-rio-mapocho/",
+      "fuente": "Codex Verde",
+      "titular": "SMA formula tres cargos contra Anglo American por descargas al estero San Francisco y fallas en el reporte de la contingencia",
+      "url": "https://codexverde.cl/sma-formula-tres-cargos-contra-anglo-american-por-descargas-al-estero-san-francisco-y-fallas-en-el-reporte-de-la-contingencia/",
       "fecha": "2026-12-17",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La entidad fiscalizadora formuló cargos contra la minera Anglo American por las descargas de Los Bronces, lo que tiene alerta a los municipios.",
+      "extracto": "La Superintendencia del Medio Ambiente (SMA) formuló tres cargos contra Anglo American Sur S.A., titular de la faena minera Los Bronces, ubicada en Lo Barnechea, Región Metropolitana, por incumplimientos a su autorización ambiental durante la conting",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
-      "fuente": "La Tercera",
-      "titular": "SMA formulará tres cargos contra Anglo American por daño ambiental",
-      "url": "https://www.latercera.com/nacional/noticia/sma-formulara-tres-cargos-contra-anglo-american-por-dano-ambiental/",
+      "fuente": "CIPER Chile",
+      "titular": "Los Bronces: lo que la RCA permitía y lo que realmente ocurrió",
+      "url": "https://www.ciperchile.cl/2026/12/17/los-bronces-lo-que-la-rca-permitia-y-lo-que-realmente-ocurrio/?utm_source=rss&utm_medium=rss&utm_campaign=los-bronces-lo-que-la-rca-permitia-y-lo-que-realmente-ocurrio",
       "fecha": "2026-12-17",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Los antecedentes serán derivados a la Contraloría y al Ministerio Público por eventuales delitos ambientales. La empresa cuenta con 22 días para presentar reclamos.",
+      "extracto": "La entrada Los Bronces: lo que la RCA permitía y lo que realmente ocurrió se publicó primero en CIPER Chile .",
       "keywords_detectadas": [
-        "SMA",
-        "daño ambiental"
+        "RCA"
       ]
     },
     {
-      "fuente": "La Tercera",
-      "titular": "Yeomans dice que insistirán en IFE para cesantes: “Vamos a buscar cada uno de los pasos necesarios para que esto sea aprobado”",
-      "url": "https://www.latercera.com/politica/noticia/yeomans-dice-que-insistiran-en-ife-para-cesantes-vamos-a-buscar-cada-uno-de-los-pasos-necesarios-para-que-esto-sea-aprobado/",
+      "fuente": "CIPER Chile",
+      "titular": "Rau sale de Trabajo por diferencias con Hacienda; SMA acusa a Anglo American de impedir deliberadamente la fiscalización en Los Bronces, y oposición insistirá con IFE para cesantes",
+      "url": "https://www.ciperchile.cl/2026/12/17/radar-17-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=radar-17-12-2026",
       "fecha": "2026-12-17",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La diputada del Frente Amplio además cuestionó al ministro de Hacienda, Jorge Quiroz, señalando que “mientras no presenten una medida alternativa, las familias las siguen pasando mal (...) y por eso es nuestra obligación la insistencia”.",
-      "keywords_detectadas": [
-        "SEA"
-      ]
-    },
-    {
-      "fuente": "El Mostrador",
-      "titular": "Contaminación del Mapocho: SMA acusa a Anglo American de obstrucción y llevará caso a Fiscalía",
-      "url": "https://www.elmostrador.cl/noticias/pais/2026/12/17/contaminacion-del-mapocho-sma-acusa-a-anglo-american-de-obstruccion-y-llevara-caso-a-fiscalia/",
-      "fecha": "2026-12-17",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
+      "extracto": "La entrada Rau sale de Trabajo por diferencias con Hacienda; SMA acusa a Anglo American de impedir deliberadamente la fiscalización en Los Bronces, y oposición insistirá con IFE para cesantes se publicó primero en CIPER Chile .",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
-      "fuente": "Diario Financiero",
-      "titular": "SMA formula cargo gravísimo contra Anglo American por contaminación del Mapocho y minera arriesga multas por US$ 13,8 millones y hasta la clausura de Los Bronces",
-      "url": "https://www.df.cl/empresas/medio-ambiente/sma-formula-cargo-gravisimo-contra-anglo-american-por-contaminacion-del",
-      "fecha": "2026-12-17",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "El organismo remitirá los antecedentes al Ministerio Público por indicios de delitos ambientales. La minera tendrá 22 días para presentar sus descargos y no podrá acceder a un programa de cumplimiento.",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "Diario Financiero",
-      "titular": "Ahora en DF | Frente Amplio insistirá en el IFE para personas cesantes: “Buscaremos cada uno de los pasos necesarios para que esto sea aprobado”",
-      "url": "https://www.df.cl/df-stream/videos/ahora-en-df-frente-amplio-insistira-en-el-ife-para-personas-cesantes",
-      "fecha": "2026-12-17",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
-      "keywords_detectadas": [
-        "SEA"
-      ]
-    },
-    {
-      "fuente": "Interferencia",
-      "titular": "Gobierno anticipa cargos contra Anglo American: la SMA da a conocer hoy los resultados de su investigación por Los Bronces",
-      "url": "https://interferencia.cl/articulos/gobierno-anticipa-cargos-contra-anglo-american-la-sma-da-conocer-hoy-los-resultados-de-su",
-      "fecha": "2026-12-17",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "El superintendente del Medio Ambiente citó a una conferencia para informar sobre las descargas de la minera a un afluente del Mapocho. El expediente de otro proceso sancionatorio contra Los Bronces, abierto en 2024 y aún sin sanción, muestra que la S",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "Minería Chilena (MCH)",
-      "titular": "SMA formula cargos contra Anglo American",
-      "url": "https://www.mch.cl/sma-formula-cargos-contra-anglo-american/",
+      "fuente": "Portal Minero",
+      "titular": "SMA formula tres cargos contra Anglo American Los Bronces por incumplimientos ambientales en el estero San Francisco",
+      "url": "https://www.portalminero.com/sma-formula-tres-cargos-contra-anglo-american-los-bronces-por-incumplimientos-ambientales-en-el-estero-san-francisco",
       "fecha": "2026-12-17",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El superintendente del Medio Ambiente, Emanuel Ibarra, destacó que “desde el primer día desplegamos nuestros equipos en terreno, realizando siete inspecciones, dictando dos grupos de medidas urgentes y citando a declarar a ejecutivos de la compañía\".",
+      "extracto": "Uno de los cargos fue clasificado como gravísimo por no reportar la contingencia dentro de plazo y por la entrega de antecedentes incompletos a la autoridad. Otro de ellos fue clasificado como grave por generar daño ambiental en la calidad de las agu",
       "keywords_detectadas": [
         "SMA"
-      ]
-    },
-    {
-      "fuente": "Reporte Minero",
-      "titular": "SMA formula cargos a Los Bronces: arriesga US$ 13,8 millones y clausura",
-      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/sma-formula-cargos-los-bronces-arriesga-13-8-millones",
-      "fecha": "2026-12-17",
-      "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos",
-      "extracto": "",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Tribunal Ambiental anula creación del Parque Nacional Desierto Florido tras reclamo de Sonami",
-      "url": "https://www.redimin.cl/tribunal-ambiental-anula-creacion-del-parque-nacional-desierto-florido-tras-reclamo-de-sonami",
-      "fecha": "2026-12-17",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El Segundo Tribunal Ambiental anuló el decreto del Parque Nacional Desierto Florido, de 57.107,4 hectáreas en Atacama, y ordenó notificar a concesionarios mineros, que tendrán 15 días para presentar antecedentes.",
-      "keywords_detectadas": [
-        "Tribunal Ambiental"
       ]
     },
     {
       "fuente": "Nueva Minería",
-      "titular": "SMA formula tres cargos contra Anglo American por Los Bronces y advierte indicios de delitos ambientales",
-      "url": "https://www.nuevamineria.com/revista/sma-formula-tres-cargos-contra-anglo-american-por-los-bronces-y-advierte-indicios-de-delitos-ambientales/",
+      "titular": "Anglo American responde a la SMA y defiende su gestión en Los Bronces",
+      "url": "https://www.nuevamineria.com/revista/anglo-american-responde-a-la-sma-y-defiende-su-gestion-en-los-bronces/",
       "fecha": "2026-12-17",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La autoridad ambiental imputó a la minera una infracción gravísima por obstaculizar la fiscalización y otra grave por daño ambiental a la calidad de las aguas. La compañía arriesga multas cercanas a los $14 mil millones, la clausura de la operación o",
+      "extracto": "La minera aseguró que entregó información completa y dentro de los plazos establecidos por la normativa. Entretanto, nuevos antecedentes revelan fallas en los sistemas de neutralización y bombeo de la operación, mientras autoridades regionales y muni",
       "keywords_detectadas": [
         "SMA"
-      ]
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Tribunal Ambiental condena a Quiborax a reparar el daño ambiental causado en el Salar de Surire y ordena el cese definitivo de la minería en el Monumento Natural",
-      "url": "https://www.diarioconstitucional.cl/judicial/tribunal-ambiental-condena-a-quiborax-a-reparar-el-dano-ambiental-causado-en-el-salar-de-surire-y",
-      "fecha": "2026-12-16",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El tribunal acogió la demanda del Consejo de Defensa del Estado tras acreditar que la actividad extractiva provocó alteraciones significativas en la estructura del salar, su funcionamiento hídrico y sus ecosistemas. La sentencia establece siete medid",
-      "keywords_detectadas": [
-        "Tribunal Ambiental",
-        "daño ambiental"
-      ]
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Tribunal Ambiental revisa reclamación por indebida consideración de observaciones ciudadanas a proyecto hidroeléctrico Los Maquis en Aysén",
-      "url": "https://www.diarioconstitucional.cl/ambiental/tribunal-ambiental-revisa-reclamacion-por-indebida-consideracion-de-observaciones-ciudadanas-a",
-      "fecha": "2026-12-16",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Los reclamantes cuestionan la suficiencia de los antecedentes técnicos utilizados para evaluar los impactos del proyecto sobre los recursos hídricos, la fauna y los atractivos turísticos del sector. El Servicio de Evaluación Ambiental defendió la leg",
-      "keywords_detectadas": [
-        "Tribunal Ambiental"
-      ]
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Tribunal Ambiental rechaza demanda contra el Fisco por daño ambiental en Arica, pero ordena medidas de protección sanitaria",
-      "url": "https://www.diarioconstitucional.cl/ambiental/tribunal-ambiental-rechaza-demanda-contra-el-fisco-por-dano-ambiental-pero-ordena-medidas-de-control",
-      "fecha": "2026-12-16",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El tribunal estimó que no se acreditó una afectación ambiental de la significancia exigida por la legislación. Sin embargo, ante la existencia de un riesgo sanitario potencial, ordenó reforzar el confinamiento de los residuos e implementar un program",
-      "keywords_detectadas": [
-        "Tribunal Ambiental",
-        "daño ambiental"
       ]
     }
   ]
