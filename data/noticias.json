@@ -1,365 +1,269 @@
 {
-  "fecha_actualizacion": "2026-12-18T13:54:06.230269-03:00",
-  "total": 45,
+  "fecha_actualizacion": "2026-12-19T13:00:17.041284-03:00",
+  "total": 33,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "País Circular",
-      "titular": "TriValora transforma residuos de la acuicultura en productos de madera plástica en Aysén",
-      "url": "https://www.paiscircular.cl/economia-circular/trivalora-aysen/",
+      "fuente": "EFE Verde",
+      "titular": "El meloncillo multiplica por 3,6 su presencia en Castilla-La Mancha en menos dos décadas",
+      "url": "https://efeverde.com/meloncillo-presencia-en-castilla-la-mancha/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Doñana cierra 2026 con buena pluviometría pero con especies afectadas por el cambio climático",
+      "url": "https://efeverde.com/donana-2026-con-buena-pluviometria-pero-con-especies-afectadas-por-cambio-climatico/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Tren de borrascas, olas de calor y lluvias torrenciales marcan en 2026 el clima de España",
+      "url": "https://efeverde.com/clima-espana-2026/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "La política de la herencia. Conservar las condiciones de la prosperidad. Por María Gálvez del Castillo Luna (CEO de Smart Blue Lab)",
+      "url": "https://efeverde.com/la-politica-de-la-herencia-conservar-las-condiciones-de-la-prosperidad-por-maria-galvez-del-castillo-luna-ceo-de-smart-blue-lab/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Emol",
+      "titular": "Tras pedido de la SMA: Tribunal Ambiental autoriza paralización temporal de faenas en Los Bronces",
+      "url": "https://www.emol.com/noticias/Nacional/2026/12/19/1220455/sma-los-bronces-contaminacion.html",
+      "fecha": "2026-12-19",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "SMA ordena paralizar por 10 días la faena Los Bronces de Anglo American tras nuevo derrame",
+      "url": "https://www.latercera.com/nacional/noticia/sma-ordena-paralizar-por-10-dias-la-faena-los-bronces-de-anglo-american-tras-nuevo-derrame/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Nuevo derrame de Anglo American al río San Francisco: SMA pide autorización judicial para paralizar Los Bronces",
+      "url": "https://www.latercera.com/nacional/noticia/reportan-nuevo-derrame-de-anglo-american-hacia-el-rio-san-francisco-en-lo-barnechea-sernageomin-adelanta-fiscalizacion/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Tras nueva descarga al río Mapocho SMA solicita autorización para paralizar faenas en mina Los Bronces",
+      "url": "https://www.latercera.com/pulso/noticia/tras-nueva-descarga-al-rio-mapocho-sma-solicita-autorizacion-para-paralizar-faneas-en-mina-los-bronces/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Alcaldesa de Las Condes apoya paralización de faena de Anglo American tras nueva descarga contaminante",
+      "url": "https://www.latercera.com/nacional/noticia/alcaldesa-de-las-condes-apoya-paralizacion-de-faena-de-anglo-american-tras-nueva-descarga-contaminante/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Cena de navidad: que la culpa no tenga un puesto en nuestra mesa",
+      "url": "https://www.latercera.com/paula/noticia/cena-de-navidad-que-la-culpa-no-tenga-un-puesto-en-nuestra-mesa/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Juan Pablo Córdoba, CEO de Nuam: “Yo tengo un sueño y es que Codelco sea una empresa pública”",
+      "url": "https://www.latercera.com/pulso/noticia/juan-pablo-cordoba-ceo-de-nuam-yo-tengo-un-sueno-y-es-que-codelco-sea-una-empresa-publica/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "El Mostrador",
+      "titular": "Nuevo derrame al Mapocho: SMA da giro y pide paralizar Los Bronces de Anglo American",
+      "url": "https://www.elmostrador.cl/noticias/pais/2026/12/19/nuevo-derrame-al-mapocho-sma-da-giro-y-pide-paralizar-los-bronces-de-anglo-american/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "BioBioChile",
+      "titular": "“Ya verás cuando sea mayor”: qué hace hoy la niña que dejó callado a un reportero de la BBC en 1971",
+      "url": "https://www.biobiochile.cl/noticias/sociedad/viral/2026/12/19/ya-veras-cuando-sea-mayor-que-hace-hoy-la-nina-que-dejo-callado-a-un-reportero-de-la-bbc-en-1971.shtml",
+      "fecha": "2026-12-19",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos"
+    },
+    {
+      "fuente": "El Dínamo",
+      "titular": "SMA pide paralizar Los Bronces tras nuevo derrame de Anglo American en Lo Barnechea",
+      "url": "https://www.eldinamo.cl/pais/2026/12/19/sma-pide-paralizar-los-bronces-tras-nuevo-derrame-de-anglo-american-en-lo-barnechea/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "El Dínamo",
+      "titular": "Alerta por nuevo derrame de Anglo American en Lo Barnechea: alcalde exige paralizar Los Bronces",
+      "url": "https://www.eldinamo.cl/pais/2026/12/19/alerta-por-nuevo-derrame-de-anglo-american-en-lo-barnechea-alcalde-exige-paralizar-los-bronces/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Segundo Tribunal Ambiental confirma aprobación de proyecto minero que dará continuidad operacional a Planta Pullalli",
+      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-confirma-aprobacion-de-proyecto-minero-que-dara-continuidad-operacional-a",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "SMA ordena paralización de Los Bronces tras autorización judicial y Anglo American acata la medida",
+      "url": "https://www.df.cl/empresas/mineria/nueva-descarga-de-solucion-con-metales-de-los-bronces-llega-al-rio-san",
+      "fecha": "2026-12-19",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Pulso",
+      "titular": "Tras nueva descarga al río Mapocho SMA solicita autorización para paralizar faenas en mina Los Bronces",
+      "url": "https://www.pulso.cl/pulso/noticia/tras-nueva-descarga-al-rio-mapocho-sma-solicita-autorizacion-para-paralizar-faneas-en-mina-los-bronces/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Pulso",
+      "titular": "Tras nueva descarga al río Mapocho SMA solicita autorización para paralizar faenas en mina Los Bronces",
+      "url": "https://www.pulso.cl/pulso/noticia/tras-nueva-descarga-al-rio-mapocho-sma-solicita-autorizacion-para-paralizar-faneas-en-mina-los-bronces/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "El Ciudadano",
+      "titular": "SMA ordena paralizar faena minera de Anglo American Los Bronces tras solicitar autorización en Tribunal Ambiental",
+      "url": "https://www.elciudadano.com/actualidad/sma-ordena-paralizar-faena-minera-de-anglo-american-los-bronces-tras-solicitar-autorizacion-en-tribunal-ambiental/12/19/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Reporte Minero",
+      "titular": "Los Bronces recibe visita de Fiscalía, PDI y SMA por contingencia operacional",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/los-bronces-fiscalia-pdi-sma-investigacion-contingencia",
+      "fecha": "2026-12-19",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos"
+    },
+    {
+      "fuente": "Reporte Minero",
+      "titular": "SEA evalúa proyectos por US$2.200 millones en Tarapacá con énfasis en minería y energía renovable",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/sea-evalua-proyectos-mineria-energia-tarapaca-2200-millones",
+      "fecha": "2026-12-19",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos"
+    },
+    {
+      "fuente": "Reporte Minero",
+      "titular": "Tecnocap ingresa DIA por US$ 18,4 millones para ampliar S/E Totoralillo",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/tecnocap-dia-18-4-millones-ampliacion-subestacion-totoralillo-caldera",
+      "fecha": "2026-12-19",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos"
+    },
+    {
+      "fuente": "Nueva Minería",
+      "titular": "SMA solicita paralizar Los Bronces por 30 días tras nueva descarga de metales al río San Francisco",
+      "url": "https://www.nuevamineria.com/revista/sma-solicita-paralizar-los-bronces-por-30-dias-tras-nueva-descarga-de-metales-al-rio-san-francisco/",
+      "fecha": "2026-12-19",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Sofía Fernández, de Ecologistas en Acción, Premio Nacional de Juventud 2026 en la categoría de Medioambiente",
+      "url": "https://efeverde.com/sofia-fernandez-premio-nacional-juventud-medioambiente/",
       "fecha": "2026-12-18",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Chile Desarrollo Sustentable",
-      "titular": "Huella ColchAGUA culmina con 16 viñas certificadas en gestión hídrica",
-      "url": "https://www.chiledesarrollosustentable.cl/huella-colchagua-culmina-con-16-vinas-certificadas-en-gestion-hidrica/?utm_source=rss&utm_medium=rss&utm_campaign=huella-colchagua-culmina-con-16-vinas-certificadas-en-gestion-hidrica",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Codex Verde",
-      "titular": "Certificado Azul: 16 viñas del Valle de Colchagua obtienen certificación por medición de su huella hídrica",
-      "url": "https://codexverde.cl/certificado-azul-16-vinas-del-valle-de-colchagua-obtienen-certificacion-por-medicion-de-su-huella-hidrica/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "Fundación Terram publica documento que sistematiza los principales tratados internacionales que regulan y protegen los océanos",
-      "url": "https://www.terram.cl/fundacion-terram-publica-documento-que-sistematiza-los-principales-tratados-internacionales-que-regulan-y-protegen-los-oceanos/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[BiobioChile] Los Bronces arriesga clausura: SMA formula cargo gravísimo a Anglo American tras derrame minero",
-      "url": "https://www.terram.cl/biobiochile-los-bronces-arriesga-clausura-sma-formula-cargo-gravisimo-a-anglo-american-tras-derrame-minero/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[CIPER] Cinco proyectos de inversión fueron aprobados bajo el plan contra la “permisología” aunque siguen con observaciones ambientales pendientes",
-      "url": "https://www.terram.cl/ciper-cinco-proyectos-de-inversion-fueron-aprobados-bajo-el-plan-contra-la-permisologia-aunque-siguen-con-observaciones-ambientales-pendientes/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[DUPLOS] Ley de Incendios: qué propone el veto del Gobierno para los predios y las vías de evacuación",
-      "url": "https://www.terram.cl/duplos-ley-de-incendios-que-propone-el-veto-del-gobierno-para-los-predios-y-las-vias-de-evacuacion/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[País Circular] Vertederos textiles en Tarapacá ya equivalen a 90 canchas de fútbol y estudio advierte sobre contaminación del aire",
-      "url": "https://www.terram.cl/pais-circular-vertederos-textiles-en-tarapaca-ya-equivalen-a-90-canchas-de-futbol-y-estudio-advierte-sobre-contaminacion-del-aire/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Terram",
-      "titular": "[El Desconcierto] Tornado en Puerto Montt categoría EF0: 81 viviendas afectadas y tres personas lesionadas",
-      "url": "https://www.terram.cl/el-desconcierto-tornado-en-puerto-montt-categoria-ef0-81-viviendas-afectadas-y-tres-personas-lesionadas/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "1er Tribunal Ambiental",
-      "titular": "Primer Tribunal Ambiental publica nuevo número de su Boletín de Actualidad Ambiental (N°11)",
-      "url": "https://1ta.cl/primer-tribunal-ambiental-publica-nuevo-numero-de-su-boletin-de-actualidad-ambiental-n11/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-publica-nuevo-numero-de-su-boletin-de-actualidad-ambiental-n11",
+      "fuente": "EFE Verde",
+      "titular": "OCDE: La superficie arbolada del planeta sigue reduciéndose pero a un ritmo más lento",
+      "url": "https://efeverde.com/superficie-arbolada-planeta/",
       "fecha": "2026-12-18",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "3er Tribunal Ambiental",
-      "titular": "28/01/2027: Fija audiencia en caso de «Claudio Marcelo Gómez Paredes y otros con Dirección Ejecutiva del Servicio de Evaluación Ambiental», Rol: R-30-2026",
-      "url": "https://3ta.cl/audiencias/28-01-2027-fija-audiencia-en-caso-de-claudio-marcelo-gomez-paredes-y-otros-con-direccion-ejecutiva-del-servicio-de-evaluacion-ambiental-rol-r-30-2026/",
+      "titular": "Turno medidas provisionales 18/12/2026",
+      "url": "https://3ta.cl/turno-de-ministros/turno-medidas-provisionales-18-12-2026/",
       "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Chile comparte avances en el reporte de apoyos climáticos ad portas de su segundo informe ante el Acuerdo de París",
-      "url": "https://mma.gob.cl/chile-comparte-avances-en-el-reporte-de-apoyos-climaticos-ad-portas-de-su-segundo-informe-ante-el-acuerdo-de-paris/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Chile comparte su experiencia para reportar avances en las metas climáticas ante especialistas de América Latina y el Caribe",
-      "url": "https://mma.gob.cl/chile-comparte-su-experiencia-para-reportar-avances-en-las-metas-climaticas-ante-especialistas-de-america-latina-y-el-caribe/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Ministerio del Medio Ambiente inicia revisión del Reglamento del Sistema de Compensación de Emisiones",
-      "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-inicia-revision-del-reglamento-del-sistema-de-compensacion-de-emisiones/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Ministerio del Medio Ambiente prioriza elaboración de normas secundarias de calidad ambiental para la cuenca del río Bueno",
-      "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-prioriza-elaboracion-de-normas-secundarias-de-calidad-ambiental-para-la-cuenca-del-rio-bueno/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "27 personas se certificaron en propagación de flora nativa gracias a proyecto financiado por el Fondo de Protección Ambiental",
-      "url": "https://mma.gob.cl/27-personas-se-certificaron-en-propagacion-de-flora-nativa-gracias-a-proyecto-financiado-por-el-fondo-de-proteccion-ambiental/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Emol",
-      "titular": "SMA por contaminación del Mapocho: \"No recordamos un episodio como este\"",
-      "url": "https://www.emol.com/noticias/Nacional/2026/12/18/1220359/superintendente-medioambiente-por-los-bronces.html",
-      "fecha": "2026-12-18",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "La Segunda",
-      "titular": "El antecedente de 2024 que complica a Anglo American tras los derrames al Mapocho",
-      "url": "https://www.lasegunda.com/Noticias/Economia/2026/12/1117575/anglo-super-ambiente",
-      "fecha": "2026-12-18",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "PDI y Fiscalía realizan peritajes en Los Bronces por contaminación del río Mapocho",
-      "url": "https://www.latercera.com/nacional/noticia/pdi-y-fiscalia-realizan-peritajes-en-los-bronces-por-contaminacion-del-rio-mapocho/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Cooperativa",
-      "titular": "Los Bronces: SMA formuló tres cargos contra Anglo American y lleva el caso a Fiscalía",
-      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/los-bronces-sma-formulo-tres-cargos-contra-anglo-american-y-lleva-el/2026-12-17/140453.html",
-      "fecha": "2026-12-18",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "El Ciudadano",
-      "titular": "Contaminación del Mapocho: Anglo American Faces Closure Threat Over Environmental Violations and Obstruction",
-      "url": "https://www.elciudadano.com/actualidad/contaminacion-del-mapocho-anglo-american-faces-closure-threat-over-environmental-violations-and-obstruction/12/18/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "El Ciudadano",
-      "titular": "Umweltverschmutzung im Mapocho: Anglo American droht Betriebsstilllegung bei Los Bronces wegen Umwelt- und Revisionsverstöße",
-      "url": "https://www.elciudadano.com/actualidad/umweltverschmutzung-im-mapocho-anglo-american-droht-betriebsstilllegung-bei-los-bronces-wegen-umwelt-und-revisionsverstose/12/18/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "El Ciudadano",
-      "titular": "Contaminación del Mapocho: Anglo American arriesga clausura de Los Bronces por cargos de daño ambiental y obstrucción deliberada a la SMA",
-      "url": "https://www.elciudadano.com/medio-ambiente/contaminacion-del-mapocho-anglo-american-arriesga-clausura-de-los-bronces-por-cargos-de-dano-ambiental-y-obstruccion-deliberada-a-la-sma/12/18/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Minería Chilena (MCH)",
-      "titular": "Tribunal Ambiental rechaza tres reclamaciones contra procedimiento de evaluación de proyecto minero",
-      "url": "https://www.mch.cl/tribunal-ambiental-rechaza-tres-reclamaciones-contra-procedimiento-de-evaluacion-de-proyecto-minero/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Minería Chilena (MCH)",
-      "titular": "Anglo American analiza cargos de la SMA por contingencia ambiental en Los Bronces",
-      "url": "https://www.mch.cl/anglo-american-analiza-cargos-de-la-sma-por-contingencia-ambiental-en-los-bronces/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Reporte Minero",
-      "titular": "SCM Carola ingresa EIA por US$ 340 millones para duplicar extracción de mineral",
-      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/scm-carola-ingresa-eia-340-millones-duplica-extraccion-atacama",
-      "fecha": "2026-12-18",
-      "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos"
-    },
-    {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "SEA: En Tarapacá se encuentran en evaluación proyectos minero energéticos por US$2.200 millones",
-      "url": "https://www.revistaei.cl/sea-en-tarapaca-se-encuentran-en-evaluacion-proyectos-minero-energeticos-por-us2-200-millones/",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Fiscalía y PDI llegan a Los Bronces para investigar la contaminación del río Mapocho",
-      "url": "https://www.redimin.cl/fiscalia-y-pdi-llegan-a-los-bronces-para-investigar-la-contaminacion-del-rio-mapocho",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "SCM Carola presenta proyecto de US$340 millones para casi duplicar su capacidad minera en Atacama",
-      "url": "https://www.redimin.cl/scm-carola-presenta-proyecto-de-us-340-millones-para-casi-duplicar-su-capacidad-minera-en-atacama",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Anglo American arriesga multas de US$13,8 millones y la clausura de Los Bronces por descargas al Mapocho",
-      "url": "https://www.redimin.cl/anglo-american-arriesga-multas-de-us-13-8-millones-y-la-clausura-de-los-bronces-por-descargas-al-mapocho",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Felipe Rau: el ingeniero que asumió Los Bronces cuatro meses antes de la crisis del Mapocho",
-      "url": "https://www.redimin.cl/felipe-rau-el-ingeniero-que-asumio-los-bronces-cuatro-meses-antes-de-la-crisis-del-mapocho",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Derrame de Los Bronces elevó el manganeso del Mapocho a casi 12 veces el límite operativo de las plantas de agua potable",
-      "url": "https://www.redimin.cl/derrame-de-los-bronces-elevo-el-manganeso-del-mapocho-a-casi-12-veces-el-limite-operativo-de-las-plantas-de-agua-potable",
-      "fecha": "2026-12-18",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "País Circular",
-      "titular": "SMA formula cargos a Anglo American Los Bronces por descargas al estero San Francisco que habrían causado daño ambiental y por el reporte tardío e incompleto de la contingencia",
-      "url": "https://www.paiscircular.cl/agua/sma-formula-cargos-a-anglo-american-los-bronces-por-descargas-al-estero-san-francisco-que-habrian-causado-dano-ambiental-y-por-el-reporte-tardio-e-incompleto-de-la-contingencia/",
-      "fecha": "2026-12-17",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Codex Verde",
-      "titular": "SMA formula tres cargos contra Anglo American por descargas al estero San Francisco y fallas en el reporte de la contingencia",
-      "url": "https://codexverde.cl/sma-formula-tres-cargos-contra-anglo-american-por-descargas-al-estero-san-francisco-y-fallas-en-el-reporte-de-la-contingencia/",
-      "fecha": "2026-12-17",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "Evalúan proyecto de transmisión eléctrica y generación fotovoltaica en San Pedro y Litueche",
-      "url": "https://www.conaf.cl/evaluan-proyecto-de-transmision-electrica-y-generacion-fotovoltaica-en-san-pedro-y-litueche/?utm_source=rss&utm_medium=rss&utm_campaign=evaluan-proyecto-de-transmision-electrica-y-generacion-fotovoltaica-en-san-pedro-y-litueche",
-      "fecha": "2026-12-17",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "SERNAGEOMIN",
-      "titular": "Sernageomin y Poder Judicial avanzan en la digitalización de trámites mineros",
-      "url": "https://www.sernageomin.cl/sernageomin-y-poder-judicial-avanzan-en-la-digitalizacion-de-tramites-mineros/",
-      "fecha": "2026-12-17",
+      "titular": "Sernageomin comparte avances científicos y tecnológicos en el Congreso Geológico Chileno",
+      "url": "https://www.sernageomin.cl/sernageomin-comparte-avances-cientificos-y-tecnologicos-en-el-congreso-geologico-chileno/",
+      "fecha": "2026-12-18",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "SERNAGEOMIN",
+      "titular": "Sernageomin proyecta nuevas alianzas científicas con Reino Unido en minerales críticos",
+      "url": "https://www.sernageomin.cl/sernageomin-proyecta-nuevas-alianzas-cientificas-con-reino-unido-en-minerales-criticos/",
+      "fecha": "2026-12-18",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Vecinos de Quilpué finalizan proyecto de restauración ecológica de Plaza La Pérgola",
-      "url": "https://mma.gob.cl/vecinos-de-quilpue-finalizan-proyecto-de-restauracion-ecologica-de-plaza-la-pergola/",
-      "fecha": "2026-12-17",
+      "titular": "Ministerio del Medio Ambiente y FAO fortalecen capacidades para reportar emisiones ante la ONU",
+      "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-y-fao-fortalecen-capacidades-para-reportar-emisiones-ante-la-onu/",
+      "fecha": "2026-12-18",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "CIPER Chile",
-      "titular": "Los Bronces: lo que la RCA permitía y lo que realmente ocurrió",
-      "url": "https://www.ciperchile.cl/2026/12/17/los-bronces-lo-que-la-rca-permitia-y-lo-que-realmente-ocurrio/?utm_source=rss&utm_medium=rss&utm_campaign=los-bronces-lo-que-la-rca-permitia-y-lo-que-realmente-ocurrio",
-      "fecha": "2026-12-17",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CIPER Chile",
-      "titular": "Rau sale de Trabajo por diferencias con Hacienda; SMA acusa a Anglo American de impedir deliberadamente la fiscalización en Los Bronces, y oposición insistirá con IFE para cesantes",
-      "url": "https://www.ciperchile.cl/2026/12/17/radar-17-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=radar-17-12-2026",
-      "fecha": "2026-12-17",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Portal Minero",
-      "titular": "SMA formula tres cargos contra Anglo American Los Bronces por incumplimientos ambientales en el estero San Francisco",
-      "url": "https://www.portalminero.com/sma-formula-tres-cargos-contra-anglo-american-los-bronces-por-incumplimientos-ambientales-en-el-estero-san-francisco",
-      "fecha": "2026-12-17",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Portal Minero",
-      "titular": "Comisión de Hacienda aprueba proyecto que introduce cambios a la institucionalidad ambiental",
-      "url": "https://www.portalminero.com/comision-de-hacienda-aprueba-proyecto-que-introduce-cambios-a-la-institucionalidad-ambiental",
-      "fecha": "2026-12-17",
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Validan Plan Local de Restauración del Paisaje Altos de Ninhue para avanzar en su implementación",
+      "url": "https://mma.gob.cl/validan-plan-local-de-restauracion-del-paisaje-altos-de-ninhue-para-avanzar-en-su-implementacion/",
+      "fecha": "2026-12-18",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "REDIMIN",
-      "titular": "Comunicado de prensa Anglo American",
-      "url": "https://www.redimin.cl/comunicado-de-prensa-anglo-american",
-      "fecha": "2026-12-17",
+      "titular": "Fiscalía, PDI y SMA realizan diligencias en Los Bronces por contaminación del río Mapocho",
+      "url": "https://www.redimin.cl/fiscalia-pdi-y-sma-realizan-diligencias-en-los-bronces-por-contaminacion-del-rio-mapocho",
+      "fecha": "2026-12-18",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "REDIMIN",
-      "titular": "Exposición al polvo durante el descanso de trabajadores de Escondida llega a la justicia ambiental",
-      "url": "https://www.redimin.cl/exposicion-al-polvo-durante-el-descanso-de-trabajadores-de-escondida-llega-a-la-justicia-ambiental",
-      "fecha": "2026-12-17",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Los Bronces arriesga multas de US$13,8 millones y clausura tras tres cargos ambientales",
-      "url": "https://www.redimin.cl/los-bronces-arriesga-multas-de-us-13-8-millones-y-clausura-tras-tres-cargos-ambientales",
-      "fecha": "2026-12-17",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Nueva Minería",
-      "titular": "Anglo American responde a la SMA y defiende su gestión en Los Bronces",
-      "url": "https://www.nuevamineria.com/revista/anglo-american-responde-a-la-sma-y-defiende-su-gestion-en-los-bronces/",
-      "fecha": "2026-12-17",
+      "titular": "Los Bronces no podrá presentar un programa de cumplimiento tras los cargos de la SMA",
+      "url": "https://www.redimin.cl/los-bronces-no-podra-presentar-un-programa-de-cumplimiento-tras-los-cargos-de-la-sma",
+      "fecha": "2026-12-18",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
