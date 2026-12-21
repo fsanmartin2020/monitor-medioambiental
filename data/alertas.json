@@ -1,78 +1,127 @@
 {
-  "fecha_generacion": "2026-12-20T13:10:54.582649-03:00",
-  "total_alertas": 6,
+  "fecha_generacion": "2026-12-21T17:39:11.425607-03:00",
+  "total_alertas": 10,
   "alertas": [
     {
-      "fuente": "Diario Constitucional",
-      "titular": "Segundo Tribunal Ambiental abordó los desafíos de la justicia ante la transición energética en foro internacional",
-      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-abordo-los-desafios-de-la-justicia-ante-la-transicion-energetica-en-foro",
-      "fecha": "2026-12-20",
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "Transmisión audiencia causa R-5-2026 «María Castro Domínguez y otros con Dirección Ejecutiva del Servicio de Evaluación Ambiental»",
+      "url": "https://3ta.cl/noticias/transmision-audiencia-causa-r-5-2026-maria-castro-dominguez-y-otros-con-direccion-ejecutiva-del-servicio-de-evaluacion-ambiental/",
+      "fecha": "2026-12-21",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El VII Foro Internacional de Justicia Ambiental, organizado por el Segundo Tribunal Ambiental, reunió a autoridades, magistrados y especialistas nacionales e internacionales para analizar los desafíos jurídicos, científicos, económicos y territoriale",
+      "extracto": "El Tercer Tribunal Ambiental pone a su disposición la transmisión de la audiencia de alegatos, modalidad híbrida, de la causa R-5-2026 «María Castro Domínguez y otros con Dirección Ejecutiva del Servicio de Evaluación Ambiental», el martes 22 de dici",
       "keywords_detectadas": [
-        "Tribunal Ambiental"
+        "Servicio de Evaluación Ambiental"
       ]
     },
     {
-      "fuente": "Interferencia",
-      "titular": "El daño ambiental que dejó Los Bronces en el Mapocho: tres episodios de contaminación con metales que podrían tardar años o décadas en desaparecer",
-      "url": "https://interferencia.cl/articulos/el-dano-ambiental-que-dejo-los-bronces-en-el-mapocho-tres-episodios-de-contaminacion-con",
-      "fecha": "2026-12-20",
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Autoridades participan en toma de muestras y monitoreo de Río Maipo ante emergencia ambiental",
+      "url": "https://mma.gob.cl/autoridades-participan-en-toma-de-muestras-y-monitoreo-de-rio-maipo-ante-emergencia-ambiental/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "A primera hora las Seremis de Gobierno, Salud, Medio Ambiente, Agricultura y Desarrollo Social y Delegada Provincial de San Antonio, […]",
+      "keywords_detectadas": [
+        "emergencia ambiental"
+      ]
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Emergencia ambiental en Los Bronces: Presidente Kast anuncia nueve medidas para enfrentar sus consecuencias",
+      "url": "https://mma.gob.cl/emergencia-ambiental-en-los-bronces-presidente-kast-anuncia-nueve-medidas-para-enfrentar-sus-consecuencias/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Este lunes 21 de diciembre, el Presidente de la República, José Antonio Kast, dio a conocer nueve medidas para enfrentar […]",
+      "keywords_detectadas": [
+        "emergencia ambiental"
+      ]
+    },
+    {
+      "fuente": "El Mostrador",
+      "titular": "Derrame en el Mapocho: cómo la acidificación del agua puede prolongar el daño ambiental",
+      "url": "https://www.elmostrador.cl/agenda-pais/vida-en-linea/2026/12/21/derrame-en-el-mapocho-como-la-acidificacion-del-agua-puede-prolongar-el-dano-ambiental/",
+      "fecha": "2026-12-21",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
-      "extracto": "Desde el 25 de noviembre, las descargas de Los Bronces al estero San Francisco elevaron el manganeso del Mapocho muy por sobre lo que tratan las plantas de agua potable y lo que admite el riego. La SMA imputó daño ambiental y expertos advierten que l",
+      "extracto": "",
       "keywords_detectadas": [
-        "daño ambiental"
-      ]
-    },
-    {
-      "fuente": "País Circular",
-      "titular": "Por 10 días corridos: Segundo Tribunal Ambiental autorizó paralización de faenas de Anglo American",
-      "url": "https://www.paiscircular.cl/agua/por-10-dias-corridos-segundo-tribunal-ambiental-autorizo-paralizacion-de-faenas-de-anglo-american/",
-      "fecha": "2026-12-19",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El Segundo Tribunal Ambiental autorizó, por un plazo de 10 días corridos, la medida de detención de funcionamiento de las instalaciones de la faena minera Los Bronces, de Anglo American, incluyendo actividades de extracción y procesos metalúrgicos pa",
-      "keywords_detectadas": [
-        "Tribunal Ambiental"
-      ]
-    },
-    {
-      "fuente": "Codex Verde",
-      "titular": "Nuevo derrame de Anglo American: Tribunal Ambiental autoriza paralizar Los Bronces y autoridades cierran 19 bocatomas de riego",
-      "url": "https://codexverde.cl/nuevo-derrame-de-anglo-american-tribunal-ambiental-autoriza-paralizar-los-bronces-y-autoridades-cierran-19-bocatomas-de-riego/",
-      "fecha": "2026-12-19",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Tras un nuevo derrame de Anglo American al estero San Francisco, afluente del río Mapocho, el Segundo Tribunal Ambiental autorizó este sábado 19 de diciembre la paralización de las faenas de la minera Los Bronces por un plazo de 10 días corridos, aco",
-      "keywords_detectadas": [
-        "Tribunal Ambiental",
+        "daño ambiental",
         "derrame"
       ]
     },
     {
-      "fuente": "La Tercera",
-      "titular": "Nuevo derrame en Los Bronces desata críticas parlamentarias y motiva sesión especial en Comisión de Minería",
-      "url": "https://www.latercera.com/politica/noticia/nuevo-derrame-en-los-bronces-desata-criticas-parlamentarias-y-motiva-sesion-especial-en-comision-de-mineria/",
-      "fecha": "2026-12-19",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Parlamentarios cuestionaron la respuesta del Ejecutivo ante la nueva emergencia ambiental y acusaron falta de rapidez en la fiscalización. Además, exigieron responsabilidades a Anglo American y algunos anunciaron citaciones al Congreso y eventuales a",
+      "fuente": "BioBioChile",
+      "titular": "SMA cita a declarar por tercera vez a máximos ejecutivos de Anglo American tras crisis en Los Bronces",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/sma-cita-a-declarar-por-tercera-vez-a-maximos-ejecutivos-de-anglo-american-tras-crisis-en-los-bronces.shtml",
+      "fecha": "2026-12-21",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
       "keywords_detectadas": [
-        "derrame"
+        "SMA"
       ]
     },
     {
       "fuente": "Diario Constitucional",
-      "titular": "Segundo Tribunal Ambiental autoriza paralización de faenas de Anglo American en Los Bronces por 10 días",
-      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-autoriza-paralizacion-de-faenas-de-anglo-american-en-los-bronces-por-10",
-      "fecha": "2026-12-19",
+      "titular": "Proponen someter al SEIA a los centros de datos de 3 MW o más",
+      "url": "https://www.diarioconstitucional.cl/legislativo/proponen-someter-al-seia-a-los-centros-de-datos-de-3-mw-o-mas",
+      "fecha": "2026-12-21",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La medida comprende las actividades de extracción y los procesos metalúrgicos destinados a la producción de cobre, tras reportarse una nueva descarga de solución ácida al estero San Francisco, afluente del río Mapocho. Se excluyen las labores de cont",
+      "extracto": "La moción, presentada por senadores, busca incorporar a los centros de procesamiento y almacenamiento de datos como tipología propia del artículo 10 de la Ley N° 19.300.",
       "keywords_detectadas": [
-        "Tribunal Ambiental"
+        "SEIA"
+      ]
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "SMA escala investigación y cita a declarar por primera vez a la CEO de Anglo American en Chile por emergencia en Los Bronces",
+      "url": "https://www.df.cl/empresas/medio-ambiente/sma-escala-investigacion-y-cita-a-declarar-por-primera-vez-a-la-ceo-de",
+      "fecha": "2026-12-21",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "Se encienden alertas en las costas de la Región de Valparaíso por emergencia ambiental provocada por vertimientos de la mina Los Bronces",
+      "url": "https://www.df.cl/regiones/valparaiso/aguas-de-color-verde-llegan-al-litora-y-encienden-preocupacion-por-los",
+      "fecha": "2026-12-21",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "emergencia ambiental"
+      ]
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "Se encienden alertas en las costas de la Región de Valparaíso por emergencia ambiental provocada por vertimientos de la mina Los Bronces",
+      "url": "https://www.df.cl/regiones/valparaiso/aguas-de-color-verde-llegan-al-litora-y-encienden-preocupacion-por-los",
+      "fecha": "2026-12-21",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "emergencia ambiental"
+      ]
+    },
+    {
+      "fuente": "Portal Minero",
+      "titular": "Tribunal Ambiental dispone paralización temporal de Los Bronces por contingencia ambiental",
+      "url": "https://www.portalminero.com/tribunal-ambiental-dispone-paralizacion-temporal-de-los-bronces-por-contingencia-ambiental",
+      "fecha": "2026-12-20",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La resolución autoriza la detención de las operaciones productivas durante 10 días corridos, mientras se mantienen las actividades asociadas al control de la contingencia, el seguimiento ambiental y la seguridad minera.",
+      "keywords_detectadas": [
+        "Tribunal Ambiental",
+        "contingencia ambiental"
       ]
     }
   ]

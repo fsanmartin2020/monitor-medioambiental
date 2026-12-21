@@ -1,117 +1,213 @@
 {
-  "fecha_actualizacion": "2026-12-20T13:10:54.570966-03:00",
-  "total": 14,
+  "fecha_actualizacion": "2026-12-21T17:39:11.415070-03:00",
+  "total": 26,
   "gemini_disponible": true,
   "noticias": [
     {
       "fuente": "EFE Verde",
-      "titular": "Las lluvias del pasado invierno elevan a 111.000 parejas de 57 especies de aves acuáticas en Andalucía durante 2026",
-      "url": "https://efeverde.com/especies-aves-acuaticas-en-andalucia/",
-      "fecha": "2026-12-20",
+      "titular": "Buscan contener la emergencia medioambiental en Chile tras los derrames contaminantes de una mina en el río Mapocho",
+      "url": "https://efeverde.com/buscan-contener-emergencia-medioambiental-en-chile-tras-derrames-contaminantes-mina/",
+      "fecha": "2026-12-21",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 hectáreas quemadas",
-      "url": "https://efeverde.com/2026-fuego-desbordo-espana-con-22-muertos-y-mas-de-300000-hectareas-quemadas/",
-      "fecha": "2026-12-20",
+      "titular": "El Consejo de Ministros aprueba el nuevo Plan Director de la Red de Parques Nacionales",
+      "url": "https://efeverde.com/consejo-de-ministros-aprueba-nuevo-plan-director-red-parques-nacionales/",
+      "fecha": "2026-12-21",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "La Mejorada, alianzas para recuperar un humedal entre arrozales. Por Arturo Larena (embajador del Pacto Climático de la UE)",
-      "url": "https://efeverde.com/la-mejorada-alianzas-para-recuperar-un-humedal-entre-arrozales-por-arturo-larena/",
-      "fecha": "2026-12-20",
+      "titular": "Greenpeace: la crisis del tren impulsa los viajes en avión y agrava las emisiones",
+      "url": "https://efeverde.com/greenpeace-la-crisis-del-tren-impulsa-los-viajes-en-avion-y-agrava-las-emisiones/",
+      "fecha": "2026-12-21",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Diario Constitucional",
-      "titular": "Paralización de Los Bronces compromete producción de cobre por US$53,5 millones y genera incertidumbre sobre más de 1.800 trabajadores",
-      "url": "https://www.diarioconstitucional.cl/ambiental/paralizacion-de-los-bronces-compromete-produccion-de-cobre-por-535-millones-y-genera-incertidumbre",
-      "fecha": "2026-12-20",
+      "fuente": "EFE Verde",
+      "titular": "La UE aumenta al 26,6 % el peso de las renovables en 2025, pero deberá acelerar para cumplir su objetivo de 2030",
+      "url": "https://efeverde.com/ue-aumenta-peso-renovables-en-2025/",
+      "fecha": "2026-12-21",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Diario Constitucional",
-      "titular": "Segundo Tribunal Ambiental abordó los desafíos de la justicia ante la transición energética en foro internacional",
-      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-abordo-los-desafios-de-la-justicia-ante-la-transicion-energetica-en-foro",
-      "fecha": "2026-12-20",
+      "fuente": "EFE Verde",
+      "titular": "Las aguas atlánticas españolas registran un pico de calor marino sin precedentes y mínimos de salinidad",
+      "url": "https://efeverde.com/aguas-atlanticas-espanolas-calor-marino/",
+      "fecha": "2026-12-21",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Interferencia",
-      "titular": "El daño ambiental que dejó Los Bronces en el Mapocho: tres episodios de contaminación con metales que podrían tardar años o décadas en desaparecer",
-      "url": "https://interferencia.cl/articulos/el-dano-ambiental-que-dejo-los-bronces-en-el-mapocho-tres-episodios-de-contaminacion-con",
-      "fecha": "2026-12-20",
+      "fuente": "EFE Verde",
+      "titular": "Vinculan la exposición a contaminantes «eternos» con una peor calidad ósea y más riesgo de fracturas",
+      "url": "https://efeverde.com/vinculan-exposicion-contaminantes-peor-calidad-osea/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Las intensas lluvias asociadas a El Niño dejan ya 85 muertos en Ecuador",
+      "url": "https://efeverde.com/las-intensas-lluvias-asociadas-a-el-nino-dejan-ya-85-muertos-en-ecuador/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "El uso mundial de fertilizantes crece un 573 % en 60 años con la demanda de carne como protagonista",
+      "url": "https://efeverde.com/uso-mundial-fertilizantes-crece-demanda-carne/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "3er Tribunal Ambiental",
+      "titular": "Transmisión audiencia causa R-5-2026 «María Castro Domínguez y otros con Dirección Ejecutiva del Servicio de Evaluación Ambiental»",
+      "url": "https://3ta.cl/noticias/transmision-audiencia-causa-r-5-2026-maria-castro-dominguez-y-otros-con-direccion-ejecutiva-del-servicio-de-evaluacion-ambiental/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CONAF",
+      "titular": "Reserva Nacional Ñuble reabre sus puertas para visitantes y turistas en temporada estival",
+      "url": "https://www.conaf.cl/reserva-nacional-nuble-reabre-sus-puertas-para-visitantes-y-turistas-en-temporada-estival/?utm_source=rss&utm_medium=rss&utm_campaign=reserva-nacional-nuble-reabre-sus-puertas-para-visitantes-y-turistas-en-temporada-estival",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Autoridades participan en toma de muestras y monitoreo de Río Maipo ante emergencia ambiental",
+      "url": "https://mma.gob.cl/autoridades-participan-en-toma-de-muestras-y-monitoreo-de-rio-maipo-ante-emergencia-ambiental/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Emergencia ambiental en Los Bronces: Presidente Kast anuncia nueve medidas para enfrentar sus consecuencias",
+      "url": "https://mma.gob.cl/emergencia-ambiental-en-los-bronces-presidente-kast-anuncia-nueve-medidas-para-enfrentar-sus-consecuencias/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "CDE solicita medidas cautelares prejudiciales contra Anglo American tras descargas desde mina Los Bronces",
+      "url": "https://www.latercera.com/nacional/noticia/cde-solicita-medidas-cautelares-prejudiciales-contra-anglo-american-para-tras-descargas-desde-mina-los-bronces/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Ministro Campos enfatiza que “hasta el día de hoy no hay daño” sobre el sector agrícola tras derrames desde Los Bronces",
+      "url": "https://www.latercera.com/nacional/noticia/ministro-campos-enfatiza-que-hasta-el-dia-de-hoy-no-hay-dano-sobre-el-sector-agricola-tras-derrames-desde-los-bronces/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Nación",
+      "titular": "Senadores RN plantean urgencia de revisar capacidades de organismos públicos para enfrentar emergencias",
+      "url": "https://www.lanacion.cl/senadores-rn-plantean-urgencia-de-revisar-capacidades-de-organismos-publicos-para-enfrentar-emergencias/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Nación",
+      "titular": "CDE pide medidas cautelares urgentes contra Anglo American para frenar descargas",
+      "url": "https://www.lanacion.cl/cde-pide-medidas-cautelares-urgentes-contra-anglo-american-para-frenar-descargas/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "El Mostrador",
+      "titular": "Derrame en el Mapocho: cómo la acidificación del agua puede prolongar el daño ambiental",
+      "url": "https://www.elmostrador.cl/agenda-pais/vida-en-linea/2026/12/21/derrame-en-el-mapocho-como-la-acidificacion-del-agua-puede-prolongar-el-dano-ambiental/",
+      "fecha": "2026-12-21",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags"
     },
     {
-      "fuente": "País Circular",
-      "titular": "Por 10 días corridos: Segundo Tribunal Ambiental autorizó paralización de faenas de Anglo American",
-      "url": "https://www.paiscircular.cl/agua/por-10-dias-corridos-segundo-tribunal-ambiental-autorizo-paralizacion-de-faenas-de-anglo-american/",
-      "fecha": "2026-12-19",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
+      "fuente": "BioBioChile",
+      "titular": "SMA cita a declarar por tercera vez a máximos ejecutivos de Anglo American tras crisis en Los Bronces",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/sma-cita-a-declarar-por-tercera-vez-a-maximos-ejecutivos-de-anglo-american-tras-crisis-en-los-bronces.shtml",
+      "fecha": "2026-12-21",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos"
     },
     {
-      "fuente": "Codex Verde",
-      "titular": "Nuevo derrame de Anglo American: Tribunal Ambiental autoriza paralizar Los Bronces y autoridades cierran 19 bocatomas de riego",
-      "url": "https://codexverde.cl/nuevo-derrame-de-anglo-american-tribunal-ambiental-autoriza-paralizar-los-bronces-y-autoridades-cierran-19-bocatomas-de-riego/",
-      "fecha": "2026-12-19",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "SERNAGEOMIN",
-      "titular": "Con equipos permanentes en Los Bronces, Ministerio de Minería y Sernageomin dan plazo hasta el 22 de diciembre para cumplir medidas",
-      "url": "https://www.sernageomin.cl/con-equipos-permanentes-en-los-bronces-ministerio-de-mineria-y-sernageomin-dan-plazo-hasta-el-22-de-diciembre-para-cumplir-medidas/",
-      "fecha": "2026-12-19",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "DGA - MOP",
-      "titular": "DGA ordena el cierre de bocatomas del río San Francisco y de cauces, canales o sistemas que reciben sus aportes",
-      "url": "https://dga.mop.gob.cl/dga-ordena-el-cierre-de-bocatomas-del-rio-san-francisco-y-de-cauces-canales-o-sistemas-que-reciben-sus-aportes/",
-      "fecha": "2026-12-19",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Nuevo derrame en Los Bronces desata críticas parlamentarias y motiva sesión especial en Comisión de Minería",
-      "url": "https://www.latercera.com/politica/noticia/nuevo-derrame-en-los-bronces-desata-criticas-parlamentarias-y-motiva-sesion-especial-en-comision-de-mineria/",
-      "fecha": "2026-12-19",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Sentido común",
-      "url": "https://www.latercera.com/opinion/noticia/sentido-comun-2/",
-      "fecha": "2026-12-19",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
+      "fuente": "El Dínamo",
+      "titular": "Maisa Rojas descarta relación entre aprobación de Los Bronces Integrado y contaminación en el Mapocho",
+      "url": "https://www.eldinamo.cl/politica/2026/12/21/maisa-rojas-descarta-relacion-entre-aprobacion-de-los-bronces-integrado-y-contaminacion-en-el-mapocho/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
     },
     {
       "fuente": "Diario Constitucional",
-      "titular": "Segundo Tribunal Ambiental autoriza paralización de faenas de Anglo American en Los Bronces por 10 días",
-      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-autoriza-paralizacion-de-faenas-de-anglo-american-en-los-bronces-por-10",
-      "fecha": "2026-12-19",
+      "titular": "Proponen someter al SEIA a los centros de datos de 3 MW o más",
+      "url": "https://www.diarioconstitucional.cl/legislativo/proponen-someter-al-seia-a-los-centros-de-datos-de-3-mw-o-mas",
+      "fecha": "2026-12-21",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "REDIMIN",
-      "titular": "Los residuos mineros que llegaron desde Suecia a Chile hace 40 años y que aún requieren vigilancia",
-      "url": "https://www.redimin.cl/los-residuos-mineros-que-llegaron-desde-suecia-a-chile-hace-40-anos-y-que-aun-requieren-vigilancia",
-      "fecha": "2026-12-19",
+      "fuente": "Diario Financiero",
+      "titular": "SMA escala investigación y cita a declarar por primera vez a la CEO de Anglo American en Chile por emergencia en Los Bronces",
+      "url": "https://www.df.cl/empresas/medio-ambiente/sma-escala-investigacion-y-cita-a-declarar-por-primera-vez-a-la-ceo-de",
+      "fecha": "2026-12-21",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "Se encienden alertas en las costas de la Región de Valparaíso por emergencia ambiental provocada por vertimientos de la mina Los Bronces",
+      "url": "https://www.df.cl/regiones/valparaiso/aguas-de-color-verde-llegan-al-litora-y-encienden-preocupacion-por-los",
+      "fecha": "2026-12-21",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "Se encienden alertas en las costas de la Región de Valparaíso por emergencia ambiental provocada por vertimientos de la mina Los Bronces",
+      "url": "https://www.df.cl/regiones/valparaiso/aguas-de-color-verde-llegan-al-litora-y-encienden-preocupacion-por-los",
+      "fecha": "2026-12-21",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "SERNAGEOMIN",
+      "titular": "Los Bronces: ministro de Minería encabeza fiscalización en terreno y anuncia creación de comité de expertos",
+      "url": "https://www.sernageomin.cl/los-bronces-ministro-de-mineria-encabeza-fiscalizacion-en-terreno-y-anuncia-creacion-de-comite-de-expertos/",
+      "fecha": "2026-12-20",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Portal Minero",
+      "titular": "Los Bronces: ministro de Minería encabeza fiscalización en terreno y anuncia creación de comité de expertos",
+      "url": "https://www.portalminero.com/los-bronces-ministro-de-mineria-encabeza-fiscalizacion-en-terreno-y-anuncia-creacion-de-comite-de-expertos",
+      "fecha": "2026-12-20",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Portal Minero",
+      "titular": "Tribunal Ambiental dispone paralización temporal de Los Bronces por contingencia ambiental",
+      "url": "https://www.portalminero.com/tribunal-ambiental-dispone-paralizacion-temporal-de-los-bronces-por-contingencia-ambiental",
+      "fecha": "2026-12-20",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
