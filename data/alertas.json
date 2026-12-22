@@ -1,61 +1,73 @@
 {
-  "fecha_generacion": "2026-12-21T17:39:11.425607-03:00",
-  "total_alertas": 10,
+  "fecha_generacion": "2026-12-22T15:21:07.640358-03:00",
+  "total_alertas": 18,
   "alertas": [
     {
-      "fuente": "3er Tribunal Ambiental",
-      "titular": "Transmisión audiencia causa R-5-2026 «María Castro Domínguez y otros con Dirección Ejecutiva del Servicio de Evaluación Ambiental»",
-      "url": "https://3ta.cl/noticias/transmision-audiencia-causa-r-5-2026-maria-castro-dominguez-y-otros-con-direccion-ejecutiva-del-servicio-de-evaluacion-ambiental/",
-      "fecha": "2026-12-21",
+      "fuente": "EFE Verde",
+      "titular": "La ciencia descarta que el meloncillo sea una especie invasora o una plaga en España",
+      "url": "https://efeverde.com/ciencia-descarta-meloncillo-sea-especie-invasora-plaga/",
+      "fecha": "2026-12-22",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El Tercer Tribunal Ambiental pone a su disposición la transmisión de la audiencia de alegatos, modalidad híbrida, de la causa R-5-2026 «María Castro Domínguez y otros con Dirección Ejecutiva del Servicio de Evaluación Ambiental», el martes 22 de dici",
+      "extracto": "Ciudad Real.- La evidencia científica no respalda que el meloncillo sea una especie exótica invasora ni que haya alcanzado niveles de población propios de una plaga en España o el conjunto de la Península Ibérica pese a que algunos sectores cinegétic",
       "keywords_detectadas": [
-        "Servicio de Evaluación Ambiental"
+        "SEA"
       ]
     },
     {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Autoridades participan en toma de muestras y monitoreo de Río Maipo ante emergencia ambiental",
-      "url": "https://mma.gob.cl/autoridades-participan-en-toma-de-muestras-y-monitoreo-de-rio-maipo-ante-emergencia-ambiental/",
-      "fecha": "2026-12-21",
+      "fuente": "SMA",
+      "titular": "SMA formula cargos contra Supermercados Cugat por modificaciones no evaluadas en local de Rancagua",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-supermercados-cugat-por-modificaciones-no-evaluadas-en-local-de-rancagua/",
+      "fecha": "2026-12-22",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "A primera hora las Seremis de Gobierno, Salud, Medio Ambiente, Agricultura y Desarrollo Social y Delegada Provincial de San Antonio, […]",
+      "extracto": "El procedimiento sancionatorio se origina tras diez denuncias ciudadanas y fiscalizaciones realizadas junto a la Seremi de Salud de O’Higgins, constatando la operación de un centro de distribución y un patio de camiones en un sector distinto al aprob",
       "keywords_detectadas": [
-        "emergencia ambiental"
+        "SMA"
       ]
     },
     {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Emergencia ambiental en Los Bronces: Presidente Kast anuncia nueve medidas para enfrentar sus consecuencias",
-      "url": "https://mma.gob.cl/emergencia-ambiental-en-los-bronces-presidente-kast-anuncia-nueve-medidas-para-enfrentar-sus-consecuencias/",
-      "fecha": "2026-12-21",
+      "fuente": "La Tercera",
+      "titular": "SMA realiza tercera denuncia contra Anglo American por presunta información falsa: derrame del sábado continuó hasta el lunes",
+      "url": "https://www.latercera.com/nacional/noticia/sma-realiza-tercera-denuncia-contra-anglo-american-por-presunta-informacion-falsa-derrame-del-sabado-continuo-hasta-el-lunes/",
+      "fecha": "2026-12-22",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Este lunes 21 de diciembre, el Presidente de la República, José Antonio Kast, dio a conocer nueve medidas para enfrentar […]",
+      "extracto": "El superintendente de Medio Ambiente confirmó ante la comisión del Senado que, pese a que la empresa informó que las descargas habían terminado el domingo por la noche, durante una fiscalización realizada se constató que continuaban a un flujo de 10 ",
+      "keywords_detectadas": [
+        "SMA",
+        "derrame"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Alcaldesa San Martín y emergencia ambiental por operaciones de Los Bronces: “Lo que falló en el Estado fue la comunicación”",
+      "url": "https://www.latercera.com/nacional/noticia/alcaldesa-san-martin-y-emergencia-ambiental-por-operaciones-de-los-bronces-lo-que-fallo-en-el-estado-fue-la-comunicacion/",
+      "fecha": "2026-12-22",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Según expresó la autoridad comunal, a su parecer “la institucionalidad técnica funcionó”, sin embargo, “la parte política creo que falló, porque no comunicaban efectivamente el riesgo”.",
       "keywords_detectadas": [
         "emergencia ambiental"
       ]
     },
     {
       "fuente": "El Mostrador",
-      "titular": "Derrame en el Mapocho: cómo la acidificación del agua puede prolongar el daño ambiental",
-      "url": "https://www.elmostrador.cl/agenda-pais/vida-en-linea/2026/12/21/derrame-en-el-mapocho-como-la-acidificacion-del-agua-puede-prolongar-el-dano-ambiental/",
-      "fecha": "2026-12-21",
+      "titular": "Ud. no caiga: permiso de Los Bronces cuestionado por la SMA fue aprobado en 2007, no por Boric",
+      "url": "https://www.elmostrador.cl/noticias/pais/2026/12/22/ud-no-caiga-permiso-de-los-bronces-cuestionado-por-la-sma-fue-aprobado-en-2007-no-por-boric/",
+      "fecha": "2026-12-22",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
       "extracto": "",
       "keywords_detectadas": [
-        "daño ambiental",
-        "derrame"
+        "SMA"
       ]
     },
     {
       "fuente": "BioBioChile",
-      "titular": "SMA cita a declarar por tercera vez a máximos ejecutivos de Anglo American tras crisis en Los Bronces",
-      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/sma-cita-a-declarar-por-tercera-vez-a-maximos-ejecutivos-de-anglo-american-tras-crisis-en-los-bronces.shtml",
-      "fecha": "2026-12-21",
+      "titular": "Anglo American contradice a la SMA e insiste con que los derrames al Mapocho terminaron el domingo",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/anglo-american-desmiente-a-la-sma-e-insiste-con-que-los-derrames-al-mapocho-terminaron-el-domingo.shtml",
+      "fecha": "2026-12-22",
       "fecha_confiable": false,
       "metodo_extraccion": "links-genericos",
       "extracto": "",
@@ -64,22 +76,47 @@
       ]
     },
     {
-      "fuente": "Diario Constitucional",
-      "titular": "Proponen someter al SEIA a los centros de datos de 3 MW o más",
-      "url": "https://www.diarioconstitucional.cl/legislativo/proponen-someter-al-seia-a-los-centros-de-datos-de-3-mw-o-mas",
-      "fecha": "2026-12-21",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La moción, presentada por senadores, busca incorporar a los centros de procesamiento y almacenamiento de datos como tipología propia del artículo 10 de la Ley N° 19.300.",
+      "fuente": "BioBioChile",
+      "titular": "SMA revela que Anglo American \"entregó información incorrecta\": derrames no terminaron el domingo",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/sma-revela-que-anglo-american-entrego-informacion-incorrecta-derrames-no-terminaron-el-domingo.shtml",
+      "fecha": "2026-12-22",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
       "keywords_detectadas": [
-        "SEIA"
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "BioBioChile",
+      "titular": "Anglo American advirtió a la SMA sobre riesgo de deshielo 16 días antes de primer derrame",
+      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/anglo-american-advirtio-a-la-sma-sobre-riesgo-de-deshielo-16-dias-antes-de-primer-derrame.shtml",
+      "fecha": "2026-12-22",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
+      "keywords_detectadas": [
+        "SMA",
+        "derrame"
+      ]
+    },
+    {
+      "fuente": "El Dínamo",
+      "titular": "Quiroz recula en sus declaraciones por emergencia ambiental: \"Lo primero es la salud, lo que le pase a la economía después se arregla\"",
+      "url": "https://www.eldinamo.cl/economia/2026/12/22/quiroz-recula-en-sus-declaraciones-por-emergencia-ambiental-lo-primero-es-la-salud-lo-que-le-pase-a-la-economia-despues-se-arregla/",
+      "fecha": "2026-12-22",
+      "fecha_confiable": true,
+      "metodo_extraccion": "article-tags",
+      "extracto": "El titular de Hacienda dejó en claro que ante cualquier medida por la situación que se vive, \"siempre tendrán mi respaldo\".",
+      "keywords_detectadas": [
+        "emergencia ambiental"
       ]
     },
     {
       "fuente": "Diario Financiero",
-      "titular": "SMA escala investigación y cita a declarar por primera vez a la CEO de Anglo American en Chile por emergencia en Los Bronces",
-      "url": "https://www.df.cl/empresas/medio-ambiente/sma-escala-investigacion-y-cita-a-declarar-por-primera-vez-a-la-ceo-de",
-      "fecha": "2026-12-21",
+      "titular": "SMA desmiente a Anglo American y confirma que Los Bronces sigue descargando 10 litros por segundo",
+      "url": "https://www.df.cl/empresas/medio-ambiente/sma-desmiente-a-anglo-american-y-confirma-que-los-bronces-sigue-descargando",
+      "fecha": "2026-12-22",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
       "extracto": "",
@@ -89,39 +126,100 @@
     },
     {
       "fuente": "Diario Financiero",
-      "titular": "Se encienden alertas en las costas de la Región de Valparaíso por emergencia ambiental provocada por vertimientos de la mina Los Bronces",
-      "url": "https://www.df.cl/regiones/valparaiso/aguas-de-color-verde-llegan-al-litora-y-encienden-preocupacion-por-los",
-      "fecha": "2026-12-21",
+      "titular": "SMA desmiente a Anglo American y confirma que Los Bronces sigue descargando 10 litros por segundo",
+      "url": "https://www.df.cl/empresas/medio-ambiente/sma-desmiente-a-anglo-american-y-confirma-que-los-bronces-sigue-descargando",
+      "fecha": "2026-12-22",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
       "extracto": "",
       "keywords_detectadas": [
-        "emergencia ambiental"
+        "SMA"
       ]
     },
     {
-      "fuente": "Diario Financiero",
-      "titular": "Se encienden alertas en las costas de la Región de Valparaíso por emergencia ambiental provocada por vertimientos de la mina Los Bronces",
-      "url": "https://www.df.cl/regiones/valparaiso/aguas-de-color-verde-llegan-al-litora-y-encienden-preocupacion-por-los",
-      "fecha": "2026-12-21",
+      "fuente": "CIPER Chile",
+      "titular": "Descargas al río Mapocho: Anglo American no reportó a la SMA falla en su planta de tratamiento de aguas que agudizó la crisis",
+      "url": "https://www.ciperchile.cl/2026/12/22/descargas-al-rio-mapocho-anglo-american-no-reporto-a-la-sma-falla-en-su-planta-de-tratamiento-de-aguas-que-agudizo-la-crisis/?utm_source=rss&utm_medium=rss&utm_campaign=descargas-al-rio-mapocho-anglo-american-no-reporto-a-la-sma-falla-en-su-planta-de-tratamiento-de-aguas-que-agudizo-la-crisis",
+      "fecha": "2026-12-22",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La entrada Descargas al río Mapocho: Anglo American no reportó a la SMA falla en su planta de tratamiento de aguas que agudizó la crisis se publicó primero en CIPER Chile .",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Reporte Minero",
+      "titular": "Daño ambiental “irreparable”: CDE se querella contra ejecutivos de Anglo American",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/cde-querella-anglo-american-descargas-los-bronces-mapocho",
+      "fecha": "2026-12-22",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
+      "keywords_detectadas": [
+        "daño ambiental"
+      ]
+    },
+    {
+      "fuente": "Reporte Minero",
+      "titular": "Derrames en Los Bronces: SMA contradice versión de Anglo American y presenta nueva denuncia",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/derrames-los-bronces-sma-contradice-version-anglo-american-y-presenta-nueva-denuncia",
+      "fecha": "2026-12-22",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "SONAMI",
+      "titular": "SONAMI lamenta la emergencia ambiental en Los Bronces y enfatiza la necesidad de esclarecer los hechos y determinar responsabilidades",
+      "url": "https://www.sonami.cl/v2/noticias/sonami-lamenta-la-emergencia-ambiental-en-los-bronces-y-enfatiza-la-necesidad-de-esclarecer-los-hechos-y-determinar-responsabilidades/",
+      "fecha": "2026-12-22",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
-      "extracto": "",
+      "extracto": "La Sociedad Nacional de Minería (SONAMI) lamenta profundamente la grave emergencia ambiental originada por la operación Los Bronces de Anglo…",
       "keywords_detectadas": [
         "emergencia ambiental"
       ]
     },
     {
       "fuente": "Portal Minero",
-      "titular": "Tribunal Ambiental dispone paralización temporal de Los Bronces por contingencia ambiental",
-      "url": "https://www.portalminero.com/tribunal-ambiental-dispone-paralizacion-temporal-de-los-bronces-por-contingencia-ambiental",
-      "fecha": "2026-12-20",
+      "titular": "Los Bronces: Cámara Minera pone a disposición expertos para abordar la emergencia ambiental",
+      "url": "https://www.portalminero.com/los-bronces-camara-minera-pone-a-disposicion-expertos-para-abordar-la-emergencia-ambiental",
+      "fecha": "2026-12-22",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "22-12-2026",
+      "keywords_detectadas": [
+        "emergencia ambiental"
+      ]
+    },
+    {
+      "fuente": "MINSAL",
+      "titular": "Ministra Chomali reitera que el agua potable de la RM es segura para el consumo, al igual que los alimentos, pese a la emergencia ambiental en el Mapocho.",
+      "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/",
+      "fecha": "2026-12-22",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La resolución autoriza la detención de las operaciones productivas durante 10 días corridos, mientras se mantienen las actividades asociadas al control de la contingencia, el seguimiento ambiental y la seguridad minera.",
+      "extracto": "Ante la descarga de residuos mineros al río Mapocho, la autoridad recalcó que se aumentaron las mediciones de la calidad del agua potable y detalló las medidas sanitarias adoptadas desde que ocurrieron los hechos en el mes de noviembre. La ministra d",
       "keywords_detectadas": [
-        "Tribunal Ambiental",
-        "contingencia ambiental"
+        "emergencia ambiental"
+      ]
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA sanciona a Movitex Construcción SpA con multa de más de $1.132 millones por elusión al SEIA en extracción de áridos en Ancud",
+      "url": "https://portal.sma.gob.cl/index.php/sma-sanciona-a-movitex-construccion-spa-con-multa-de-mas-de-1-132-millones-por-elusion-al-seia-en-extraccion-de-aridos-en-ancud/",
+      "fecha": "2026-12-21",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La resolución sancionatoria establece que la empresa ejecutó labores extractivas de dimensiones industriales —superando los 100.000 m³ totales y los 10.000 m³ mensuales— sin contar con Resolución de Calificación Ambiental (RCA) en el sector Huicha, a",
+      "keywords_detectadas": [
+        "SMA",
+        "SEIA",
+        "sanciona"
       ]
     }
   ]
