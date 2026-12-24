@@ -1,125 +1,137 @@
 {
-  "fecha_generacion": "2026-12-23T14:57:55.032679-03:00",
-  "total_alertas": 10,
+  "fecha_generacion": "2026-12-24T14:42:59.481778-03:00",
+  "total_alertas": 11,
   "alertas": [
     {
-      "fuente": "SMA",
-      "titular": "SMA formula cargos por falta de mantención de un tranque de almacenamiento de agua en Casablanca",
-      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-por-falta-de-mantencion-de-un-tranque-de-almacenamiento-de-agua-en-casablanca/",
-      "fecha": "2026-12-23",
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Contingencia ambiental en el río Mapocho: Ministerio del Medio Ambiente se reúne con Naciones Unidas para coordinar asistencia técnica",
+      "url": "https://mma.gob.cl/contingencia-ambiental-en-el-rio-mapocho-ministerio-del-medio-ambiente-se-reune-con-naciones-unidas-para-coordinar-asistencia-tecnica/",
+      "fecha": "2026-12-24",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El procedimiento sancionatorio se origina tras una inspección realizada junto al Servicio Agrícola y Ganadero (SAG), en la que se constató que no se habían efectuado monitoreos al talud desde la construcción del muro del tranque. La Superintendencia ",
+      "extracto": "La ministra del Medio Ambiente, Francisca Toledo, se reunió con el coordinador residente interino del Sistema de las Naciones Unidas […]",
+      "keywords_detectadas": [
+        "contingencia ambiental"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Las Salinas responde a la SMA y sostiene que los cargos apuntan a la forma de reportar datos y no a una afectación a vecinos",
+      "url": "https://www.latercera.com/pulso/noticia/las-salinas-responde-a-la-sma-y-sostiene-que-los-cargos-apuntan-a-la-forma-de-reportar-datos-y-no-a-una-afectacion-a-vecinos/",
+      "fecha": "2026-12-24",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La empresa pedirá una reunión técnica a la autoridad, que le imputó dos infracciones graves y dos leves. El organismo consigna además emisiones de olor equivalentes a 20,3 veces lo proyectado y una emergencia con evacuación de vecinos en marzo.",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
-      "fuente": "Emol",
-      "titular": "El silencio de los sindicatos de Anglo American en medio de la emergencia ambiental",
-      "url": "https://www.emol.com/noticias/Economia/2026/12/23/1220810/el-silencio-sindicatos-anglo-american.html",
-      "fecha": "2026-12-23",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
+      "fuente": "La Tercera",
+      "titular": "Por vínculos con CDE y defensa de Anglo American: dos ministros del Tribunal Ambiental se inhabilitan en causa por Los Bronces",
+      "url": "https://www.latercera.com/nacional/noticia/por-vinculos-con-cde-y-defensa-de-anglo-american-dos-ministros-del-tribunal-ambiental-se-inhabilitan-en-causa-por-los-bronces/",
+      "fecha": "2026-12-24",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Se trata del ministro Ricardo Pérez quien tiene una relación afectiva con la jefa de la Unidad de Medio Ambiente del CDE y del ministro (s) Sebastián Riestra por haber trabajado años atrás en el estudio VGC Abogados que ahora representa a la controla",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "SMA bajo presión: los 16 días que tardó en intensificar las medidas para paralizar Los Bronces ante evidente riesgo de descargas",
+      "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/",
+      "fecha": "2026-12-24",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El 3 de diciembre el gobierno, a través de la Superintendencia del Medio Ambiente, supo de la voz de las autoridades de Anglo American que las faenas estaban colapsadas, que el peak ocurriría semanas después y que el sistema volvería a fallar. Ese mi",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Presidente de la UDI reconoce que ante emergencia ambiental las vocerías del gobierno “fueron más tardías de lo que hubiésemos querido”",
+      "url": "https://www.latercera.com/politica/noticia/coloma-udi-reconoce-que-ante-emergencia-ambiental-las-vocerias-del-gobierno-fueron-mas-tardias-de-lo-que-hubiesemos-querido/",
+      "fecha": "2026-12-24",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El exdiputado gremialista Juan Antonio Coloma, además, afirmó que se pretende usar declaraciones antiguas del Presidente José Antonio Kast para responsabilizar al Ejecutivo de la crisis medioambiental y apuntó a que hay que sacar adelante proyectos, ",
       "keywords_detectadas": [
         "emergencia ambiental"
-      ]
-    },
-    {
-      "fuente": "La Segunda",
-      "titular": "Escrito ante tribunal ambiental",
-      "url": "https://www.lasegunda.com/Noticias/Economia/2026/12/1117658/anglo-american-bronces",
-      "fecha": "2026-12-23",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "La compañía solicitó rechazar medidas cautelares pedidas por el CDE, pues podrían ser “contraproducentes” y prolongar indefinidamente la paralización de procesos productivos.",
-      "keywords_detectadas": [
-        "Tribunal Ambiental"
-      ]
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Nuevo mall en Algarrobo: Cencosud contesta dudas del SEA, descarta humedal y asegura que no impactará quebrada",
-      "url": "https://www.latercera.com/pulso/noticia/nuevo-mall-en-algarrobo-cencosud-contesta-dudas-del-sea-descarta-humedal-y-asegura-que-no-impactara-quebrada/",
-      "fecha": "2026-12-23",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El brazo inmobiliario del grupo del retail respondió las consultas del SEA por su centro comercial de US$ 28 millones en Algarrobo, descartando que la quebrada Los Pescadores sea un humedal. Además, aseguró que el proyecto no intervendrá el cauce ni ",
-      "keywords_detectadas": [
-        "SEA"
-      ]
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Tribunal Ambiental decreta inspección en Los Bronces previo a resolver las medidas precautorias solicitadas por el CDE",
-      "url": "https://www.latercera.com/nacional/noticia/tribunal-ambiental-decreta-inspeccion-en-los-bronces-previo-a-resolver-las-medidas-precautorias-solicitadas-por-el-cde/",
-      "fecha": "2026-12-23",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Las acciones urgentes que el consejo requirió, como detalló la presidente Ana María Hübner, “responden a la necesidad imperiosa de actuar de manera oportuna y preventiva para evitar que se agrave el daño”. Pese a ello, los ministros manifestaron que ",
-      "keywords_detectadas": [
-        "Tribunal Ambiental"
       ]
     },
     {
       "fuente": "BioBioChile",
-      "titular": "Emergencia ambiental cambia los planes de Kast: suspende su primera visita a Rapa Nui",
-      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/23/emergencia-ambiental-cambia-los-planes-de-kast-suspende-su-primera-visita-a-rapa-nui.shtml",
-      "fecha": "2026-12-23",
+      "titular": "Anglo American responde con ofensiva judicial al CDE y niega \"culpa o dolo\" en daño ambiental",
+      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/24/anglo-american-responde-con-ofensiva-judicial-al-cde-y-niega-culpa-o-dolo-en-dano-ambiental.shtml",
+      "fecha": "2026-12-24",
       "fecha_confiable": false,
       "metodo_extraccion": "links-genericos",
       "extracto": "",
       "keywords_detectadas": [
-        "emergencia ambiental"
+        "daño ambiental"
       ]
     },
     {
-      "fuente": "El Dínamo",
-      "titular": "\"La empresa está consciente del daño ambiental\": Anglo American \"reparará a los agricultores\" por derrames en el Río Mapocho",
-      "url": "https://www.eldinamo.cl/pais/2026/12/23/la-empresa-esta-consciente-del-dano-ambiental-anglo-american-reparara-a-los-agricultores-por-derrames-en-el-rio-mapocho/",
-      "fecha": "2026-12-23",
-      "fecha_confiable": true,
+      "fuente": "Cooperativa",
+      "titular": "Anglo American negó \"culpa o dolo\" en el daño ambiental al Río Mapocho",
+      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/anglo-american-nego-culpa-o-dolo-en-el-dano-ambiental-al-rio-mapocho/2026-12-24/082633.html",
+      "fecha": "2026-12-24",
+      "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
-      "extracto": "El ministro Daniel Mas aseguró que la empresa \"está disponible a asumir toda la consecuencia\", ya que admitieron su \"responsabilidad y están disponibles para las compensaciones que pueden ser más prontas\".",
+      "extracto": "",
       "keywords_detectadas": [
         "daño ambiental"
       ]
     },
     {
-      "fuente": "Diario Constitucional",
-      "titular": "CDE demanda a Anglo American por daño ambiental y exige reparar los ecosistemas afectados por derrames de Los Bronces",
-      "url": "https://www.diarioconstitucional.cl/judicial/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por",
-      "fecha": "2026-12-23",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La acción presentada ante el Segundo Tribunal Ambiental atribuye a la minera una conducta constitutiva, al menos, de culpa grave y solicita la reparación integral del medio ambiente, la compensación de las pérdidas irreversibles, la protección del ab",
+      "fuente": "Diario Financiero",
+      "titular": "Sebastián Edwards: “Estamos en una situación en que todo conspira para que el efecto de la mega reforma sea más bien incierto”",
+      "url": "https://www.df.cl/senal-df/factor-economico/sebastian-edwards-estamos-en-una-situacion-en-que-todo-conspira-para-que",
+      "fecha": "2026-12-24",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "SEA"
+      ]
+    },
+    {
+      "fuente": "Reporte Minero",
+      "titular": "Anglo American rechaza medidas cautelares y niega culpa por daño ambiental en Los Bronces",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/anglo-american-rechaza-medidas-cautelares-dano-ambiental-los-bronces",
+      "fecha": "2026-12-24",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
       "keywords_detectadas": [
         "daño ambiental"
       ]
     },
     {
-      "fuente": "CIPER Chile",
-      "titular": "SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025",
-      "url": "https://www.ciperchile.cl/2026/12/23/sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025/?utm_source=rss&utm_medium=rss&utm_campaign=sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025",
+      "fuente": "SMA",
+      "titular": "SMA formula cargos contra proyecto de saneamiento “Las Salinas” por incumplimientos a medidas asociadas al control de COVs, Ácido Sulfhídrico, concentración de nutrientes y ruidos en Viña del Mar",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-proyecto-de-saneamiento-las-salinas-por-incumplimientos-a-medidas-asociadas-al-control-de-covs-acido-sulfhidrico-concentracion-de-nutrientes-y-ruidos-en-v/",
       "fecha": "2026-12-23",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La entrada SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025 se publicó primero en CIPER Chile .",
+      "extracto": "La Superintendencia del Medio Ambiente (SMA) imputó cuatro infracciones —dos graves y dos leves— al titular del Proyecto de Recuperación Terreno Las Salinas, tras inspecciones en terreno, análisis de información y 33 denuncias ciudadanas por olores a",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
-      "fuente": "REDIMIN",
-      "titular": "Seguro de Cesantía: cómo elegir a quién dejar tus fondos, aunque no sea familiar",
-      "url": "https://www.redimin.cl/seguro-de-cesantia-como-elegir-a-quien-dejar-tus-fondos-aunque-no-sea-familiar",
+      "fuente": "Revista Electricidad e Industria",
+      "titular": "Grenergy ingresa al SEIA proyecto fotovoltaico y BESS en Atacama por US$227 millones",
+      "url": "https://www.revistaei.cl/grenergy-ingresa-al-seia-proyecto-fotovoltaico-y-bess-en-atacama-por-us227-millones/",
       "fecha": "2026-12-23",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Los afiliados a AFC Chile pueden decidir anticipadamente quién recibirá sus ahorros en caso de fallecimiento y qué porcentaje corresponderá a cada beneficiario.",
+      "extracto": "La iniciativa considera 188,61 MW de potencia instalada y 150 MW nominales, junto con un sistema de baterías de ion-litio de 900 MWh de capacidad, que permitirá almacenar energía durante seis horas. La entrada Grenergy ingresa al SEIA proyecto fotovo",
       "keywords_detectadas": [
-        "SEA"
+        "SEIA"
       ]
     }
   ]
