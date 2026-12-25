@@ -1,137 +1,65 @@
 {
-  "fecha_generacion": "2026-12-24T14:42:59.481778-03:00",
-  "total_alertas": 11,
+  "fecha_generacion": "2026-12-25T14:52:17.489384-03:00",
+  "total_alertas": 5,
   "alertas": [
     {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Contingencia ambiental en el río Mapocho: Ministerio del Medio Ambiente se reúne con Naciones Unidas para coordinar asistencia técnica",
-      "url": "https://mma.gob.cl/contingencia-ambiental-en-el-rio-mapocho-ministerio-del-medio-ambiente-se-reune-con-naciones-unidas-para-coordinar-asistencia-tecnica/",
-      "fecha": "2026-12-24",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La ministra del Medio Ambiente, Francisca Toledo, se reunió con el coordinador residente interino del Sistema de las Naciones Unidas […]",
-      "keywords_detectadas": [
-        "contingencia ambiental"
-      ]
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Las Salinas responde a la SMA y sostiene que los cargos apuntan a la forma de reportar datos y no a una afectación a vecinos",
-      "url": "https://www.latercera.com/pulso/noticia/las-salinas-responde-a-la-sma-y-sostiene-que-los-cargos-apuntan-a-la-forma-de-reportar-datos-y-no-a-una-afectacion-a-vecinos/",
-      "fecha": "2026-12-24",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La empresa pedirá una reunión técnica a la autoridad, que le imputó dos infracciones graves y dos leves. El organismo consigna además emisiones de olor equivalentes a 20,3 veces lo proyectado y una emergencia con evacuación de vecinos en marzo.",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Por vínculos con CDE y defensa de Anglo American: dos ministros del Tribunal Ambiental se inhabilitan en causa por Los Bronces",
-      "url": "https://www.latercera.com/nacional/noticia/por-vinculos-con-cde-y-defensa-de-anglo-american-dos-ministros-del-tribunal-ambiental-se-inhabilitan-en-causa-por-los-bronces/",
-      "fecha": "2026-12-24",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Se trata del ministro Ricardo Pérez quien tiene una relación afectiva con la jefa de la Unidad de Medio Ambiente del CDE y del ministro (s) Sebastián Riestra por haber trabajado años atrás en el estudio VGC Abogados que ahora representa a la controla",
+      "fuente": "Diario Financiero",
+      "titular": "Tribunal Ambiental decreta medidas cautelares tras derrames en Los Bronces y acoge parcialmente las acciones prejudiciales solicitadas por el CDE",
+      "url": "https://www.df.cl/empresas/medio-ambiente/tribunal-ambiental-decreta-medidas-cautelares-tras-derrames-en-los-bronces",
+      "fecha": "2026-12-25",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
       "keywords_detectadas": [
         "Tribunal Ambiental"
       ]
     },
     {
       "fuente": "La Tercera",
-      "titular": "SMA bajo presión: los 16 días que tardó en intensificar las medidas para paralizar Los Bronces ante evidente riesgo de descargas",
-      "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/",
+      "titular": "Tribunal Ambiental decreta nuevas cautelares en Los Bronces y reconoce “inminencia de un perjuicio irreparable” en el río Mapocho",
+      "url": "https://www.latercera.com/nacional/noticia/tribunal-ambiental-decreta-nuevas-cautelares-en-los-bronces-y-reconoce-inminencia-de-un-perjuicio-irreparable-en-el-rio-mapocho/",
       "fecha": "2026-12-24",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El 3 de diciembre el gobierno, a través de la Superintendencia del Medio Ambiente, supo de la voz de las autoridades de Anglo American que las faenas estaban colapsadas, que el peak ocurriría semanas después y que el sistema volvería a fallar. Ese mi",
+      "extracto": "Los ministros, de oficio, ordenaron más medidas contra Anglo American y piden presentar \"un catastro georreferenciado de las áreas de la cuenca del río Mapocho potencialmente afectadas por las descargas\". También declaró admisible la demanda del CDE ",
       "keywords_detectadas": [
-        "SMA"
+        "Tribunal Ambiental"
       ]
     },
     {
       "fuente": "La Tercera",
-      "titular": "Presidente de la UDI reconoce que ante emergencia ambiental las vocerías del gobierno “fueron más tardías de lo que hubiésemos querido”",
-      "url": "https://www.latercera.com/politica/noticia/coloma-udi-reconoce-que-ante-emergencia-ambiental-las-vocerias-del-gobierno-fueron-mas-tardias-de-lo-que-hubiesemos-querido/",
+      "titular": "Segundo Tribunal Ambiental decretó de oficio medidas cautelares contra Anglo American por la crisis en río Mapocho",
+      "url": "https://www.latercera.com/pulso/noticia/segundo-tribunal-ambintal-decreto-de-oficio-medidas-cautelares-contra-anglo-american-por-la-crisis-ambiental/",
       "fecha": "2026-12-24",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El exdiputado gremialista Juan Antonio Coloma, además, afirmó que se pretende usar declaraciones antiguas del Presidente José Antonio Kast para responsabilizar al Ejecutivo de la crisis medioambiental y apuntó a que hay que sacar adelante proyectos, ",
+      "extracto": "El Segundo Tribunal Ambiental exigió a la titular de la faena de Los Bronces una serie de acciones de monitoreo tras la crisis que afectó al río Mapocho.",
       "keywords_detectadas": [
-        "emergencia ambiental"
+        "Tribunal Ambiental"
       ]
     },
     {
-      "fuente": "BioBioChile",
-      "titular": "Anglo American responde con ofensiva judicial al CDE y niega \"culpa o dolo\" en daño ambiental",
-      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/24/anglo-american-responde-con-ofensiva-judicial-al-cde-y-niega-culpa-o-dolo-en-dano-ambiental.shtml",
+      "fuente": "Diario Constitucional",
+      "titular": "Segundo Tribunal Ambiental decreta de oficio medidas cautelares tras vertimientos de minera Los Bronces",
+      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-decreta-de-oficio-medidas-cautelares-tras-vertimientos-de-minera-los",
       "fecha": "2026-12-24",
-      "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos",
-      "extracto": "",
-      "keywords_detectadas": [
-        "daño ambiental"
-      ]
-    },
-    {
-      "fuente": "Cooperativa",
-      "titular": "Anglo American negó \"culpa o dolo\" en el daño ambiental al Río Mapocho",
-      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/anglo-american-nego-culpa-o-dolo-en-el-dano-ambiental-al-rio-mapocho/2026-12-24/082633.html",
-      "fecha": "2026-12-24",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
-      "keywords_detectadas": [
-        "daño ambiental"
-      ]
-    },
-    {
-      "fuente": "Diario Financiero",
-      "titular": "Sebastián Edwards: “Estamos en una situación en que todo conspira para que el efecto de la mega reforma sea más bien incierto”",
-      "url": "https://www.df.cl/senal-df/factor-economico/sebastian-edwards-estamos-en-una-situacion-en-que-todo-conspira-para-que",
-      "fecha": "2026-12-24",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
-      "keywords_detectadas": [
-        "SEA"
-      ]
-    },
-    {
-      "fuente": "Reporte Minero",
-      "titular": "Anglo American rechaza medidas cautelares y niega culpa por daño ambiental en Los Bronces",
-      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/anglo-american-rechaza-medidas-cautelares-dano-ambiental-los-bronces",
-      "fecha": "2026-12-24",
-      "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos",
-      "extracto": "",
-      "keywords_detectadas": [
-        "daño ambiental"
-      ]
-    },
-    {
-      "fuente": "SMA",
-      "titular": "SMA formula cargos contra proyecto de saneamiento “Las Salinas” por incumplimientos a medidas asociadas al control de COVs, Ácido Sulfhídrico, concentración de nutrientes y ruidos en Viña del Mar",
-      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargos-contra-proyecto-de-saneamiento-las-salinas-por-incumplimientos-a-medidas-asociadas-al-control-de-covs-acido-sulfhidrico-concentracion-de-nutrientes-y-ruidos-en-v/",
-      "fecha": "2026-12-23",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La Superintendencia del Medio Ambiente (SMA) imputó cuatro infracciones —dos graves y dos leves— al titular del Proyecto de Recuperación Terreno Las Salinas, tras inspecciones en terreno, análisis de información y 33 denuncias ciudadanas por olores a",
+      "extracto": "Al mismo tiempo acogió parcialmente las medidas cautelares prejudiciales solicitadas por el CDE",
       "keywords_detectadas": [
-        "SMA"
+        "Tribunal Ambiental"
       ]
     },
     {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "Grenergy ingresa al SEIA proyecto fotovoltaico y BESS en Atacama por US$227 millones",
-      "url": "https://www.revistaei.cl/grenergy-ingresa-al-seia-proyecto-fotovoltaico-y-bess-en-atacama-por-us227-millones/",
-      "fecha": "2026-12-23",
+      "fuente": "REDIMIN",
+      "titular": "Tribunal Ambiental ordena nuevas medidas contra Anglo American y advierte riesgo de daño irreparable en el río Mapocho",
+      "url": "https://www.redimin.cl/tribunal-ambiental-ordena-nuevas-medidas-contra-anglo-american-y-advierte-riesgo-de-dano-irreparable-en-el-rio-mapocho",
+      "fecha": "2026-12-24",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La iniciativa considera 188,61 MW de potencia instalada y 150 MW nominales, junto con un sistema de baterías de ion-litio de 900 MWh de capacidad, que permitirá almacenar energía durante seis horas. La entrada Grenergy ingresa al SEIA proyecto fotovo",
+      "extracto": "El Segundo Tribunal Ambiental admitió la demanda del CDE contra Anglo American y ordenó a Los Bronces un catastro en 3 días hábiles, monitoreo y respaldo eléctrico para 4 bombeos, ante riesgo de daño irreparable al Mapocho.",
       "keywords_detectadas": [
-        "SEIA"
+        "Tribunal Ambiental"
       ]
     }
   ]
