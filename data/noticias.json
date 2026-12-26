@@ -1,109 +1,93 @@
 {
-  "fecha_actualizacion": "2026-12-25T14:52:17.480084-03:00",
-  "total": 13,
+  "fecha_actualizacion": "2026-12-26T14:04:12.332390-03:00",
+  "total": 11,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "EFE Verde",
-      "titular": "Los ribereños exigen la revisión de las reglas de explotación tras aprobación del trasvase",
-      "url": "https://efeverde.com/los-riberenos-exigen-la-revision-de-las-reglas-de-explotacion-tras-aprobacion-del-trasvase/",
-      "fecha": "2026-12-25",
+      "fuente": "Emol",
+      "titular": "\"Está lejos de eso\": Mas advierte a Anglo American y condiciona sus operaciones a cumplir la normativa",
+      "url": "https://www.emol.com/noticias/Nacional/2026/12/26/1221013/gobierno-condiciona-retorno-bronces.html",
+      "fecha": "2026-12-26",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "SMA solicita extender por 30 días la paralización de Los Bronces: “La empresa no ha dado las garantías suficientes”",
+      "url": "https://www.latercera.com/nacional/noticia/sma-solicita-extender-por-30-dias-la-paralizacion-de-los-bronces-la-empresa-no-ha-dado-las-garantias-suficientes/",
+      "fecha": "2026-12-26",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "La Tercera",
-      "titular": "Gobierno pedirá extender paralización de Los Bronces y Mas advierte: “Anglo va a tener que pagar por lo que hizo”",
-      "url": "https://www.latercera.com/nacional/noticia/gobierno-solicitara-extender-paralizacion-de-los-bronces-y-ministro-mas-advierte-anglo-va-a-tener-que-pagar-por-lo-que-hizo/",
-      "fecha": "2026-12-25",
+      "titular": "Xi Jinping, a por más",
+      "url": "https://www.latercera.com/mundo/noticia/xi-jinping-a-por-mas/",
+      "fecha": "2026-12-26",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "El Mostrador",
+      "titular": "Ud. no caiga: permiso de Los Bronces cuestionado por la SMA fue aprobado en 2007, no por Boric",
+      "url": "https://www.elmostrador.cl/noticias/pais/2026/12/26/ud-no-caiga-permiso-de-los-bronces-cuestionado-por-la-sma-fue-aprobado-en-2007-no-por-boric-2/",
+      "fecha": "2026-12-26",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "El Mostrador",
+      "titular": "Los Bronces: una emergencia ambiental que no termina en el río",
+      "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2026/12/26/los-bronces-una-emergencia-ambiental-que-no-termina-en-el-rio/",
+      "fecha": "2026-12-26",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "BioBioChile",
+      "titular": "SMA pide a Justicia mantener paralización en Los Bronces y advierte posible delito si no cumplen",
+      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/sma-pide-a-justicia-mantener-paralizacion-en-los-bronces-y-advierte-posible-delito-si-no-cumplen.shtml",
+      "fecha": "2026-12-26",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos"
     },
     {
       "fuente": "El Dínamo",
-      "titular": "Contaminación del Mapocho: Gobierno identifica a 36 agricultores que deberán eliminar lechugas",
-      "url": "https://www.eldinamo.cl/pais/2026/12/25/contaminacion-del-mapocho-gobierno-identifica-a-36-agricultores-que-deberan-eliminar-lechugas/",
-      "fecha": "2026-12-25",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Francia avanza en la eliminación del deber conyugal de mantener relaciones sexuales dentro del matrimonio",
-      "url": "https://www.diarioconstitucional.cl/actualidad-internacional/francia-avanza-en-la-eliminacion-del-deber-conyugal-de-mantener-relaciones-sexuales-dentro-del",
-      "fecha": "2026-12-25",
+      "titular": "SMA solicita extender por 30 días paralización de Los Bronces",
+      "url": "https://www.eldinamo.cl/pais/2026/12/26/sma-solicita-extender-por-30-dias-paralizacion-de-los-bronces/",
+      "fecha": "2026-12-26",
       "fecha_confiable": true,
-      "metodo_extraccion": "rss"
+      "metodo_extraccion": "article-tags"
     },
     {
       "fuente": "Diario Financiero",
-      "titular": "Tribunal Ambiental decreta medidas cautelares tras derrames en Los Bronces y acoge parcialmente las acciones prejudiciales solicitadas por el CDE",
-      "url": "https://www.df.cl/empresas/medio-ambiente/tribunal-ambiental-decreta-medidas-cautelares-tras-derrames-en-los-bronces",
-      "fecha": "2026-12-25",
+      "titular": "SMA pide extender paralización de Los Bronces mientras Gobierno reabre las 19 bocatomas del río Mapocho",
+      "url": "https://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las",
+      "fecha": "2026-12-26",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Interferencia",
+      "titular": "El daño ambiental que dejó Los Bronces en el Mapocho, de un derrame ácido a una mina paralizada tras tres episodios de contaminación",
+      "url": "https://interferencia.cl/articulos/el-dano-ambiental-que-dejo-los-bronces-en-el-mapocho-de-un-derrame-acido-una-mina",
+      "fecha": "2026-12-26",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Interferencia",
+      "titular": "El daño ambiental que dejó Los Bronces en el Mapocho, de un derrame ácido a una mina paralizada tras tres episodios de contaminación",
+      "url": "https://interferencia.cl/articulos/el-dano-ambiental-que-dejo-los-bronces-en-el-mapocho-de-un-derrame-acido-una-mina",
+      "fecha": "2026-12-26",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags"
     },
     {
       "fuente": "REDIMIN",
-      "titular": "Gobierno buscará prolongar por 30 días la paralización de Los Bronces y evalúa asistencia internacional para recuperar el Mapocho",
-      "url": "https://www.redimin.cl/gobierno-buscara-prolongar-por-30-dias-la-paralizacion-de-los-bronces-y-evalua-asistencia-internacional-para-recuperar-el-mapocho",
-      "fecha": "2026-12-25",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Actualización contingencia en Los Bronces",
-      "url": "https://www.redimin.cl/actualizacion-contingencia-en-los-bronces",
-      "fecha": "2026-12-25",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Tribunal Ambiental decreta nuevas cautelares en Los Bronces y reconoce “inminencia de un perjuicio irreparable” en el río Mapocho",
-      "url": "https://www.latercera.com/nacional/noticia/tribunal-ambiental-decreta-nuevas-cautelares-en-los-bronces-y-reconoce-inminencia-de-un-perjuicio-irreparable-en-el-rio-mapocho/",
-      "fecha": "2026-12-24",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Segundo Tribunal Ambiental decretó de oficio medidas cautelares contra Anglo American por la crisis en río Mapocho",
-      "url": "https://www.latercera.com/pulso/noticia/segundo-tribunal-ambintal-decreto-de-oficio-medidas-cautelares-contra-anglo-american-por-la-crisis-ambiental/",
-      "fecha": "2026-12-24",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Segundo Tribunal Ambiental decreta de oficio medidas cautelares tras vertimientos de minera Los Bronces",
-      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-decreta-de-oficio-medidas-cautelares-tras-vertimientos-de-minera-los",
-      "fecha": "2026-12-24",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Crisis ambiental en la región metropolitana:  Responsabilidades públicas y privadas",
-      "url": "https://www.diarioconstitucional.cl/opinion/crisis-ambiental-en-la-region-metropolitana-responsabilidades-publicas-y-privadas",
-      "fecha": "2026-12-24",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Tribunal Ambiental ordena nuevas medidas contra Anglo American y advierte riesgo de daño irreparable en el río Mapocho",
-      "url": "https://www.redimin.cl/tribunal-ambiental-ordena-nuevas-medidas-contra-anglo-american-y-advierte-riesgo-de-dano-irreparable-en-el-rio-mapocho",
-      "fecha": "2026-12-24",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Antofagasta Minerals proyecta invertir US$250 millones para explorar el potencial cuprífero de Los Volcanes en Calama",
-      "url": "https://www.redimin.cl/antofagasta-minerals-proyecta-invertir-us-250-millones-para-explorar-el-potencial-cuprifero-de-los-volcanes-en-calama",
-      "fecha": "2026-12-24",
+      "titular": "Los Bronces podría permanecer paralizada hasta fines de enero: SMA solicita extender la suspensión",
+      "url": "https://www.redimin.cl/los-bronces-podria-permanecer-paralizada-hasta-fines-de-enero-sma-solicita-extender-la-suspension",
+      "fecha": "2026-12-26",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }

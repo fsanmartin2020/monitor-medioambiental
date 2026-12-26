@@ -1,65 +1,115 @@
 {
-  "fecha_generacion": "2026-12-25T14:52:17.489384-03:00",
-  "total_alertas": 5,
+  "fecha_generacion": "2026-12-26T14:04:12.348039-03:00",
+  "total_alertas": 9,
   "alertas": [
     {
-      "fuente": "Diario Financiero",
-      "titular": "Tribunal Ambiental decreta medidas cautelares tras derrames en Los Bronces y acoge parcialmente las acciones prejudiciales solicitadas por el CDE",
-      "url": "https://www.df.cl/empresas/medio-ambiente/tribunal-ambiental-decreta-medidas-cautelares-tras-derrames-en-los-bronces",
-      "fecha": "2026-12-25",
+      "fuente": "La Tercera",
+      "titular": "SMA solicita extender por 30 días la paralización de Los Bronces: “La empresa no ha dado las garantías suficientes”",
+      "url": "https://www.latercera.com/nacional/noticia/sma-solicita-extender-por-30-dias-la-paralizacion-de-los-bronces-la-empresa-no-ha-dado-las-garantias-suficientes/",
+      "fecha": "2026-12-26",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La solicitud fue ingresada este sábado ante el Segundo Tribunal Ambiental, jornada en que vence la suspensión inicial de diez días. El superintendente Emanuel Ibarra advirtió que, de aprobarse la medida, su incumplimiento por parte de Anglo American ",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "El Mostrador",
+      "titular": "Ud. no caiga: permiso de Los Bronces cuestionado por la SMA fue aprobado en 2007, no por Boric",
+      "url": "https://www.elmostrador.cl/noticias/pais/2026/12/26/ud-no-caiga-permiso-de-los-bronces-cuestionado-por-la-sma-fue-aprobado-en-2007-no-por-boric-2/",
+      "fecha": "2026-12-26",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
       "extracto": "",
       "keywords_detectadas": [
-        "Tribunal Ambiental"
+        "SMA"
       ]
     },
     {
-      "fuente": "La Tercera",
-      "titular": "Tribunal Ambiental decreta nuevas cautelares en Los Bronces y reconoce “inminencia de un perjuicio irreparable” en el río Mapocho",
-      "url": "https://www.latercera.com/nacional/noticia/tribunal-ambiental-decreta-nuevas-cautelares-en-los-bronces-y-reconoce-inminencia-de-un-perjuicio-irreparable-en-el-rio-mapocho/",
-      "fecha": "2026-12-24",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Los ministros, de oficio, ordenaron más medidas contra Anglo American y piden presentar \"un catastro georreferenciado de las áreas de la cuenca del río Mapocho potencialmente afectadas por las descargas\". También declaró admisible la demanda del CDE ",
+      "fuente": "El Mostrador",
+      "titular": "Los Bronces: una emergencia ambiental que no termina en el río",
+      "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2026/12/26/los-bronces-una-emergencia-ambiental-que-no-termina-en-el-rio/",
+      "fecha": "2026-12-26",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
       "keywords_detectadas": [
-        "Tribunal Ambiental"
+        "emergencia ambiental"
       ]
     },
     {
-      "fuente": "La Tercera",
-      "titular": "Segundo Tribunal Ambiental decretó de oficio medidas cautelares contra Anglo American por la crisis en río Mapocho",
-      "url": "https://www.latercera.com/pulso/noticia/segundo-tribunal-ambintal-decreto-de-oficio-medidas-cautelares-contra-anglo-american-por-la-crisis-ambiental/",
-      "fecha": "2026-12-24",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El Segundo Tribunal Ambiental exigió a la titular de la faena de Los Bronces una serie de acciones de monitoreo tras la crisis que afectó al río Mapocho.",
+      "fuente": "BioBioChile",
+      "titular": "SMA pide a Justicia mantener paralización en Los Bronces y advierte posible delito si no cumplen",
+      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/sma-pide-a-justicia-mantener-paralizacion-en-los-bronces-y-advierte-posible-delito-si-no-cumplen.shtml",
+      "fecha": "2026-12-26",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
       "keywords_detectadas": [
-        "Tribunal Ambiental"
+        "SMA"
       ]
     },
     {
-      "fuente": "Diario Constitucional",
-      "titular": "Segundo Tribunal Ambiental decreta de oficio medidas cautelares tras vertimientos de minera Los Bronces",
-      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-decreta-de-oficio-medidas-cautelares-tras-vertimientos-de-minera-los",
-      "fecha": "2026-12-24",
+      "fuente": "El Dínamo",
+      "titular": "SMA solicita extender por 30 días paralización de Los Bronces",
+      "url": "https://www.eldinamo.cl/pais/2026/12/26/sma-solicita-extender-por-30-dias-paralizacion-de-los-bronces/",
+      "fecha": "2026-12-26",
       "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Al mismo tiempo acogió parcialmente las medidas cautelares prejudiciales solicitadas por el CDE",
+      "metodo_extraccion": "article-tags",
+      "extracto": "El superintendente de Medio Ambiente advirtió que de aprobarse la medida, su incumplimiento por parte de Anglo American constituiría un delito.",
       "keywords_detectadas": [
-        "Tribunal Ambiental"
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "SMA pide extender paralización de Los Bronces mientras Gobierno reabre las 19 bocatomas del río Mapocho",
+      "url": "https://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las",
+      "fecha": "2026-12-26",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "El organismo solicitó al Segundo Tribunal Ambiental renovar la suspensión de operaciones por hasta 30 días, al estimar que Anglo American no ha entregado garantías suficientes. En paralelo, las autoridades autorizaron retomar el riego tras constatar ",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Interferencia",
+      "titular": "El daño ambiental que dejó Los Bronces en el Mapocho, de un derrame ácido a una mina paralizada tras tres episodios de contaminación",
+      "url": "https://interferencia.cl/articulos/el-dano-ambiental-que-dejo-los-bronces-en-el-mapocho-de-un-derrame-acido-una-mina",
+      "fecha": "2026-12-26",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "daño ambiental",
+        "derrame"
+      ]
+    },
+    {
+      "fuente": "Interferencia",
+      "titular": "El daño ambiental que dejó Los Bronces en el Mapocho, de un derrame ácido a una mina paralizada tras tres episodios de contaminación",
+      "url": "https://interferencia.cl/articulos/el-dano-ambiental-que-dejo-los-bronces-en-el-mapocho-de-un-derrame-acido-una-mina",
+      "fecha": "2026-12-26",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "daño ambiental",
+        "derrame"
       ]
     },
     {
       "fuente": "REDIMIN",
-      "titular": "Tribunal Ambiental ordena nuevas medidas contra Anglo American y advierte riesgo de daño irreparable en el río Mapocho",
-      "url": "https://www.redimin.cl/tribunal-ambiental-ordena-nuevas-medidas-contra-anglo-american-y-advierte-riesgo-de-dano-irreparable-en-el-rio-mapocho",
-      "fecha": "2026-12-24",
+      "titular": "Los Bronces podría permanecer paralizada hasta fines de enero: SMA solicita extender la suspensión",
+      "url": "https://www.redimin.cl/los-bronces-podria-permanecer-paralizada-hasta-fines-de-enero-sma-solicita-extender-la-suspension",
+      "fecha": "2026-12-26",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El Segundo Tribunal Ambiental admitió la demanda del CDE contra Anglo American y ordenó a Los Bronces un catastro en 3 días hábiles, monitoreo y respaldo eléctrico para 4 bombeos, ante riesgo de daño irreparable al Mapocho.",
+      "extracto": "La SMA solicitó al Segundo Tribunal Ambiental extender hasta 30 días la paralización de Los Bronces, de Anglo American, vigente hasta el 28 de diciembre; si se aprueba el plazo completo, regiría hasta el 27 de enero de 2027.",
       "keywords_detectadas": [
-        "Tribunal Ambiental"
+        "SMA"
       ]
     }
   ]
