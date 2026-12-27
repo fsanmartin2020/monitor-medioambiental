@@ -1,92 +1,68 @@
 {
-  "fecha_actualizacion": "2026-12-26T14:04:12.332390-03:00",
-  "total": 11,
+  "fecha_actualizacion": "2026-12-27T14:34:46.638443-03:00",
+  "total": 8,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "Emol",
-      "titular": "\"Está lejos de eso\": Mas advierte a Anglo American y condiciona sus operaciones a cumplir la normativa",
-      "url": "https://www.emol.com/noticias/Nacional/2026/12/26/1221013/gobierno-condiciona-retorno-bronces.html",
-      "fecha": "2026-12-26",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "SMA solicita extender por 30 días la paralización de Los Bronces: “La empresa no ha dado las garantías suficientes”",
-      "url": "https://www.latercera.com/nacional/noticia/sma-solicita-extender-por-30-dias-la-paralizacion-de-los-bronces-la-empresa-no-ha-dado-las-garantias-suficientes/",
-      "fecha": "2026-12-26",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Xi Jinping, a por más",
-      "url": "https://www.latercera.com/mundo/noticia/xi-jinping-a-por-mas/",
-      "fecha": "2026-12-26",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "El Mostrador",
-      "titular": "Ud. no caiga: permiso de Los Bronces cuestionado por la SMA fue aprobado en 2007, no por Boric",
-      "url": "https://www.elmostrador.cl/noticias/pais/2026/12/26/ud-no-caiga-permiso-de-los-bronces-cuestionado-por-la-sma-fue-aprobado-en-2007-no-por-boric-2/",
-      "fecha": "2026-12-26",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "El Mostrador",
-      "titular": "Los Bronces: una emergencia ambiental que no termina en el río",
-      "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2026/12/26/los-bronces-una-emergencia-ambiental-que-no-termina-en-el-rio/",
-      "fecha": "2026-12-26",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "BioBioChile",
-      "titular": "SMA pide a Justicia mantener paralización en Los Bronces y advierte posible delito si no cumplen",
-      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/sma-pide-a-justicia-mantener-paralizacion-en-los-bronces-y-advierte-posible-delito-si-no-cumplen.shtml",
-      "fecha": "2026-12-26",
-      "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos"
-    },
-    {
-      "fuente": "El Dínamo",
-      "titular": "SMA solicita extender por 30 días paralización de Los Bronces",
-      "url": "https://www.eldinamo.cl/pais/2026/12/26/sma-solicita-extender-por-30-dias-paralizacion-de-los-bronces/",
-      "fecha": "2026-12-26",
-      "fecha_confiable": true,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "titular": "SMA pide extender paralización de Los Bronces mientras Gobierno reabre las 19 bocatomas del río Mapocho",
-      "url": "https://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las",
-      "fecha": "2026-12-26",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "Interferencia",
-      "titular": "El daño ambiental que dejó Los Bronces en el Mapocho, de un derrame ácido a una mina paralizada tras tres episodios de contaminación",
-      "url": "https://interferencia.cl/articulos/el-dano-ambiental-que-dejo-los-bronces-en-el-mapocho-de-un-derrame-acido-una-mina",
-      "fecha": "2026-12-26",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "Interferencia",
-      "titular": "El daño ambiental que dejó Los Bronces en el Mapocho, de un derrame ácido a una mina paralizada tras tres episodios de contaminación",
-      "url": "https://interferencia.cl/articulos/el-dano-ambiental-que-dejo-los-bronces-en-el-mapocho-de-un-derrame-acido-una-mina",
-      "fecha": "2026-12-26",
+      "fuente": "Pulso",
+      "titular": "Sobre el trato, que prevé ganancias de hasta US$ 5 mil millones entre la cuprífera estatal y la multinacional inglesa, Mas indicó que \"hoy día estamos en la urgencia (...) Posteriormente nos abogaremos al acuerdo”. La posible clausura o revocación de su Resolución de Calificación Ambiental (RCA) de Los Bronces tendría el proyecto en jaque.",
+      "url": "https://www.pulso.cl/pulso/noticia/mas-evalua-revisar-acuerdo-entre-codelco-y-anglo-american-ante-posibles-sanciones-a-los-bronces/",
+      "fecha": "2026-12-27",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags"
     },
     {
       "fuente": "REDIMIN",
-      "titular": "Los Bronces podría permanecer paralizada hasta fines de enero: SMA solicita extender la suspensión",
-      "url": "https://www.redimin.cl/los-bronces-podria-permanecer-paralizada-hasta-fines-de-enero-sma-solicita-extender-la-suspension",
+      "titular": "Subsidio Familiar automático: cómo consultar con tu RUN y fecha de nacimiento",
+      "url": "https://www.redimin.cl/subsidio-familiar-automatico-como-consultar-con-tu-run-y-fecha-de-nacimiento",
+      "fecha": "2026-12-27",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "La SMA ordenó parar Los Bronces por 10 días y Minería planteó revisar el acuerdo con Codelco",
+      "url": "https://www.redimin.cl/la-sma-ordeno-parar-los-bronces-por-10-dias-y-mineria-planteo-revisar-el-acuerdo-con-codelco",
+      "fecha": "2026-12-27",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Los Bronces: Anglo American inicia conversaciones con el gobierno para establecer compensaciones a afectados por emergencia ambiental",
+      "url": "https://www.latercera.com/nacional/noticia/los-bronces-anglo-american-inicia-conversaciones-con-el-gobierno-para-establecer-compensaciones-a-afectados-por-emergencia/",
+      "fecha": "2026-12-26",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "La prudencia como virtud política",
+      "url": "https://www.latercera.com/opinion/noticia/la-prudencia-como-virtud-politica/",
+      "fecha": "2026-12-26",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "SMA formula cuatro cargos contra proyecto Las Salinas de Viña del Mar por incumplimientos ambientales",
+      "url": "https://www.diarioconstitucional.cl/ambiental/sma-formula-cuatro-cargos-contra-proyecto-las-salinas-de-vina-del-mar-por-incumplimientos",
+      "fecha": "2026-12-26",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Los Bronces: paralización ambiental de faenas y subsistencia de la obligación de remunerar",
+      "url": "https://www.diarioconstitucional.cl/cartas-al-director/los-bronces-paralizacion-ambiental-de-faenas-y-subsistencia-de-la-obligacion-de-remunerar",
+      "fecha": "2026-12-26",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Nueva Minería",
+      "titular": "Tribunal Ambiental extiende paralización de Los Bronces hasta el 15 de enero y Gobierno acuerda con Anglo American abordar compensaciones",
+      "url": "https://www.nuevamineria.com/revista/tribunal-ambiental-extiende-paralizacion-de-los-bronces-hasta-el-15-de-enero-y-gobierno-acuerda-con-anglo-american-abordar-compensaciones/",
       "fecha": "2026-12-26",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
