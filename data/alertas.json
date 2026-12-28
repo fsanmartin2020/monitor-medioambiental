@@ -1,48 +1,12 @@
 {
-  "fecha_generacion": "2026-12-27T14:34:46.653390-03:00",
-  "total_alertas": 5,
+  "fecha_generacion": "2026-12-28T18:37:24.581297-03:00",
+  "total_alertas": 18,
   "alertas": [
     {
-      "fuente": "Pulso",
-      "titular": "Sobre el trato, que prevé ganancias de hasta US$ 5 mil millones entre la cuprífera estatal y la multinacional inglesa, Mas indicó que \"hoy día estamos en la urgencia (...) Posteriormente nos abogaremos al acuerdo”. La posible clausura o revocación de su Resolución de Calificación Ambiental (RCA) de Los Bronces tendría el proyecto en jaque.",
-      "url": "https://www.pulso.cl/pulso/noticia/mas-evalua-revisar-acuerdo-entre-codelco-y-anglo-american-ante-posibles-sanciones-a-los-bronces/",
-      "fecha": "2026-12-27",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
-      "keywords_detectadas": [
-        "RCA"
-      ]
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "La SMA ordenó parar Los Bronces por 10 días y Minería planteó revisar el acuerdo con Codelco",
-      "url": "https://www.redimin.cl/la-sma-ordeno-parar-los-bronces-por-10-dias-y-mineria-planteo-revisar-el-acuerdo-con-codelco",
-      "fecha": "2026-12-27",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El plan para operar en conjunto Los Bronces y Andina proyecta generar al menos US$5.000 millones de valor adicional antes de impuestos entre 2030 y 2051. La detención temporal no modifica por sí sola el acuerdo.",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Los Bronces: Anglo American inicia conversaciones con el gobierno para establecer compensaciones a afectados por emergencia ambiental",
-      "url": "https://www.latercera.com/nacional/noticia/los-bronces-anglo-american-inicia-conversaciones-con-el-gobierno-para-establecer-compensaciones-a-afectados-por-emergencia/",
-      "fecha": "2026-12-26",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La instancia buscará establecer un mecanismo para determinar y concretar los apoyos a quienes resultaron afectados, mientras la minera mantiene paralizadas sus operaciones hasta el 15 de enero por resolución del Segundo Tribunal Ambiental.",
-      "keywords_detectadas": [
-        "emergencia ambiental"
-      ]
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "SMA formula cuatro cargos contra proyecto Las Salinas de Viña del Mar por incumplimientos ambientales",
-      "url": "https://www.diarioconstitucional.cl/ambiental/sma-formula-cuatro-cargos-contra-proyecto-las-salinas-de-vina-del-mar-por-incumplimientos",
-      "fecha": "2026-12-26",
+      "fuente": "Terram",
+      "titular": "[Diario Constitucional] SMA formula cuatro cargos contra proyecto Las Salinas de Viña del Mar por incumplimientos ambientales",
+      "url": "https://www.terram.cl/diario-constitucional-sma-formula-cuatro-cargos-contra-proyecto-las-salinas-de-vina-del-mar-por-incumplimientos-ambientales/",
+      "fecha": "2026-12-28",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
       "extracto": "El procedimiento sancionatorio se inició tras diversas fiscalizaciones y 33 denuncias ciudadanas por olores a hidrocarburos y malestares en la población. La empresa enfrenta dos cargos graves y dos leves, por los que arriesga multas de hasta $10.483 ",
@@ -51,15 +15,207 @@
       ]
     },
     {
-      "fuente": "Nueva Minería",
-      "titular": "Tribunal Ambiental extiende paralización de Los Bronces hasta el 15 de enero y Gobierno acuerda con Anglo American abordar compensaciones",
-      "url": "https://www.nuevamineria.com/revista/tribunal-ambiental-extiende-paralizacion-de-los-bronces-hasta-el-15-de-enero-y-gobierno-acuerda-con-anglo-american-abordar-compensaciones/",
-      "fecha": "2026-12-26",
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "El Primer Tribunal Ambiental actualiza su Buscador Ambiental con nuevas funcionalidades",
+      "url": "https://1ta.cl/el-primer-tribunal-ambiental-actualiza-su-buscador-ambiental-con-nuevas-funcionalidades/?utm_source=rss&utm_medium=rss&utm_campaign=el-primer-tribunal-ambiental-actualiza-su-buscador-ambiental-con-nuevas-funcionalidades",
+      "fecha": "2026-12-28",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "En una jornada marcada por nuevas diligencias de Fiscalía y la PDI, avances en las medidas de contención y el levantamiento parcial de las restricciones agrícolas, el Segundo Tribunal Ambiental acogió la solicitud de la SMA para prolongar la paraliza",
+      "extracto": "El Primer Tribunal Ambiental da a conocer al público que su Buscador Ambiental se ha actualizado con nuevas funcionalidades de interés para toda la comunidad con interés en la justicia... The post El Primer Tribunal Ambiental actualiza su Buscador Am",
       "keywords_detectadas": [
         "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "Primer Tribunal Ambiental escucha alegatos por rechazo del programa de cumplimiento de Agrícola Tarapacá",
+      "url": "https://1ta.cl/primer-tribunal-ambiental-escucha-alegatos-por-rechazo-del-programa-de-cumplimiento-de-agricola-tarapaca/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-escucha-alegatos-por-rechazo-del-programa-de-cumplimiento-de-agricola-tarapaca",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El martes 22 de diciembre de 2026, el Primer Tribunal Ambiental escuchó los alegatos en la reclamación de Agrícola Tarapacá S.A. contra la resolución de la Superintendencia del Medio Ambiente... The post Primer Tribunal Ambiental escucha alegatos por",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA aprueba Programas de Cumplimiento para Trusal S.A. y Agrícola y Comercial Cabilfrut S.A. por incumplimientos en el manejo de residuos líquidos",
+      "url": "https://portal.sma.gob.cl/index.php/sma-aprueba-programas-de-cumplimiento-para-trusal-s-a-y-agricola-y-comercial-cabilfrut-s-a-por-incumplimientos-en-el-manejo-de-residuos-liquidos/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Ambas compañías comprometen inversiones por más de $35,4 millones en total para ejecutar mejoras operacionales, implementar sistemas de control y asegurar el cumplimiento de las normas de emisión de RILes. La Superintendencia del Medio Ambiente (SMA)",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Tribunal ambiental renueva paralización en Los Bronces hasta el 15 de enero",
+      "url": "https://www.latercera.com/pulso/noticia/tribunal-ambiental-renueva-paralizacion-en-los-bronces-hasta-el-15-de-enero/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La resolución aclaró que “la sola interrupción de las descargas no permite descartar su repetición mientras no se corrijan las causas que las originaron”.",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Alcaldes buscan máximas sanciones contra responsables por contaminación del Mapocho y alertan que emergencia ambiental continúa",
+      "url": "https://www.latercera.com/nacional/noticia/alcaldes-buscan-maximas-sanciones-contra-responsables-por-contaminacion-del-mapocho-y-alertan-que-emergencia-ambiental-continua/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Las autoridades de los municipios de Lo Barnechea, Las Condes y Vitacura también manifestaron su preocupación por los nuevos deshielos ante las altas temperaturas pronosticadas para los próximos días.",
+      "keywords_detectadas": [
+        "emergencia ambiental"
+      ]
+    },
+    {
+      "fuente": "Cooperativa",
+      "titular": "Ministro Mas: No creemos que llegamos tarde a la emergencia ambiental",
+      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/ministro-mas-no-creemos-que-llegamos-tarde-a-la-emergencia-ambiental/2026-12-28/110436.html",
+      "fecha": "2026-12-28",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "emergencia ambiental"
+      ]
+    },
+    {
+      "fuente": "El Dínamo",
+      "titular": "Tribunal Ambiental extiende paralización de Los Bronces y fija nueva fecha para reanudar operaciones",
+      "url": "https://www.eldinamo.cl/pais/2026/12/28/tribunal-ambiental-extiende-paralizacion-de-los-bronces-y-fija-nueva-fecha-para-reanudar-operaciones/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "La medida solicitada por la Superintendencia del Medio Ambiente se extenderá por 18 días adicionales, debido a que persisten filtraciones y riesgos de nuevas descargas desde las instalaciones de Anglo American.",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Segundo Tribunal Ambiental renovó hasta el 15 de enero de 2027 la paralización de Los Bronces",
+      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-renovo-hasta-el-15-de-enero-de-2027-la-paralizacion-de-los-bronces",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El tribunal estimó que la contingencia ambiental aún no se encuentra controlada y que la paralización de las actividades productivas es necesaria para evitar nuevas descargas contaminantes. La medida podrá renovarse si persisten las condiciones que j",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "Pulso",
+      "titular": "Tribunal ambiental renueva paralización en Los Bronces hasta el 15 de enero",
+      "url": "https://www.pulso.cl/pulso/noticia/tribunal-ambiental-renueva-paralizacion-en-los-bronces-hasta-el-15-de-enero/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "Pulso",
+      "titular": "Tribunal ambiental renueva paralización en Los Bronces hasta el 15 de enero",
+      "url": "https://www.pulso.cl/pulso/noticia/tribunal-ambiental-renueva-paralizacion-en-los-bronces-hasta-el-15-de-enero/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Segundo Tribunal Ambiental renueva paralización de Los Bronces",
+      "url": "https://www.mch.cl/segundo-tribunal-ambiental-renueva-paralizacion-de-los-bronces/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "“La sola interrupción de las descargas no permite descartar su repetición mientras no se corrijan las causas que las originaron”, consigna la resolución del organismo. La entrada Segundo Tribunal Ambiental renueva paralización de Los Bronces se publi",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "Reporte Minero",
+      "titular": "Tribunal Ambiental extiende paralización de Los Bronces hasta enero",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/tribunal-ambiental-renueva-paralizacion-los-bronces-hasta-enero-2027",
+      "fecha": "2026-12-28",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "SMA formula cuatro cargos a Las Salinas y apunta a 24 días sin medir gases de las biopilas",
+      "url": "https://www.redimin.cl/sma-formula-cuatro-cargos-a-las-salinas-y-apunta-a-24-dias-sin-medir-gases-de-las-biopilas",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La autoridad clasificó dos cargos como graves. Si se confirman las cuatro infracciones, la multa máxima teórica suma 12.000 UTA.",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "SEA registra la aprobación ambiental de Quidora, proyecto de baterías de 160 MW en Copiapó",
+      "url": "https://www.redimin.cl/sea-registra-la-aprobacion-ambiental-de-quidora-proyecto-de-baterias-de-160-mw-en-copiapo",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La iniciativa de Guacolda Energía contempla una inversión de US$ 100 millones, 640 MWh de almacenamiento en Cardones y una línea de 220 kV para conectarse a la red existente.",
+      "keywords_detectadas": [
+        "SEA"
+      ]
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Primer Tribunal Ambiental admite a trámite demanda de la Municipalidad de Mejillones contra Enaex",
+      "url": "https://www.redimin.cl/primer-tribunal-ambiental-admite-a-tramite-demanda-de-la-municipalidad-de-mejillones-contra-enaex",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El municipio busca la reparación de un presunto daño ambiental. En una fiscalización separada, la SMA pidió determinar cuánto ácido nítrico se derramó en octubre y qué superficie de suelo quedó afectada.",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Kinross reporta el cierre de la consulta indígena de La Coipa y Purén; el registro del SEA no lo consigna",
+      "url": "https://www.redimin.cl/kinross-reporta-el-cierre-de-la-consulta-indigena-de-la-coipa-y-puren-el-registro-del-sea-no-lo-consigna",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El proyecto aurífero contempla una inversión de US$113 millones y figura en calificación ambiental. Prevé cinco años de operación en el rajo Coipa Norte y cuatro en la fase IV de Purén.",
+      "keywords_detectadas": [
+        "SEA"
+      ]
+    },
+    {
+      "fuente": "Portal Minero",
+      "titular": "Los Bronces: activan bombeo permanente en tranque Pérez Caldera y avanzan medidas para controlar emergencia ambiental",
+      "url": "https://www.portalminero.com/los-bronces-activan-bombeo-permanente-en-tranque-perez-caldera-y-avanzan-medidas-para-controlar-emergencia-ambiental",
+      "fecha": "2026-12-27",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "La operación comenzó con una extracción inicial de 36 litros por segundo, mientras se inició la neutralización de las aguas que recirculan desde el dren. El Ministerio de Minería proyecta reducir el pH del tranque a niveles cercanos a 7 en un plazo d",
+      "keywords_detectadas": [
+        "emergencia ambiental"
       ]
     }
   ]

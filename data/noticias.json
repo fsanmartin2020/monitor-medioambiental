@@ -1,69 +1,309 @@
 {
-  "fecha_actualizacion": "2026-12-27T14:34:46.638443-03:00",
-  "total": 8,
+  "fecha_actualizacion": "2026-12-28T18:37:24.564174-03:00",
+  "total": 38,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "Pulso",
-      "titular": "Sobre el trato, que prevé ganancias de hasta US$ 5 mil millones entre la cuprífera estatal y la multinacional inglesa, Mas indicó que \"hoy día estamos en la urgencia (...) Posteriormente nos abogaremos al acuerdo”. La posible clausura o revocación de su Resolución de Calificación Ambiental (RCA) de Los Bronces tendría el proyecto en jaque.",
-      "url": "https://www.pulso.cl/pulso/noticia/mas-evalua-revisar-acuerdo-entre-codelco-y-anglo-american-ante-posibles-sanciones-a-los-bronces/",
-      "fecha": "2026-12-27",
+      "fuente": "País Circular",
+      "titular": "Volcán recibe reconocimiento de Sodimac por su compromiso con la reducción de emisiones",
+      "url": "https://www.paiscircular.cl/empresa-e-innovacion/volcan-recibe-reconocimiento-de-sodimac-por-su-compromiso-con-la-reduccion-de-emisiones/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "Lo que el Mapocho nos enseña sobre anticiparnos",
+      "url": "https://www.paiscircular.cl/opinion/lo-que-el-mapocho-nos-ensena-sobre-anticiparnos/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "País Circular",
+      "titular": "El costo de no adaptarse al cambio climático: Las pérdidas económicas que amenazan a las empresas en Chile",
+      "url": "https://www.paiscircular.cl/economia-circular/el-costo-de-no-adaptarse-al-cambio-climatico-las-perdidas-economicas-que-amenazan-a-las-empresas-en-chile/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Codex Verde",
+      "titular": "Estudio identifica 192 áreas verdes que reducen la temperatura superficial en el Gran Santiago",
+      "url": "https://codexverde.cl/estudio-identifica-192-areas-verdes-que-reducen-la-temperatura-superficial-en-el-gran-santiago/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Codex Verde",
+      "titular": "Contaminación del río Mapocho: estiman vertimientos por 340 mil m³ y extienden paralización de Los Bronces",
+      "url": "https://codexverde.cl/contaminacion-del-rio-mapocho-estiman-vertimientos-por-340-mil-m%c2%b3-y-extienden-paralizacion-de-los-bronces/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "CR2 - Centro de Ciencia del Clima",
+      "titular": "Por qué los deshielos extremos son un riesgo para la minería y qué deben hacer las faenas para adaptarse al nuevo clima (El Desconcierto)",
+      "url": "https://www.cr2.cl/por-que-los-deshielos-extremos-son-un-riesgo-para-la-mineria-y-que-deben-hacer-las-faenas-para-adaptarse-al-nuevo-clima-el-desconcierto/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Doñana cierra 2026 con alivio por lluvias, pero sin resolver sus fallos estructurales",
+      "url": "https://efeverde.com/donana-cierra-2026-alivio-lluvias/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Suben a 30 los fallecidos por los estragos del fenómeno El Niño en Paraguay",
+      "url": "https://efeverde.com/30-fallecidos-fenomeno-el-nino-paraguay/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "El águila imperial ibérica ‘conquista’ 28 nuevos territorios de Andalucía para criar",
+      "url": "https://efeverde.com/aguila-imperial-iberica-conquista-28-nuevos-territorios-andalucia/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "El cambio climático costará a Alemania 20.000 millones de euros en 2026, según estudio",
+      "url": "https://efeverde.com/cambio-climatico-costara-alemania-20-000-millones-2026/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "De la suerte de los osos polares en Islandia. Por Víctor Solís (@Visoor)",
+      "url": "https://efeverde.com/de-la-suerte-de-los-osos-polares-en-islandia-por-victor-solis-visoor/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[Radio UChile] Directora de Fundación Terram por contaminación del río Mapocho: “Habría condiciones para empezar a hablar de ecocidio”",
+      "url": "https://www.terram.cl/radio-uchile-directora-de-fundacion-terram-por-contaminacion-del-rio-mapocho-habria-condiciones-para-empezar-a-hablar-de-ecocidio/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[El Desconcierto] Minería cierra 2026 marcada por derrames, contaminación del agua y flexibilización de exigencias ambientales",
+      "url": "https://www.terram.cl/el-desconcierto-mineria-cierra-2026-marcada-por-derrames-contaminacion-del-agua-y-flexibilizacion-de-exigencias-ambientales/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[Biobiochile.cl] Crisis del Mapocho: inicia bombeo de tranque Pérez Caldera y proceso podría tardar 70 días",
+      "url": "https://www.terram.cl/biobiochile-cl-crisis-del-mapocho-inicia-bombeo-de-tranque-perez-caldera-y-proceso-podria-tardar-70-dias/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[El Mostrador] Crisis del Mapocho: Chomali reconoce décadas de exceso de cobre en aguas de riego y plantea cambios",
+      "url": "https://www.terram.cl/el-mostrador-crisis-del-mapocho-chomali-reconoce-decadas-de-exceso-de-cobre-en-aguas-de-riego-y-plantea-cambios/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[Ciper] Acuerdo por US$ 5 mil millones entre Anglo American y Codelco queda en riesgo ante posible sanción a minera Los Bronces",
+      "url": "https://www.terram.cl/ciper-acuerdo-por-us-5-mil-millones-entre-anglo-american-y-codelco-queda-en-riesgo-ante-posible-sancion-a-minera-los-bronces/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Terram",
+      "titular": "[Diario Constitucional] SMA formula cuatro cargos contra proyecto Las Salinas de Viña del Mar por incumplimientos ambientales",
+      "url": "https://www.terram.cl/diario-constitucional-sma-formula-cuatro-cargos-contra-proyecto-las-salinas-de-vina-del-mar-por-incumplimientos-ambientales/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "El Primer Tribunal Ambiental actualiza su Buscador Ambiental con nuevas funcionalidades",
+      "url": "https://1ta.cl/el-primer-tribunal-ambiental-actualiza-su-buscador-ambiental-con-nuevas-funcionalidades/?utm_source=rss&utm_medium=rss&utm_campaign=el-primer-tribunal-ambiental-actualiza-su-buscador-ambiental-con-nuevas-funcionalidades",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "1er Tribunal Ambiental",
+      "titular": "Primer Tribunal Ambiental escucha alegatos por rechazo del programa de cumplimiento de Agrícola Tarapacá",
+      "url": "https://1ta.cl/primer-tribunal-ambiental-escucha-alegatos-por-rechazo-del-programa-de-cumplimiento-de-agricola-tarapaca/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-escucha-alegatos-por-rechazo-del-programa-de-cumplimiento-de-agricola-tarapaca",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA aprueba Programas de Cumplimiento para Trusal S.A. y Agrícola y Comercial Cabilfrut S.A. por incumplimientos en el manejo de residuos líquidos",
+      "url": "https://portal.sma.gob.cl/index.php/sma-aprueba-programas-de-cumplimiento-para-trusal-s-a-y-agricola-y-comercial-cabilfrut-s-a-por-incumplimientos-en-el-manejo-de-residuos-liquidos/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Tribunal ambiental renueva paralización en Los Bronces hasta el 15 de enero",
+      "url": "https://www.latercera.com/pulso/noticia/tribunal-ambiental-renueva-paralizacion-en-los-bronces-hasta-el-15-de-enero/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Alcaldes buscan máximas sanciones contra responsables por contaminación del Mapocho y alertan que emergencia ambiental continúa",
+      "url": "https://www.latercera.com/nacional/noticia/alcaldes-buscan-maximas-sanciones-contra-responsables-por-contaminacion-del-mapocho-y-alertan-que-emergencia-ambiental-continua/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Ariztía arremete contra proyecto de residuos de empresa canadiense en Arica y acusa “riesgo sanitario grave e irreversible”",
+      "url": "https://www.latercera.com/pulso/noticia/ariztia-arremete-contra-proyecto-de-residuos-de-empresa-canadiense-en-arica-y-acusa-riesgo-sanitario-grave-e-irreversible/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Cooperativa",
+      "titular": "Ministro Mas: No creemos que llegamos tarde a la emergencia ambiental",
+      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/ministro-mas-no-creemos-que-llegamos-tarde-a-la-emergencia-ambiental/2026-12-28/110436.html",
+      "fecha": "2026-12-28",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags"
     },
     {
+      "fuente": "El Dínamo",
+      "titular": "¿Se puede agilizar sin desregular?: la discusión por las reformas ambientales del gobierno se agudiza tras la crisis de Los Bronces",
+      "url": "https://www.eldinamo.cl/politica/2026/12/28/las-reforma-ambientales-en-plena-crisis-por-los-bronces/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "El Dínamo",
+      "titular": "Tribunal Ambiental extiende paralización de Los Bronces y fija nueva fecha para reanudar operaciones",
+      "url": "https://www.eldinamo.cl/pais/2026/12/28/tribunal-ambiental-extiende-paralizacion-de-los-bronces-y-fija-nueva-fecha-para-reanudar-operaciones/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Segundo Tribunal Ambiental renovó hasta el 15 de enero de 2027 la paralización de Los Bronces",
+      "url": "https://www.diarioconstitucional.cl/ambiental/segundo-tribunal-ambiental-renovo-hasta-el-15-de-enero-de-2027-la-paralizacion-de-los-bronces",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Pulso",
+      "titular": "Tribunal ambiental renueva paralización en Los Bronces hasta el 15 de enero",
+      "url": "https://www.pulso.cl/pulso/noticia/tribunal-ambiental-renueva-paralizacion-en-los-bronces-hasta-el-15-de-enero/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Pulso",
+      "titular": "Tribunal ambiental renueva paralización en Los Bronces hasta el 15 de enero",
+      "url": "https://www.pulso.cl/pulso/noticia/tribunal-ambiental-renueva-paralizacion-en-los-bronces-hasta-el-15-de-enero/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Interferencia",
+      "titular": "Anglo American enfrenta querella, paralización hasta el 15 de enero y presión para compensar a los afectados por el Mapocho",
+      "url": "https://interferencia.cl/articulos/anglo-american-enfrenta-querella-paralizacion-hasta-el-15-de-enero-y-presion-para",
+      "fecha": "2026-12-28",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Minería Chilena (MCH)",
+      "titular": "Segundo Tribunal Ambiental renueva paralización de Los Bronces",
+      "url": "https://www.mch.cl/segundo-tribunal-ambiental-renueva-paralizacion-de-los-bronces/",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Reporte Minero",
+      "titular": "Tribunal Ambiental extiende paralización de Los Bronces hasta enero",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/tribunal-ambiental-renueva-paralizacion-los-bronces-hasta-enero-2027",
+      "fecha": "2026-12-28",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos"
+    },
+    {
       "fuente": "REDIMIN",
-      "titular": "Subsidio Familiar automático: cómo consultar con tu RUN y fecha de nacimiento",
-      "url": "https://www.redimin.cl/subsidio-familiar-automatico-como-consultar-con-tu-run-y-fecha-de-nacimiento",
+      "titular": "SMA formula cuatro cargos a Las Salinas y apunta a 24 días sin medir gases de las biopilas",
+      "url": "https://www.redimin.cl/sma-formula-cuatro-cargos-a-las-salinas-y-apunta-a-24-dias-sin-medir-gases-de-las-biopilas",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "SEA registra la aprobación ambiental de Quidora, proyecto de baterías de 160 MW en Copiapó",
+      "url": "https://www.redimin.cl/sea-registra-la-aprobacion-ambiental-de-quidora-proyecto-de-baterias-de-160-mw-en-copiapo",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Primer Tribunal Ambiental admite a trámite demanda de la Municipalidad de Mejillones contra Enaex",
+      "url": "https://www.redimin.cl/primer-tribunal-ambiental-admite-a-tramite-demanda-de-la-municipalidad-de-mejillones-contra-enaex",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "Kinross reporta el cierre de la consulta indígena de La Coipa y Purén; el registro del SEA no lo consigna",
+      "url": "https://www.redimin.cl/kinross-reporta-el-cierre-de-la-consulta-indigena-de-la-coipa-y-puren-el-registro-del-sea-no-lo-consigna",
+      "fecha": "2026-12-28",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Portal Minero",
+      "titular": "Los Bronces: activan bombeo permanente en tranque Pérez Caldera y avanzan medidas para controlar emergencia ambiental",
+      "url": "https://www.portalminero.com/los-bronces-activan-bombeo-permanente-en-tranque-perez-caldera-y-avanzan-medidas-para-controlar-emergencia-ambiental",
       "fecha": "2026-12-27",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "REDIMIN",
-      "titular": "La SMA ordenó parar Los Bronces por 10 días y Minería planteó revisar el acuerdo con Codelco",
-      "url": "https://www.redimin.cl/la-sma-ordeno-parar-los-bronces-por-10-dias-y-mineria-planteo-revisar-el-acuerdo-con-codelco",
+      "fuente": "Portal Minero",
+      "titular": "Ministro Mas destaca apoyo del Ejército de Chile en el despliegue de puesto de mando en Los Bronces",
+      "url": "https://www.portalminero.com/ministro-mas-destaca-apoyo-del-ejercito-de-chile-en-el-despliegue-de-puesto-de-mando-en-los-bronces",
       "fecha": "2026-12-27",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Los Bronces: Anglo American inicia conversaciones con el gobierno para establecer compensaciones a afectados por emergencia ambiental",
-      "url": "https://www.latercera.com/nacional/noticia/los-bronces-anglo-american-inicia-conversaciones-con-el-gobierno-para-establecer-compensaciones-a-afectados-por-emergencia/",
-      "fecha": "2026-12-26",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "La prudencia como virtud política",
-      "url": "https://www.latercera.com/opinion/noticia/la-prudencia-como-virtud-politica/",
-      "fecha": "2026-12-26",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "SMA formula cuatro cargos contra proyecto Las Salinas de Viña del Mar por incumplimientos ambientales",
-      "url": "https://www.diarioconstitucional.cl/ambiental/sma-formula-cuatro-cargos-contra-proyecto-las-salinas-de-vina-del-mar-por-incumplimientos",
-      "fecha": "2026-12-26",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Los Bronces: paralización ambiental de faenas y subsistencia de la obligación de remunerar",
-      "url": "https://www.diarioconstitucional.cl/cartas-al-director/los-bronces-paralizacion-ambiental-de-faenas-y-subsistencia-de-la-obligacion-de-remunerar",
-      "fecha": "2026-12-26",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Nueva Minería",
-      "titular": "Tribunal Ambiental extiende paralización de Los Bronces hasta el 15 de enero y Gobierno acuerda con Anglo American abordar compensaciones",
-      "url": "https://www.nuevamineria.com/revista/tribunal-ambiental-extiende-paralizacion-de-los-bronces-hasta-el-15-de-enero-y-gobierno-acuerda-con-anglo-american-abordar-compensaciones/",
-      "fecha": "2026-12-26",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
