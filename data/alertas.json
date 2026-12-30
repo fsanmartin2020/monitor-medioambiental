@@ -1,87 +1,123 @@
 {
-  "fecha_generacion": "2026-12-29T15:41:46.821949-03:00",
-  "total_alertas": 15,
+  "fecha_generacion": "2026-12-30T15:42:23.527115-03:00",
+  "total_alertas": 19,
   "alertas": [
     {
-      "fuente": "Terram",
-      "titular": "[BiobioChile] SMA detecta al menos 17 derrames en Los Bronces y ordena ampliar monitoreo hasta el río Maipo",
-      "url": "https://www.terram.cl/sma-detecta-al-menos-17-derrames-en-los-bronces-y-ordena-ampliar-monitoreo-hasta-el-rio-maipo/",
-      "fecha": "2026-12-29",
+      "fuente": "SMA",
+      "titular": "SMA advierte a rellenos sanitarios, estaciones de transferencia y vertederos reforzar medidas para prevenir incendios ante ola de calor",
+      "url": "https://portal.sma.gob.cl/index.php/sma-advierte-a-rellenos-sanitarios-estaciones-de-transferencia-y-vertederos-reforzar-medidas-para-prevenir-incendios-ante-ola-de-calor/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La Superintendencia del Medio Ambiente (SMA) identificó al menos 17 episodios de derrames y/o aportes de soluciones hacia el estero San Francisco desde el 25 de noviembre de 2026, en el marco de la contingencia ambiental registrada en la faena minera",
+      "extracto": "A través del Ordinario N° 3172, la Superintendencia instruyó acciones preventivas frente a las condiciones climáticas asociadas al fenómeno de El Niño y recordó el deber de reportar contingencias dentro de las 24 horas. La Superintendencia del Medio ",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
-      "fuente": "Terram",
-      "titular": "[CNN] Comisión Investigadora por Los Bronces: Citan a Sernageomin y Superintendencia del Medio Ambiente para entregar antecedentes",
-      "url": "https://www.terram.cl/cnn-comision-investigadora-por-los-bronces-citan-a-sernageomin-y-superintendencia-del-medio-ambiente-para-entregar-antecedentes/",
-      "fecha": "2026-12-29",
+      "fuente": "SMA",
+      "titular": "SMA formula cargo contra Atacama Minerals Chile SCM por incumplir el plan de prevención para proteger fauna silvestre en Aguas Blancas",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargo-contra-atacama-minerals-chile-scm-por-incumplir-el-plan-de-prevencion-para-proteger-fauna-silvestre-en-aguas-blancas/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Este lunes, la Comisión Investigadora de la Cámara por la crisis en la minera Los Bronces recibió a los ministros del Interior, de Minería, de Salud, de Agricultura y del Medio Ambiente, junto con el gobernador de la Región Metropolitana. Fuente: CNN",
+      "extracto": "La imputación se relaciona con la ausencia de barreras físicas idóneas y ahuyentadores aviares en piscinas de la faena minera ubicada en Antofagasta, área donde aplica el Plan de Recuperación de las Golondrinas de Mar. La empresa arriesga amonestació",
       "keywords_detectadas": [
-        "Superintendencia del Medio Ambiente"
+        "SMA"
       ]
     },
     {
-      "fuente": "1er Tribunal Ambiental",
-      "titular": "Primer Tribunal Ambiental admite a trámite reclamación de empresa de áridos contra multa impuesta por la SMA en Tocopilla",
-      "url": "https://1ta.cl/primer-tribunal-ambiental-admite-a-tramite-reclamacion-de-empresa-de-aridos-contra-multa-impuesta-por-la-sma-en-tocopilla/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-admite-a-tramite-reclamacion-de-empresa-de-aridos-contra-multa-impuesta-por-la-sma-en-tocopilla",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El Primer Tribunal Ambiental admitió a trámite la reclamación presentada por MR Áridos SpA en contra de la Superintendencia del Medio Ambiente (SMA), mediante la cual solicita dejar sin efecto... The post Primer Tribunal Ambiental admite a trámite re",
-      "keywords_detectadas": [
-        "SMA",
-        "Tribunal Ambiental"
-      ]
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Seremi del Medio Ambiente, SBAP y SMA constituyen mesa de trabajo para cuenca del Río Maipo",
-      "url": "https://mma.gob.cl/seremi-del-medio-ambiente-sbap-y-sma-constituyen-mesa-de-trabajo-para-cuenca-del-rio-maipo/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Dentro de las acciones se contempla el monitoreo en diferentes puntos por parte de la Superintendencia del Medio Ambiennte y […]",
+      "fuente": "Emol",
+      "titular": "Otra \"contaminación\": La pugna por el presupuesto de la SMA tras la alerta por falta de fiscalizadores",
+      "url": "https://www.emol.com/noticias/Economia/2026/12/30/1221371/conflicto-presupuestario-sma.html",
+      "fecha": "2026-12-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "14:30 |Toledo defendió los recursos y apeló a la reforma.",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
       "fuente": "La Tercera",
-      "titular": "Sernageomin y SMA afirman que continúan filtraciones de ácidos desde Los Bronces y explican medidas para detenerlas",
-      "url": "https://www.latercera.com/nacional/noticia/sernageomin-y-sma-afirman-que-continuan-filtraciones-de-acidos-desde-los-bronces-y-explican-medidas-para-detenerlas/",
-      "fecha": "2026-12-29",
+      "titular": "Coeva de Antofagasta da luz verde a megaproyecto de BHP, la DIA más grande aprobada en la historia del SEIA",
+      "url": "https://www.latercera.com/pulso/noticia/coeva-de-antofagasta-da-luz-verde-a-megaproyecto-de-bhp-la-dia-mas-grande-aprobada-en-la-historia-del-seia/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Ante la comisión investigadora, el Superintendente del Medioambiente aclaró que “no hay una nueva descarga, sino que es este remanente que cae, y que sigue cayendo. Nosotros el día de ayer dictamos una nueva serie de medidas, porque este remanente no",
+      "extracto": "La instancia de tramitación ambiental calificó favorablemente el proyecto de US$5.150 millones de BHP.",
+      "keywords_detectadas": [
+        "SEIA",
+        "DIA"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Toledo y Mas responden a emplazamientos por recursos para la SMA y Sernageomin: “Es un presupuesto adecuado para generar todas las fiscalizaciones”",
+      "url": "https://www.latercera.com/politica/noticia/toledo-y-mas-responden-a-emplazamientos-por-recursos-para-la-sma-y-sernageomin-es-un-presupuesto-adecuado-para-generar-todas-las-fiscalizaciones/",
+      "fecha": "2026-12-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "\"El presupuesto de este año no es un presupuesto que haya definido la administración del Presidente José Antonio Kast, sino que es un presupuesto que recibimos y es el que estamos administrando\", enfatizó también el titular de Minería.",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
       "fuente": "La Tercera",
-      "titular": "Toledo anuncia que esperan tener hacia finales de marzo un informe con el daño ambiental tras derrames ácidos de Los Bronces",
-      "url": "https://www.latercera.com/nacional/noticia/toledo-anuncia-que-esperan-tener-hacia-finales-de-marzo-un-informe-con-el-dano-ambiental-tras-derrames-acidos-de-los-bronces/",
-      "fecha": "2026-12-29",
+      "titular": "Alcalde Alessandri insiste en que se debe declarar zona de catástrofe en la cuenca del Mapocho por emergencia ambiental",
+      "url": "https://www.latercera.com/nacional/noticia/alcalde-alessandri-insiste-en-que-se-debe-declarar-zona-de-catastrofe-en-la-cuenca-del-mapocho-por-emergencia-ambiental/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "\"Esto va a tomar tiempo porque hay que medir los efectos y eso va a implicar que ahí se van a tomar las medidas, cuáles son las más adecuadas para hacernos cargo de los hallazgos que vayamos detectando\", explicó la ministra del Medio Ambiente.",
+      "extracto": "El jefe comunal advirtió que su principal preocupación son los deshielos ante las altas temperaturas pronosticadas para los próximos días. Además, cuestionó la falta de fiscalización y afirmó que actualmente existe poca confianza en la información en",
       "keywords_detectadas": [
-        "daño ambiental"
+        "emergencia ambiental"
       ]
     },
     {
       "fuente": "BioBioChile",
-      "titular": "Nuevo sitio del Minsal permitirá revisar datos del río Mapocho en medio de emergencia ambiental",
-      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/nuevo-sitio-del-minsal-permitira-revisar-datos-del-rio-mapocho-en-medio-de-emergencia-ambiental.shtml",
-      "fecha": "2026-12-29",
+      "titular": "Más de 25 migrantes desaparecidos en naufragio en el Mediterráneo, según la ONG Sea-Watch",
+      "url": "https://www.biobiochile.cl/noticias/internacional/europa/2026/12/30/mas-de-25-migrantes-desaparecidos-en-naufragio-en-el-mediterraneo-segun-la-ong-sea-watch.shtml",
+      "fecha": "2026-12-30",
       "fecha_confiable": false,
       "metodo_extraccion": "links-genericos",
+      "extracto": "",
+      "keywords_detectadas": [
+        "SEA"
+      ]
+    },
+    {
+      "fuente": "El Dínamo",
+      "titular": "Gobierno aborda cuestionamientos a la fiscalización de Los Bronces: \"La SMA cuenta con el mismo stock de equipos\"",
+      "url": "https://www.eldinamo.cl/pais/2026/12/30/gobierno-aborda-cuestionamientos-a-la-fiscalizacion-de-los-bronces-la-sma-cuenta-con-el-mismo-stock-de-equipos/",
+      "fecha": "2026-12-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "article-tags",
+      "extracto": "La ministra Toledo destacó el despliegue de la SMA durante la emergencia, y Daniel Mas los recursos destinados para Sernageomin del próximo año.",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Tribunal Ambiental acoge reclamaciones de vecinos y mantiene calificación desfavorable de proyecto inmobiliario Barrio Brisa del Sol en Talcahuano",
+      "url": "https://www.diarioconstitucional.cl/ambiental/tribunal-ambiental-acoge-reclamaciones-de-vecinos-y-mantiene-calificacion-desfavorable-de-proyecto",
+      "fecha": "2026-12-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El Tribunal constató errores e imprecisiones en la evaluación del impacto vial del proyecto, que contemplaba la construcción de 1.684 viviendas adicionales, y cuestionó la idoneidad de los compromisos ambientales voluntarios asumidos por la inmobilia",
+      "keywords_detectadas": [
+        "Tribunal Ambiental"
+      ]
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "Anglo American anuncia fondo de ayuda por US$ 100 millones por emergencia ambiental en Los Bronces",
+      "url": "https://www.df.cl/empresas/medio-ambiente/anglo-american-anuncia-fondo-de-ayuda-por-us-100-millones-por-emergencia",
+      "fecha": "2026-12-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
       "extracto": "",
       "keywords_detectadas": [
         "emergencia ambiental"
@@ -89,97 +125,108 @@
     },
     {
       "fuente": "Diario Financiero",
-      "titular": "CEO de Empresas Copec: \"Aspiramos a que el 2027 sea el año en que el empleo se convierta en una prioridad compartida, con un acuerdo amplio y metas concretas\"",
-      "url": "https://www.df.cl/empresas/energia/ceo-de-empresas-copec-aspiramos-a-que-el-2027-sea-el-ano-en-que-el-empleo",
-      "fecha": "2026-12-29",
+      "titular": "Anglo American anuncia fondo de ayuda por US$ 100 millones por emergencia ambiental en Los Bronces",
+      "url": "https://www.df.cl/empresas/medio-ambiente/anglo-american-anuncia-fondo-de-ayuda-por-us-100-millones-por-emergencia",
+      "fecha": "2026-12-30",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
       "extracto": "",
       "keywords_detectadas": [
-        "SEA"
+        "emergencia ambiental"
       ]
     },
     {
-      "fuente": "Diario Financiero",
-      "titular": "CEO de Empresas Copec: \"Aspiramos a que el 2027 sea el año en que el empleo se convierta en una prioridad compartida, con un acuerdo amplio y metas concretas\"",
-      "url": "https://www.df.cl/empresas/energia/ceo-de-empresas-copec-aspiramos-a-que-el-2027-sea-el-ano-en-que-el-empleo",
-      "fecha": "2026-12-29",
+      "fuente": "Interferencia",
+      "titular": "SMA formula cargos a filial de Copec por omitir controles en la descontaminación de Las Salinas",
+      "url": "https://interferencia.cl/articulos/sma-formula-cargos-filial-de-copec-por-omitir-controles-en-la-descontaminacion-de-las",
+      "fecha": "2026-12-30",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
       "extracto": "",
       "keywords_detectadas": [
-        "SEA"
+        "SMA"
       ]
     },
     {
-      "fuente": "Diario Financiero",
-      "titular": "Valmar evalúa recurrir a la Corte Suprema tras fallo del Tribunal Ambiental contra megaproyecto Brisas del Sol en Talcahuano",
-      "url": "https://www.df.cl/regiones/biobio/empresas/empresas-valmar-evalua-recurrir-a-la-corte-suprema-tras-fallo-del-tercer",
-      "fecha": "2026-12-29",
+      "fuente": "Interferencia",
+      "titular": "SMA formula cargos a filial de Copec por omitir controles en la descontaminación de Las Salinas",
+      "url": "https://interferencia.cl/articulos/sma-formula-cargos-filial-de-copec-por-omitir-controles-en-la-descontaminacion-de-las",
+      "fecha": "2026-12-30",
       "fecha_confiable": false,
       "metodo_extraccion": "article-tags",
       "extracto": "",
       "keywords_detectadas": [
-        "Tribunal Ambiental",
-        "Corte Suprema"
+        "SMA"
       ]
     },
     {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "Forestal Arauco ingresa al SEIA proyecto eólico de US$450 millones en la Región del Biobío",
-      "url": "https://www.revistaei.cl/forestal-arauco-ingresa-al-seia-proyecto-eolico-de-us450-millones-en-la-region-del-biobio/",
-      "fecha": "2026-12-29",
+      "fuente": "Reporte Minero",
+      "titular": "SMA formula cargo contra Atacama Minerals Chile SCM por incumplir el plan de prevención para proteger fauna silvestre",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/sma-cargo-atacama-minerals-proteccion-fauna-aguas-blancas",
+      "fecha": "2026-12-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos",
+      "extracto": "",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "El SEIA lista como aprobada la línea Fuentecilla–Malloa Nueva, pero su ficha no muestra la resolución",
+      "url": "https://www.redimin.cl/el-seia-lista-como-aprobada-la-linea-fuentecilla-malloa-nueva-pero-su-ficha-no-muestra-la-resolucion",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La iniciativa contempla la instalación de 39 aerogeneradores en la comuna de Los Ángeles, junto con un sistema de almacenamiento y una línea de transmisión. La entrada Forestal Arauco ingresa al SEIA proyecto eólico de US$450 millones en la Región de",
+      "extracto": "El proyecto de transmisión contempla conectar San Vicente de Tagua Tagua y Malloa con un doble circuito de 15,7 km. La inversión declarada bordea los US$27,4 millones.",
       "keywords_detectadas": [
         "SEIA"
       ]
     },
     {
       "fuente": "REDIMIN",
-      "titular": "SEA inicia consulta con 10 organizaciones indígenas por la extensión de Cerro Colorado",
-      "url": "https://www.redimin.cl/sea-inicia-consulta-con-10-organizaciones-indigenas-por-la-extension-de-cerro-colorado",
-      "fecha": "2026-12-29",
+      "titular": "El plan de Las Luces figura aprobado en el SEIA y prevé cinco años con rajo y mina subterránea",
+      "url": "https://www.redimin.cl/el-plan-de-las-luces-figura-aprobado-en-el-seia-y-preve-cinco-anos-con-rajo-y-mina-subterranea",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El proyecto contempla ampliar instalaciones mineras e incorporar un nuevo sistema de suministro de agua. La consulta no equivale a una aprobación ambiental.",
+      "extracto": "Minera Las Cenizas proyecta operar 17 años más en Taltal, con una inversión estimada de US$12,5 millones. La ficha no informa la fecha ni el número de la resolución ambiental final.",
       "keywords_detectadas": [
-        "SEA"
+        "SEIA"
       ]
     },
     {
       "fuente": "REDIMIN",
-      "titular": "SMA ordena impermeabilizar diques en Los Bronces: los aportes al estero siguieron pese a la paralización",
-      "url": "https://www.redimin.cl/sma-ordena-impermeabilizar-diques-en-los-bronces-los-aportes-al-estero-siguieron-pese-a-la-paralizacion",
-      "fecha": "2026-12-29",
+      "titular": "SEIA registra como aprobado el parque eólico y solar Vientos de Taltal",
+      "url": "https://www.redimin.cl/seia-registra-como-aprobado-el-parque-eolico-y-solar-vientos-de-taltal",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "Anglo American tiene cinco días corridos desde la notificación para retirar el líquido acumulado. También deberá cuantificar las filtraciones que alcanzaron cursos de agua y ampliar el monitoreo hasta la desembocadura del Maipo.",
+      "extracto": "Con una inversión estimada de US$750 millones, el proyecto prevé 539 MW de potencia nominal y baterías con hasta cinco horas de autonomía.",
       "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "Portal Minero",
-      "titular": "Tribunal Ambiental extiende paralización de Los Bronces hasta el 15 de enero",
-      "url": "https://www.portalminero.com/tribunal-ambiental-extiende-paralizacion-de-los-bronces-hasta-el-15-de-enero",
-      "fecha": "2026-12-28",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El Segundo Tribunal Ambiental autorizó una nueva suspensión de las faenas por 18 días, tras determinar que la contingencia ambiental aún no se encuentra controlada y persisten filtraciones en los diques.",
-      "keywords_detectadas": [
-        "Tribunal Ambiental"
+        "SEIA"
       ]
     },
     {
       "fuente": "REDIMIN",
-      "titular": "SMA constató en Los Bronces la ausencia de barreras contra derrames exigidas desde 2007",
-      "url": "https://www.redimin.cl/sma-constato-en-los-bronces-la-ausencia-de-barreras-contra-derrames-exigidas-desde-2007",
-      "fecha": "2026-12-28",
+      "titular": "El SEIA muestra Aprobado y En Calificación para la concentradora de Escondida",
+      "url": "https://www.redimin.cl/el-seia-muestra-aprobado-y-en-calificacion-para-la-concentradora-de-escondida",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "La resolución ambiental de la faena establece la obligación permanente de disponer de contenciones secundarias en instalaciones expuestas a reboses. Parte de estas obras comenzó a construirse después de las primeras descargas al estero San Francisco.",
+      "extracto": "La votación ambiental estaba prevista para el 30 de diciembre. El proyecto, con una inversión estimada de US$5.150 millones, busca reemplazar la capacidad de Los Colorados.",
+      "keywords_detectadas": [
+        "SEIA"
+      ]
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA formula tres cargos contra Camanchaca S.A. en Iquique por sobreproducción y falta de seguimiento de olores",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-tres-cargos-contra-camanchaca-s-a-en-iquique-por-sobreproduccion-y-falta-de-seguimiento-de-olores/",
+      "fecha": "2026-12-29",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "El procedimiento sancionatorio se inicia tras denuncias ciudadanas y de la Seremi del Medio Ambiente por malos olores. La empresa arriesga multas de hasta 16.000 UTA, clausura o la revocación de su Resolución de Calificación Ambiental. La Superintend",
       "keywords_detectadas": [
         "SMA"
       ]

@@ -1,349 +1,253 @@
 {
-  "fecha_actualizacion": "2026-12-29T15:41:46.811455-03:00",
-  "total": 43,
+  "fecha_actualizacion": "2026-12-30T15:42:23.515984-03:00",
+  "total": 31,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "País Circular",
-      "titular": "Patricia Pérez Goldberg, jueza de la Corte Interamericana de Derechos Humanos: “Los Estados deben tomar medidas climáticas con la máxima ambición posible”",
-      "url": "https://www.paiscircular.cl/cambio-climatico/patricia-perez-goldberg-jueza-de-la-corte-interamericana-de-derechos-humanos-los-estados-deben-tomar-medidas-climaticas-con-la-maxima-ambicion-posible/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "País Circular",
-      "titular": "Cruces de divisas: operar sin el dólar estadounidense",
-      "url": "https://www.paiscircular.cl/tendencias/cruces-de-divisas-operar-sin-el-dolar-estadounidense/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Codex Verde",
-      "titular": "Fitorremediación: el potencial de las plantas para recuperar ambientes afectados por la contaminación del Mapocho",
-      "url": "https://codexverde.cl/fitorremediacion-el-potencial-de-las-plantas-para-recuperar-ambientes-afectados-por-la-contaminacion-del-mapocho/",
-      "fecha": "2026-12-29",
+      "fuente": "EFE Verde",
+      "titular": "El alud registrado hace nueve días en el sur de Perú deja 80 fallecidos y 13 desaparecidos",
+      "url": "https://efeverde.com/alud-registrado-sur-peru-80-fallecidos-13-desaparecidos/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "¿Qué cambia exactamente la reforma de la Ley de Protección del Mar Menor?",
-      "url": "https://efeverde.com/que-cambia-exactamente-reforma-ley-proteccion-mar-menor/",
-      "fecha": "2026-12-29",
+      "titular": "Smithsonian elige entre sus noticias científicas de 2026 una investigación sobre linces",
+      "url": "https://efeverde.com/smithsonian-noticias-cientificas-2026-investigacion-linces/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "PP y VOX aprueban en Murcia la reforma de la Ley del Mar Menor y rebajan las sanciones por contaminación",
-      "url": "https://efeverde.com/pp-vox-rebajan-sanciones-contaminacion-mar-menor/",
-      "fecha": "2026-12-29",
+      "titular": "Castilla y León cierra temporalmente un centro de lobos de referencia europea",
+      "url": "https://efeverde.com/castilla-y-leon-cierra-temporalmente-centro-lobos/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "EFE Verde",
-      "titular": "Tortugas en el Mediterráneo. Por May",
-      "url": "https://efeverde.com/tortugas-mediterraneo-may-mundomay/",
-      "fecha": "2026-12-29",
+      "titular": "ESTELA, una estrategia para frenar el declive de la pardela balear frente a la contaminación lumínica",
+      "url": "https://efeverde.com/estela-estrategia-frenar-declive-pardela-balear-contaminacion-luminica/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "EFE Verde",
-      "titular": "La triple amenaza de las ciudades costeras: calor, inundaciones y subida del nivel del mar",
-      "url": "https://efeverde.com/triple-amenaza-ciudades-costeras-calor-inundaciones-subida-mar/",
-      "fecha": "2026-12-29",
+      "fuente": "CONAF",
+      "titular": "Incendios forestales: Gobierno presenta actualización del Botón Rojo para estos días con alerta por altas temperaturas",
+      "url": "https://www.conaf.cl/incendios-forestales-gobierno-presenta-actualizacion-del-boton-rojo-para-estos-dias-con-alerta-por-altas-temperaturas/?utm_source=rss&utm_medium=rss&utm_campaign=incendios-forestales-gobierno-presenta-actualizacion-del-boton-rojo-para-estos-dias-con-alerta-por-altas-temperaturas",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "EFE Verde",
-      "titular": "El Vaticano presenta a Max, el cachorro chow chow de toda «la familia pontificia»",
-      "url": "https://efeverde.com/vaticano-presenta-max-perro-chow-chow/",
-      "fecha": "2026-12-29",
+      "fuente": "SMA",
+      "titular": "SMA advierte a rellenos sanitarios, estaciones de transferencia y vertederos reforzar medidas para prevenir incendios ante ola de calor",
+      "url": "https://portal.sma.gob.cl/index.php/sma-advierte-a-rellenos-sanitarios-estaciones-de-transferencia-y-vertederos-reforzar-medidas-para-prevenir-incendios-ante-ola-de-calor/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "EFE Verde",
-      "titular": "La UE empieza a aplicar su ley contra la deforestación con años de retrasos y recortes",
-      "url": "https://efeverde.com/la-ue-empieza-a-aplicar-su-ley-contra-la-deforestacion-con-anos-de-retrasos-y-recortes/",
-      "fecha": "2026-12-29",
+      "fuente": "SMA",
+      "titular": "SMA formula cargo contra Atacama Minerals Chile SCM por incumplir el plan de prevención para proteger fauna silvestre en Aguas Blancas",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargo-contra-atacama-minerals-chile-scm-por-incumplir-el-plan-de-prevencion-para-proteger-fauna-silvestre-en-aguas-blancas/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "EFE Verde",
-      "titular": "La tortuga boba se ‘muda’ al Mediterráneo español",
-      "url": "https://efeverde.com/la-tortuga-boba-se-muda-al-mediterraneo-espanol/",
-      "fecha": "2026-12-29",
+      "fuente": "DGA - MOP",
+      "titular": "DGA presenta a Organizaciones de Usuarios de Aguas nueva guía operativa para directores y sistema de información",
+      "url": "https://dga.mop.gob.cl/dga-presenta-a-organizaciones-de-usuarios-de-aguas-nueva-guia-operativa-para-directores-y-sistema-de-informacion/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Terram",
-      "titular": "[BiobioChile] SMA detecta al menos 17 derrames en Los Bronces y ordena ampliar monitoreo hasta el río Maipo",
-      "url": "https://www.terram.cl/sma-detecta-al-menos-17-derrames-en-los-bronces-y-ordena-ampliar-monitoreo-hasta-el-rio-maipo/",
-      "fecha": "2026-12-29",
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "O’Higgins: Autoridades establecen mesa técnica permanente para prevenir riesgos asociados a derrames mineros",
+      "url": "https://mma.gob.cl/ohiggins-autoridades-establecen-mesa-tecnica-permanente-para-prevenir-riesgos-asociados-a-derrames-mineros/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Terram",
-      "titular": "[CNN] Comisión Investigadora por Los Bronces: Citan a Sernageomin y Superintendencia del Medio Ambiente para entregar antecedentes",
-      "url": "https://www.terram.cl/cnn-comision-investigadora-por-los-bronces-citan-a-sernageomin-y-superintendencia-del-medio-ambiente-para-entregar-antecedentes/",
-      "fecha": "2026-12-29",
+      "fuente": "Ministerio del Medio Ambiente",
+      "titular": "Ministerio del Medio Ambiente inicia proceso de homologación de siete áreas protegidas",
+      "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-inicia-proceso-de-homologacion-de-siete-areas-protegidas/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Terram",
-      "titular": "[Aqua] El Niño complica pesca de jurel y genera incertidumbre para la industria en 2027",
-      "url": "https://www.terram.cl/aqua-el-nino-complica-pesca-de-jurel-y-genera-incertidumbre-para-la-industria-en-2027/",
-      "fecha": "2026-12-29",
+      "fuente": "Emol",
+      "titular": "Otra \"contaminación\": La pugna por el presupuesto de la SMA tras la alerta por falta de fiscalizadores",
+      "url": "https://www.emol.com/noticias/Economia/2026/12/30/1221371/conflicto-presupuestario-sma.html",
+      "fecha": "2026-12-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "Cómo La Moneda intentó contener el flanco que abrió el superintendete de Medio Ambiente por la fiscalización de Los Bronces",
+      "url": "https://www.latercera.com/politica/noticia/como-la-moneda-intento-contener-el-flanco-que-abrio-el-superintendete-de-medio-ambiente-por-la-fiscalizacion-de-los-bronces/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Terram",
-      "titular": "[Austerra] Chañaral de Aceituno abre la temporada de ballenas y apunta a ser Zona de Interés Turístico en 2027",
-      "url": "https://www.terram.cl/austerra-chanaral-de-aceituno-abre-la-temporada-de-ballenas-y-apunta-a-ser-zona-de-interes-turistico-en-2027/",
-      "fecha": "2026-12-29",
+      "fuente": "La Tercera",
+      "titular": "27,6% menos recursos para fiscalizar y 7 mil faenas sin inspección: la radiografía al control ambiental del Estado",
+      "url": "https://www.latercera.com/nacional/noticia/276-menos-recursos-para-fiscalizar-y-7-mil-faenas-sin-inspeccion-la-radiografia-al-control-ambiental-del-estado/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Terram",
-      "titular": "[CodexVerde] Fitorremediación: el potencial de las plantas para recuperar ambientes afectados por la contaminación del Mapocho",
-      "url": "https://www.terram.cl/codexverde-fitorremediacion-el-potencial-de-las-plantas-para-recuperar-ambientes-afectados-por-la-contaminacion-del-mapocho/",
-      "fecha": "2026-12-29",
+      "fuente": "La Tercera",
+      "titular": "Coeva de Antofagasta da luz verde a megaproyecto de BHP, la DIA más grande aprobada en la historia del SEIA",
+      "url": "https://www.latercera.com/pulso/noticia/coeva-de-antofagasta-da-luz-verde-a-megaproyecto-de-bhp-la-dia-mas-grande-aprobada-en-la-historia-del-seia/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Terram",
-      "titular": "[Ladera Sur] Hace 22 años, la contaminación del río Cruces marcó a Valdivia: así la movilización ciudadana la llevó a ser Ciudad Humedal",
-      "url": "https://www.terram.cl/ladera-sur-hace-22-anos-la-contaminacion-del-rio-cruces-marco-a-valdivia-asi-la-movilizacion-ciudadana-la-llevo-a-ser-ciudad-humedal/",
-      "fecha": "2026-12-29",
+      "fuente": "La Tercera",
+      "titular": "Toledo y Mas responden a emplazamientos por recursos para la SMA y Sernageomin: “Es un presupuesto adecuado para generar todas las fiscalizaciones”",
+      "url": "https://www.latercera.com/politica/noticia/toledo-y-mas-responden-a-emplazamientos-por-recursos-para-la-sma-y-sernageomin-es-un-presupuesto-adecuado-para-generar-todas-las-fiscalizaciones/",
+      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "1er Tribunal Ambiental",
-      "titular": "Primer Tribunal Ambiental admite a trámite reclamación de empresa de áridos contra multa impuesta por la SMA en Tocopilla",
-      "url": "https://1ta.cl/primer-tribunal-ambiental-admite-a-tramite-reclamacion-de-empresa-de-aridos-contra-multa-impuesta-por-la-sma-en-tocopilla/?utm_source=rss&utm_medium=rss&utm_campaign=primer-tribunal-ambiental-admite-a-tramite-reclamacion-de-empresa-de-aridos-contra-multa-impuesta-por-la-sma-en-tocopilla",
+      "fuente": "La Tercera",
+      "titular": "Alcalde Alessandri insiste en que se debe declarar zona de catástrofe en la cuenca del Mapocho por emergencia ambiental",
+      "url": "https://www.latercera.com/nacional/noticia/alcalde-alessandri-insiste-en-que-se-debe-declarar-zona-de-catastrofe-en-la-cuenca-del-mapocho-por-emergencia-ambiental/",
+      "fecha": "2026-12-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "BioBioChile",
+      "titular": "Más de 25 migrantes desaparecidos en naufragio en el Mediterráneo, según la ONG Sea-Watch",
+      "url": "https://www.biobiochile.cl/noticias/internacional/europa/2026/12/30/mas-de-25-migrantes-desaparecidos-en-naufragio-en-el-mediterraneo-segun-la-ong-sea-watch.shtml",
+      "fecha": "2026-12-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos"
+    },
+    {
+      "fuente": "El Dínamo",
+      "titular": "Gobierno aborda cuestionamientos a la fiscalización de Los Bronces: \"La SMA cuenta con el mismo stock de equipos\"",
+      "url": "https://www.eldinamo.cl/pais/2026/12/30/gobierno-aborda-cuestionamientos-a-la-fiscalizacion-de-los-bronces-la-sma-cuenta-con-el-mismo-stock-de-equipos/",
+      "fecha": "2026-12-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Tribunal Ambiental acoge reclamaciones de vecinos y mantiene calificación desfavorable de proyecto inmobiliario Barrio Brisa del Sol en Talcahuano",
+      "url": "https://www.diarioconstitucional.cl/ambiental/tribunal-ambiental-acoge-reclamaciones-de-vecinos-y-mantiene-calificacion-desfavorable-de-proyecto",
+      "fecha": "2026-12-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "Anglo American anuncia fondo de ayuda por US$ 100 millones por emergencia ambiental en Los Bronces",
+      "url": "https://www.df.cl/empresas/medio-ambiente/anglo-american-anuncia-fondo-de-ayuda-por-us-100-millones-por-emergencia",
+      "fecha": "2026-12-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "titular": "Anglo American anuncia fondo de ayuda por US$ 100 millones por emergencia ambiental en Los Bronces",
+      "url": "https://www.df.cl/empresas/medio-ambiente/anglo-american-anuncia-fondo-de-ayuda-por-us-100-millones-por-emergencia",
+      "fecha": "2026-12-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Interferencia",
+      "titular": "SMA formula cargos a filial de Copec por omitir controles en la descontaminación de Las Salinas",
+      "url": "https://interferencia.cl/articulos/sma-formula-cargos-filial-de-copec-por-omitir-controles-en-la-descontaminacion-de-las",
+      "fecha": "2026-12-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Interferencia",
+      "titular": "SMA formula cargos a filial de Copec por omitir controles en la descontaminación de Las Salinas",
+      "url": "https://interferencia.cl/articulos/sma-formula-cargos-filial-de-copec-por-omitir-controles-en-la-descontaminacion-de-las",
+      "fecha": "2026-12-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Reporte Minero",
+      "titular": "SMA formula cargo contra Atacama Minerals Chile SCM por incumplir el plan de prevención para proteger fauna silvestre",
+      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/sma-cargo-atacama-minerals-proteccion-fauna-aguas-blancas",
+      "fecha": "2026-12-30",
+      "fecha_confiable": false,
+      "metodo_extraccion": "links-genericos"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "El SEIA lista como aprobada la línea Fuentecilla–Malloa Nueva, pero su ficha no muestra la resolución",
+      "url": "https://www.redimin.cl/el-seia-lista-como-aprobada-la-linea-fuentecilla-malloa-nueva-pero-su-ficha-no-muestra-la-resolucion",
+      "fecha": "2026-12-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "El plan de Las Luces figura aprobado en el SEIA y prevé cinco años con rajo y mina subterránea",
+      "url": "https://www.redimin.cl/el-plan-de-las-luces-figura-aprobado-en-el-seia-y-preve-cinco-anos-con-rajo-y-mina-subterranea",
+      "fecha": "2026-12-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "SEIA registra como aprobado el parque eólico y solar Vientos de Taltal",
+      "url": "https://www.redimin.cl/seia-registra-como-aprobado-el-parque-eolico-y-solar-vientos-de-taltal",
+      "fecha": "2026-12-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "REDIMIN",
+      "titular": "El SEIA muestra Aprobado y En Calificación para la concentradora de Escondida",
+      "url": "https://www.redimin.cl/el-seia-muestra-aprobado-y-en-calificacion-para-la-concentradora-de-escondida",
+      "fecha": "2026-12-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA formula tres cargos contra Camanchaca S.A. en Iquique por sobreproducción y falta de seguimiento de olores",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-tres-cargos-contra-camanchaca-s-a-en-iquique-por-sobreproduccion-y-falta-de-seguimiento-de-olores/",
       "fecha": "2026-12-29",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "DGA - MOP",
-      "titular": "Datos públicos de monitoreos de calidad de aguas de la DGA permiten comparar niveles actuales e históricos de río Mapocho",
-      "url": "https://dga.mop.gob.cl/datos-publicos-de-monitoreos-de-calidad-de-aguas-de-la-dga-permiten-comparar-niveles-actuales-e-historicos-de-rio-mapocho/",
+      "titular": "Invitamos a participar en consulta ciudadana del MOP sobre desalinización",
+      "url": "https://dga.mop.gob.cl/invitamos-a-participar-en-consulta-ciudadana-del-mop-sobre-desalinizacion/",
       "fecha": "2026-12-29",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Jardín Infantil Futuro Austral recibe reconocimiento nacional por su compromiso con la educación ambiental",
-      "url": "https://mma.gob.cl/jardin-infantil-futuro-austral-recibe-reconocimiento-nacional-por-su-compromiso-con-la-educacion-ambiental/",
+      "titular": "Consejo de Ministros aprueba actualización de norma de calidad del aire para material particulado fino",
+      "url": "https://mma.gob.cl/consejo-de-ministros-aprueba-actualizacion-de-norma-de-calidad-del-aire-para-material-particulado-fino/",
       "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "SEREMI del Medio Ambiente de Ñuble dio a conocer los principales avances de la gestión ambiental regional durante 2026",
-      "url": "https://mma.gob.cl/seremi-del-medio-ambiente-de-nuble-dio-a-conocer-los-principales-avances-de-la-gestion-ambiental-regional-durante-2026/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Ministra Toledo anuncia Plan de Monitoreo y Recuperación Ambiental para la cuenca Mapocho-Maipo tras derrames de Los Bronces",
-      "url": "https://mma.gob.cl/ministra-toledo-anuncia-plan-de-monitoreo-y-recuperacion-ambiental-para-la-cuenca-mapocho-maipo-tras-derrames-de-los-bronces/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Seremi del Medio Ambiente, SBAP y SMA constituyen mesa de trabajo para cuenca del Río Maipo",
-      "url": "https://mma.gob.cl/seremi-del-medio-ambiente-sbap-y-sma-constituyen-mesa-de-trabajo-para-cuenca-del-rio-maipo/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Segunda",
-      "titular": "Director ejecutivo de Cesco aborda la crisis de Los Bronces",
-      "url": "https://www.lasegunda.com/Noticias/Economia/2026/12/1117733/anglo-american-bronces",
-      "fecha": "2026-12-29",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Sernageomin y SMA afirman que continúan filtraciones de ácidos desde Los Bronces y explican medidas para detenerlas",
-      "url": "https://www.latercera.com/nacional/noticia/sernageomin-y-sma-afirman-que-continuan-filtraciones-de-acidos-desde-los-bronces-y-explican-medidas-para-detenerlas/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Toledo anuncia que esperan tener hacia finales de marzo un informe con el daño ambiental tras derrames ácidos de Los Bronces",
-      "url": "https://www.latercera.com/nacional/noticia/toledo-anuncia-que-esperan-tener-hacia-finales-de-marzo-un-informe-con-el-dano-ambiental-tras-derrames-acidos-de-los-bronces/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Chomali anuncia plataforma para monitorear la calidad del agua de la cuenca del Mapocho y asegura que niveles de metales siguen bajos",
-      "url": "https://www.latercera.com/nacional/noticia/ministra-chomali-anuncia-plataforma-para-monitorear-la-calidad-del-agua-de-la-cuenca-del-mapocho/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Arenas justifica declaración de Cancillería por ataque a Cuba: “No se trata de ser duros ni blandos”",
-      "url": "https://www.latercera.com/politica/noticia/arenas-justifica-declaracion-de-cancilleria-por-ataque-a-cuba-no-se-trata-de-ser-duros-ni-blandos/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Permisos de ayer, clima de hoy",
-      "url": "https://www.latercera.com/opinion/noticia/permisos-de-ayer-clima-de-hoy/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "BioBioChile",
-      "titular": "Nuevo sitio del Minsal permitirá revisar datos del río Mapocho en medio de emergencia ambiental",
-      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/nuevo-sitio-del-minsal-permitira-revisar-datos-del-rio-mapocho-en-medio-de-emergencia-ambiental.shtml",
-      "fecha": "2026-12-29",
-      "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos"
-    },
-    {
-      "fuente": "El Dínamo",
-      "titular": "Crisis del Mapocho: ministra Chomali anuncia plataforma para monitorear calidad del agua",
-      "url": "https://www.eldinamo.cl/pais/2026/12/29/crisis-del-mapocho-ministra-chomali-anuncia-plataforma-para-monitorear-calidad-del-agua/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "titular": "CEO de Empresas Copec: \"Aspiramos a que el 2027 sea el año en que el empleo se convierta en una prioridad compartida, con un acuerdo amplio y metas concretas\"",
-      "url": "https://www.df.cl/empresas/energia/ceo-de-empresas-copec-aspiramos-a-que-el-2027-sea-el-ano-en-que-el-empleo",
-      "fecha": "2026-12-29",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "titular": "CEO de Empresas Copec: \"Aspiramos a que el 2027 sea el año en que el empleo se convierta en una prioridad compartida, con un acuerdo amplio y metas concretas\"",
-      "url": "https://www.df.cl/empresas/energia/ceo-de-empresas-copec-aspiramos-a-que-el-2027-sea-el-ano-en-que-el-empleo",
-      "fecha": "2026-12-29",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "titular": "Valmar evalúa recurrir a la Corte Suprema tras fallo del Tribunal Ambiental contra megaproyecto Brisas del Sol en Talcahuano",
-      "url": "https://www.df.cl/regiones/biobio/empresas/empresas-valmar-evalua-recurrir-a-la-corte-suprema-tras-fallo-del-tercer",
-      "fecha": "2026-12-29",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags"
-    },
-    {
-      "fuente": "Minería Chilena (MCH)",
-      "titular": "Autoridades ambientales coordinan monitoreo en cuenca del río Maipo tras contingencia en Los Bronces",
-      "url": "https://www.mch.cl/autoridades-ambientales-coordinan-monitoreo-en-cuenca-del-rio-maipo-tras-contingencia-en-los-bronces/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "Forestal Arauco ingresa al SEIA proyecto eólico de US$450 millones en la Región del Biobío",
-      "url": "https://www.revistaei.cl/forestal-arauco-ingresa-al-seia-proyecto-eolico-de-us450-millones-en-la-region-del-biobio/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "SEA inicia consulta con 10 organizaciones indígenas por la extensión de Cerro Colorado",
-      "url": "https://www.redimin.cl/sea-inicia-consulta-con-10-organizaciones-indigenas-por-la-extension-de-cerro-colorado",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "SMA ordena impermeabilizar diques en Los Bronces: los aportes al estero siguieron pese a la paralización",
-      "url": "https://www.redimin.cl/sma-ordena-impermeabilizar-diques-en-los-bronces-los-aportes-al-estero-siguieron-pese-a-la-paralizacion",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "La factura del cambio climático: más de 127.000 millones en desastres naturales en 2026",
-      "url": "https://efeverde.com/factura-cambio-climatico-127-000-millones-desastres-naturales-2026/",
-      "fecha": "2026-12-28",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Del Mapocho a Llolleo y Petrel: el daño que no se ve a simple vista",
-      "url": "https://www.diarioconstitucional.cl/cartas-al-director/del-mapocho-a-llolleo-y-petrel-el-dano-que-no-se-ve-a-simple-vista",
-      "fecha": "2026-12-28",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Los Bronces y el deber de fundar el plazo de una medida provisional",
-      "url": "https://www.diarioconstitucional.cl/cartas-al-director/los-bronces-y-el-deber-de-fundar-el-plazo-de-una-medida-provisional",
-      "fecha": "2026-12-28",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Portal Minero",
-      "titular": "Tribunal Ambiental extiende paralización de Los Bronces hasta el 15 de enero",
-      "url": "https://www.portalminero.com/tribunal-ambiental-extiende-paralizacion-de-los-bronces-hasta-el-15-de-enero",
-      "fecha": "2026-12-28",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Anglo American reporta 33 recursos de protección y más de 20 querellas contra Anglo American por el caso Mapocho",
-      "url": "https://www.redimin.cl/la-tercera-reporta-33-recursos-de-proteccion-y-mas-de-20-querellas-contra-anglo-american-por-el-caso-mapocho",
-      "fecha": "2026-12-28",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "SMA constató en Los Bronces la ausencia de barreras contra derrames exigidas desde 2007",
-      "url": "https://www.redimin.cl/sma-constato-en-los-bronces-la-ausencia-de-barreras-contra-derrames-exigidas-desde-2007",
-      "fecha": "2026-12-28",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
