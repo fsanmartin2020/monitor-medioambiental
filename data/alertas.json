@@ -1,232 +1,100 @@
 {
-  "fecha_generacion": "2026-12-30T15:42:23.527115-03:00",
-  "total_alertas": 19,
+  "fecha_generacion": "2026-12-31T15:39:11.851798-03:00",
+  "total_alertas": 8,
   "alertas": [
     {
-      "fuente": "SMA",
-      "titular": "SMA advierte a rellenos sanitarios, estaciones de transferencia y vertederos reforzar medidas para prevenir incendios ante ola de calor",
-      "url": "https://portal.sma.gob.cl/index.php/sma-advierte-a-rellenos-sanitarios-estaciones-de-transferencia-y-vertederos-reforzar-medidas-para-prevenir-incendios-ante-ola-de-calor/",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "A través del Ordinario N° 3172, la Superintendencia instruyó acciones preventivas frente a las condiciones climáticas asociadas al fenómeno de El Niño y recordó el deber de reportar contingencias dentro de las 24 horas. La Superintendencia del Medio ",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "SMA",
-      "titular": "SMA formula cargo contra Atacama Minerals Chile SCM por incumplir el plan de prevención para proteger fauna silvestre en Aguas Blancas",
-      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cargo-contra-atacama-minerals-chile-scm-por-incumplir-el-plan-de-prevencion-para-proteger-fauna-silvestre-en-aguas-blancas/",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La imputación se relaciona con la ausencia de barreras físicas idóneas y ahuyentadores aviares en piscinas de la faena minera ubicada en Antofagasta, área donde aplica el Plan de Recuperación de las Golondrinas de Mar. La empresa arriesga amonestació",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "Emol",
-      "titular": "Otra \"contaminación\": La pugna por el presupuesto de la SMA tras la alerta por falta de fiscalizadores",
-      "url": "https://www.emol.com/noticias/Economia/2026/12/30/1221371/conflicto-presupuestario-sma.html",
-      "fecha": "2026-12-30",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "14:30 |Toledo defendió los recursos y apeló a la reforma.",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Coeva de Antofagasta da luz verde a megaproyecto de BHP, la DIA más grande aprobada en la historia del SEIA",
-      "url": "https://www.latercera.com/pulso/noticia/coeva-de-antofagasta-da-luz-verde-a-megaproyecto-de-bhp-la-dia-mas-grande-aprobada-en-la-historia-del-seia/",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La instancia de tramitación ambiental calificó favorablemente el proyecto de US$5.150 millones de BHP.",
-      "keywords_detectadas": [
-        "SEIA",
-        "DIA"
-      ]
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Toledo y Mas responden a emplazamientos por recursos para la SMA y Sernageomin: “Es un presupuesto adecuado para generar todas las fiscalizaciones”",
-      "url": "https://www.latercera.com/politica/noticia/toledo-y-mas-responden-a-emplazamientos-por-recursos-para-la-sma-y-sernageomin-es-un-presupuesto-adecuado-para-generar-todas-las-fiscalizaciones/",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "\"El presupuesto de este año no es un presupuesto que haya definido la administración del Presidente José Antonio Kast, sino que es un presupuesto que recibimos y es el que estamos administrando\", enfatizó también el titular de Minería.",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Alcalde Alessandri insiste en que se debe declarar zona de catástrofe en la cuenca del Mapocho por emergencia ambiental",
-      "url": "https://www.latercera.com/nacional/noticia/alcalde-alessandri-insiste-en-que-se-debe-declarar-zona-de-catastrofe-en-la-cuenca-del-mapocho-por-emergencia-ambiental/",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El jefe comunal advirtió que su principal preocupación son los deshielos ante las altas temperaturas pronosticadas para los próximos días. Además, cuestionó la falta de fiscalización y afirmó que actualmente existe poca confianza en la información en",
-      "keywords_detectadas": [
-        "emergencia ambiental"
-      ]
-    },
-    {
       "fuente": "BioBioChile",
-      "titular": "Más de 25 migrantes desaparecidos en naufragio en el Mediterráneo, según la ONG Sea-Watch",
-      "url": "https://www.biobiochile.cl/noticias/internacional/europa/2026/12/30/mas-de-25-migrantes-desaparecidos-en-naufragio-en-el-mediterraneo-segun-la-ong-sea-watch.shtml",
-      "fecha": "2026-12-30",
+      "titular": "Servicio de Evaluación Ambiental declara admisible proyecto eólico \"Viento Lomas\" en Los Ángeles",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/servicio-de-evaluacion-ambiental-declara-admisible-proyecto-eolico-viento-lomas-en-los-angeles.shtml",
+      "fecha": "2026-12-31",
       "fecha_confiable": false,
       "metodo_extraccion": "links-genericos",
       "extracto": "",
       "keywords_detectadas": [
-        "SEA"
+        "Servicio de Evaluación Ambiental"
       ]
     },
     {
-      "fuente": "El Dínamo",
-      "titular": "Gobierno aborda cuestionamientos a la fiscalización de Los Bronces: \"La SMA cuenta con el mismo stock de equipos\"",
-      "url": "https://www.eldinamo.cl/pais/2026/12/30/gobierno-aborda-cuestionamientos-a-la-fiscalizacion-de-los-bronces-la-sma-cuenta-con-el-mismo-stock-de-equipos/",
+      "fuente": "Diario Constitucional",
+      "titular": "Corte Suprema avala remoción de jefe regional de la SMA y rebaja de su grado por pérdida de confianza",
+      "url": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-avala-remocion-de-jefe-regional-de-la-sma-y-rebaja-de-su-grado-por-perdida-de",
+      "fecha": "2026-12-31",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Un funcionario de la Superintendencia del Medio Ambiente que ejerció durante más de siete años la jefatura regional de Magallanes impugnó su remoción y rebaja de grado del 6 al 10, motivadas por dificultades en la gestión del ambiente laboral. El máx",
+      "keywords_detectadas": [
+        "SMA",
+        "Corte Suprema"
+      ]
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Justicia peruana invalida exención de responsabilidad penal por daño ambiental para pequeña minería",
+      "url": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-peruana-invalida-exencion-de-responsabilidad-penal-por-dano-ambiental-para-pequena-mineria",
+      "fecha": "2026-12-31",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Invalidó las disposiciones que extendían el proceso de formalización minera hasta fines de 2026 y libraban de sanciones penales por daños al entorno. Determinó que el Estado incumple su deber de proteger el medio ambiente al mantener exenciones perma",
+      "keywords_detectadas": [
+        "daño ambiental"
+      ]
+    },
+    {
+      "fuente": "Revista Electricidad e Industria",
+      "titular": "SMA formula cuatro cargos contra filial de Grenergy por incumplimientos ambientales en parque fotovoltaico",
+      "url": "https://www.revistaei.cl/sma-formula-cuatro-cargos-contra-filial-de-grenergy-por-incumplimientos-ambientales-en-parque-fotovoltaico/",
+      "fecha": "2026-12-31",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Las infracciones están relacionadas con la intervención de un sitio de relocalización de fauna, como a factores vinculados a las instalaciones. La entrada SMA formula cuatro cargos contra filial de Grenergy por incumplimientos ambientales en parque f",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "SMA",
+      "titular": "SMA formula cuatro cargos contra Parque Fotovoltaico Gran Teno en el Maule por afectación de sitio de relocalización de fauna y riesgos a avifauna",
+      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cuatro-cargos-contra-parque-fotovoltaico-gran-teno-en-el-maule-por-afectacion-de-sitio-de-relocalizacion-de-fauna-y-riesgos-a-avifauna/",
       "fecha": "2026-12-30",
       "fecha_confiable": true,
-      "metodo_extraccion": "article-tags",
-      "extracto": "La ministra Toledo destacó el despliegue de la SMA durante la emergencia, y Daniel Mas los recursos destinados para Sernageomin del próximo año.",
+      "metodo_extraccion": "rss",
+      "extracto": "Dos de las infracciones imputadas a GR Algarrobo SpA fueron clasificadas preliminarmente como graves y dos como leves. La empresa arriesga revocación de su RCA, clausura o multas de hasta 12.000 UTA, cifra equivalente a aproximadamente a más de $10.4",
+      "keywords_detectadas": [
+        "SMA"
+      ]
+    },
+    {
+      "fuente": "La Tercera",
+      "titular": "SMA formula cuatro cargos contra parque fotovoltaico en el Maule por incumplimientos ambientales",
+      "url": "https://www.latercera.com/nacional/noticia/sma-formula-cuatro-cargos-contra-parque-fotovoltaico-en-el-maule-por-incumplimientos-ambientales/",
+      "fecha": "2026-12-30",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss",
+      "extracto": "Dos de las infracciones imputadas a GR Algarrobo SpA fueron clasificadas preliminarmente como graves y dos como leves. La empresa arriesga revocación de su RCA, clausura o multas de hasta 12.000 UTA, cifra que equivale a más de $10.483 millones.",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
       "fuente": "Diario Constitucional",
-      "titular": "Tribunal Ambiental acoge reclamaciones de vecinos y mantiene calificación desfavorable de proyecto inmobiliario Barrio Brisa del Sol en Talcahuano",
-      "url": "https://www.diarioconstitucional.cl/ambiental/tribunal-ambiental-acoge-reclamaciones-de-vecinos-y-mantiene-calificacion-desfavorable-de-proyecto",
+      "titular": "Corte de San Miguel declara inadmisible protección contra Anglo American Sur por controversia ante la SMA",
+      "url": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-san-miguel-declara-inadmisible-proteccion-contra-anglo-american-sur-por-controversia-ante",
       "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El Tribunal constató errores e imprecisiones en la evaluación del impacto vial del proyecto, que contemplaba la construcción de 1.684 viviendas adicionales, y cuestionó la idoneidad de los compromisos ambientales voluntarios asumidos por la inmobilia",
-      "keywords_detectadas": [
-        "Tribunal Ambiental"
-      ]
-    },
-    {
-      "fuente": "Diario Financiero",
-      "titular": "Anglo American anuncia fondo de ayuda por US$ 100 millones por emergencia ambiental en Los Bronces",
-      "url": "https://www.df.cl/empresas/medio-ambiente/anglo-american-anuncia-fondo-de-ayuda-por-us-100-millones-por-emergencia",
-      "fecha": "2026-12-30",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
-      "keywords_detectadas": [
-        "emergencia ambiental"
-      ]
-    },
-    {
-      "fuente": "Diario Financiero",
-      "titular": "Anglo American anuncia fondo de ayuda por US$ 100 millones por emergencia ambiental en Los Bronces",
-      "url": "https://www.df.cl/empresas/medio-ambiente/anglo-american-anuncia-fondo-de-ayuda-por-us-100-millones-por-emergencia",
-      "fecha": "2026-12-30",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
-      "keywords_detectadas": [
-        "emergencia ambiental"
-      ]
-    },
-    {
-      "fuente": "Interferencia",
-      "titular": "SMA formula cargos a filial de Copec por omitir controles en la descontaminación de Las Salinas",
-      "url": "https://interferencia.cl/articulos/sma-formula-cargos-filial-de-copec-por-omitir-controles-en-la-descontaminacion-de-las",
-      "fecha": "2026-12-30",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
+      "extracto": "La Corte estimó que la petición suponía revisar una materia sometida a la Superintendencia del Medio Ambiente, sobre la que deberá pronunciarse el Tribunal Ambiental competente. Uno de sus integrantes concurrió a la decisión por un fundamento distint",
       "keywords_detectadas": [
         "SMA"
       ]
     },
     {
-      "fuente": "Interferencia",
-      "titular": "SMA formula cargos a filial de Copec por omitir controles en la descontaminación de Las Salinas",
-      "url": "https://interferencia.cl/articulos/sma-formula-cargos-filial-de-copec-por-omitir-controles-en-la-descontaminacion-de-las",
-      "fecha": "2026-12-30",
-      "fecha_confiable": false,
-      "metodo_extraccion": "article-tags",
-      "extracto": "",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "Reporte Minero",
-      "titular": "SMA formula cargo contra Atacama Minerals Chile SCM por incumplir el plan de prevención para proteger fauna silvestre",
-      "url": "http://www.reporteminero.cl/noticia/noticias/2026/12/sma-cargo-atacama-minerals-proteccion-fauna-aguas-blancas",
-      "fecha": "2026-12-30",
-      "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos",
-      "extracto": "",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "El SEIA lista como aprobada la línea Fuentecilla–Malloa Nueva, pero su ficha no muestra la resolución",
-      "url": "https://www.redimin.cl/el-seia-lista-como-aprobada-la-linea-fuentecilla-malloa-nueva-pero-su-ficha-no-muestra-la-resolucion",
+      "fuente": "Portal Minero",
+      "titular": "SMA inicia procedimiento sancionatorio contra Atacama Minerals por incumplir compromisos ambientales",
+      "url": "https://www.portalminero.com/sma-inicia-procedimiento-sancionatorio-contra-atacama-minerals-por-incumplir-compromisos-ambientales",
       "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss",
-      "extracto": "El proyecto de transmisión contempla conectar San Vicente de Tagua Tagua y Malloa con un doble circuito de 15,7 km. La inversión declarada bordea los US$27,4 millones.",
-      "keywords_detectadas": [
-        "SEIA"
-      ]
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "El plan de Las Luces figura aprobado en el SEIA y prevé cinco años con rajo y mina subterránea",
-      "url": "https://www.redimin.cl/el-plan-de-las-luces-figura-aprobado-en-el-seia-y-preve-cinco-anos-con-rajo-y-mina-subterranea",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Minera Las Cenizas proyecta operar 17 años más en Taltal, con una inversión estimada de US$12,5 millones. La ficha no informa la fecha ni el número de la resolución ambiental final.",
-      "keywords_detectadas": [
-        "SEIA"
-      ]
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "SEIA registra como aprobado el parque eólico y solar Vientos de Taltal",
-      "url": "https://www.redimin.cl/seia-registra-como-aprobado-el-parque-eolico-y-solar-vientos-de-taltal",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Con una inversión estimada de US$750 millones, el proyecto prevé 539 MW de potencia nominal y baterías con hasta cinco horas de autonomía.",
-      "keywords_detectadas": [
-        "SEIA"
-      ]
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "El SEIA muestra Aprobado y En Calificación para la concentradora de Escondida",
-      "url": "https://www.redimin.cl/el-seia-muestra-aprobado-y-en-calificacion-para-la-concentradora-de-escondida",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La votación ambiental estaba prevista para el 30 de diciembre. El proyecto, con una inversión estimada de US$5.150 millones, busca reemplazar la capacidad de Los Colorados.",
-      "keywords_detectadas": [
-        "SEIA"
-      ]
-    },
-    {
-      "fuente": "SMA",
-      "titular": "SMA formula tres cargos contra Camanchaca S.A. en Iquique por sobreproducción y falta de seguimiento de olores",
-      "url": "https://portal.sma.gob.cl/index.php/sma-formula-tres-cargos-contra-camanchaca-s-a-en-iquique-por-sobreproduccion-y-falta-de-seguimiento-de-olores/",
-      "fecha": "2026-12-29",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "El procedimiento sancionatorio se inicia tras denuncias ciudadanas y de la Seremi del Medio Ambiente por malos olores. La empresa arriesga multas de hasta 16.000 UTA, clausura o la revocación de su Resolución de Calificación Ambiental. La Superintend",
+      "extracto": "Los cargos se relacionan con la falta de barreras físicas adecuadas y dispositivos de disuasión aviar exigidos en la RCA del proyecto minero Aguas Blancas.",
       "keywords_detectadas": [
         "SMA"
       ]
