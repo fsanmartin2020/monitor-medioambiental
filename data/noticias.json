@@ -1,237 +1,37 @@
 {
-  "fecha_actualizacion": "2026-12-31T15:39:11.836239-03:00",
-  "total": 29,
+  "fecha_actualizacion": "2027-01-01T15:51:15.383700-03:00",
+  "total": 4,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "País Circular",
-      "titular": "Puro Viento: el sueño textil circular de dos hermanas de Punta Arenas",
-      "url": "https://www.paiscircular.cl/economia-circular/puro-viento/",
-      "fecha": "2026-12-31",
+      "fuente": "El Dínamo",
+      "titular": "\"La situación se está manejando bien\": exministro Paris descarta que sea necesario decretar Estado de Catástrofe por contaminación del Mapocho",
+      "url": "https://www.eldinamo.cl/politica/2027/01/01/la-situacion-se-esta-manejando-bien-exministro-paris-descarta-que-sea-necesario-decretar-estado-de-catastrofe-por-contaminacion-del-mapocho/",
+      "fecha": "2027-01-01",
       "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Codex Verde",
-      "titular": "Universidad de Chile desarrolla sensor que puede alertar descargas contaminantes en menos de cinco minutos",
-      "url": "https://codexverde.cl/universidad-de-chile-desarrolla-sensor-que-puede-alertar-descargas-contaminantes-en-menos-de-cinco-minutos/",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Codex Verde",
-      "titular": "Innovación y emprendimiento: expertos analizaron oportunidades para impulsar la construcción industrializada en Chile y Latinoamérica",
-      "url": "https://codexverde.cl/innovacion-y-emprendimiento-expertos-analizaron-oportunidades-para-impulsar-la-construccion-industrializada-en-chile-y-latinoamerica/",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "EFE Verde",
-      "titular": "2026, el año del clima extremo y los desastres naturales",
-      "url": "https://efeverde.com/2026-el-ano-del-clima-extremo-y-los-desastres-naturales/",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "CONAF y Carabineros refuerzan prevención de incendios forestales en el peaje Quepe ante celebraciones de fin de año",
-      "url": "https://www.conaf.cl/conaf-y-carabineros-refuerzan-prevencion-de-incendios-forestales-en-el-peaje-quepe-ante-celebraciones-de-fin-de-ano/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-y-carabineros-refuerzan-prevencion-de-incendios-forestales-en-el-peaje-quepe-ante-celebraciones-de-fin-de-ano",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "CONAF Ñuble cierra el 2026 reforzando su preparación en terreno con simulacro de un incendio forestal en Chillán Viejo",
-      "url": "https://www.conaf.cl/conaf-nuble-cierra-el-2026-reforzando-su-preparacion-en-terreno-con-simulacro-de-un-incendio-forestal-en-chillan-viejo/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-nuble-cierra-el-2026-reforzando-su-preparacion-en-terreno-con-simulacro-de-un-incendio-forestal-en-chillan-viejo",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "CONAF",
-      "titular": "CONAF Los Lagos llama a la prevención de incendios forestales en estas fiestas de fin de año",
-      "url": "https://www.conaf.cl/conaf-los-lagos-llama-a-la-prevencion-de-los-incendios-forestales-en-estas-fiestas-de-fin-de-ano/?utm_source=rss&utm_medium=rss&utm_campaign=conaf-los-lagos-llama-a-la-prevencion-de-los-incendios-forestales-en-estas-fiestas-de-fin-de-ano",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Seremis de Medio Ambiente y Agricultura llaman a fortalecer la colaboración público privada para  reforzar monitoreo ambiental preventivo del Río Maipo",
-      "url": "https://mma.gob.cl/seremis-de-medio-ambiente-y-agricultura-llaman-a-fortalecer-la-colaboracion-publico-privada-para-reforzar-monitoreo-ambiental-preventivo-del-rio-maipo/",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Seremi del Medio Ambiente realiza positivo balance sobre Plan de Prevención y Descontaminación Atmosférica de la Provincia de Quillota y comunas de Catemu, Llay-LLay y Panquehue a un año de su implementación",
-      "url": "https://mma.gob.cl/seremi-del-medio-ambiente-realiza-positivo-balance-sobre-plan-de-prevencion-y-descontaminacion-atmosferica-de-la-provincia-de-quillota-y-comunas-de-catemu-llay-llay-y-panquehue-a-un-ano-de-su-impleme/",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Ministerio del Medio Ambiente",
-      "titular": "Organizaciones de Ñuble cuentan con apoyo técnico gratuito para acceder a fondos de $15 millones para proyectos ambientales",
-      "url": "https://mma.gob.cl/organizaciones-de-nuble-cuentan-con-apoyo-tecnico-gratuito-para-acceder-a-fondos-de-15-millones-para-proyectos-ambientales/",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Emol",
-      "titular": "Primero a agricultores y \"reglas\" por definir: Cómo y cuándo se pagarán los US$100 millones de Anglo American",
-      "url": "https://www.emol.com/noticias/Economia/2026/12/31/1221473/fondo-us100-millones-pagos-anglo.html",
-      "fecha": "2026-12-31",
-      "fecha_confiable": false,
       "metodo_extraccion": "article-tags"
     },
     {
       "fuente": "La Tercera",
-      "titular": "“No hay garantías de imparcialidad”: PNL cuestiona al superintendente del Medio Ambiente e insta a Kast a sacarlo del cargo",
-      "url": "https://www.latercera.com/politica/noticia/no-hay-garantias-de-imparcialidad-pnl-cuestiona-al-superintendente-del-medio-ambiente-e-insta-a-kast-a-sacarlo-del-cargo/",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "¿Está preparada la minería chilena para operar bajo nuevas condiciones climáticas?",
-      "url": "https://www.latercera.com/sustentabilidad/noticia/esta-preparada-la-mineria-chilena-para-operar-bajo-nuevas-condiciones-climaticas/",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Reforma al SAE: mitos y realidades",
-      "url": "https://www.latercera.com/opinion/noticia/reforma-al-sae-mitos-y-realidades/",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "Ministro Schalper sostiene que “no hay ninguna posibilidad” de volver a validar la violencia como medio de acción política",
-      "url": "https://www.latercera.com/politica/noticia/ministro-schalper-sostiene-que-no-hay-ninguna-posibilidad-de-volver-a-validar-la-violencia-como-medio-de-accion-politica/",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "BioBioChile",
-      "titular": "Servicio de Evaluación Ambiental declara admisible proyecto eólico \"Viento Lomas\" en Los Ángeles",
-      "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/servicio-de-evaluacion-ambiental-declara-admisible-proyecto-eolico-viento-lomas-en-los-angeles.shtml",
-      "fecha": "2026-12-31",
-      "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Corte Suprema avala remoción de jefe regional de la SMA y rebaja de su grado por pérdida de confianza",
-      "url": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-avala-remocion-de-jefe-regional-de-la-sma-y-rebaja-de-su-grado-por-perdida-de",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Justicia peruana invalida exención de responsabilidad penal por daño ambiental para pequeña minería",
-      "url": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-peruana-invalida-exencion-de-responsabilidad-penal-por-dano-ambiental-para-pequena-mineria",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "SMA formula cuatro cargos contra filial de Grenergy por incumplimientos ambientales en parque fotovoltaico",
-      "url": "https://www.revistaei.cl/sma-formula-cuatro-cargos-contra-filial-de-grenergy-por-incumplimientos-ambientales-en-parque-fotovoltaico/",
+      "titular": "Sonami suspende la participación de Anglo American Sur en el gremio minero por crisis ambiental que generó Los Bronces",
+      "url": "https://www.latercera.com/pulso/noticia/sonami-suspende-la-participacion-de-anglo-american-sur-en-el-gremio-minero-por-crisis-ambiental-que-genero-los-bronces/",
       "fecha": "2026-12-31",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
       "fuente": "REDIMIN",
-      "titular": "Daniel Mas dice que el gobierno de Kast administra un Presupuesto 2026 que no definió",
-      "url": "https://www.redimin.cl/daniel-mas-dice-que-el-gobierno-de-kast-administra-un-presupuesto-2026-que-no-definio",
+      "titular": "Sonami suspende a Anglo American Sur y convoca a su Comisión de Ética por crisis de Los Bronces",
+      "url": "https://www.redimin.cl/sonami-suspende-a-anglo-american-sur-y-convoca-a-su-comision-de-etica-por-crisis-de-los-bronces",
       "fecha": "2026-12-31",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "REDIMIN",
-      "titular": "Anglo American anuncia US$100 millones para afectados por los derrames de Los Bronces",
-      "url": "https://www.redimin.cl/anglo-american-anuncia-us-100-millones-para-afectados-por-los-derrames-de-los-bronces",
+      "fuente": "Nueva Minería",
+      "titular": "Los Bronces eleva a 30 las medidas de mitigación y alcanza un 60% de avance en su ejecución",
+      "url": "https://www.nuevamineria.com/revista/los-bronces-eleva-a-30-las-medidas-de-mitigacion-y-alcanza-un-60-de-avance-en-su-ejecucion/",
       "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Minera Aguas Blancas enfrenta cargos por piscinas que ponen en riesgo a las golondrinas de mar",
-      "url": "https://www.redimin.cl/minera-aguas-blancas-enfrenta-cargos-por-piscinas-que-ponen-en-riesgo-a-las-golondrinas-de-mar",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "SERNAPESCA",
-      "titular": "Proceso de seleccion para la provision del cargo fiscalizadores de certificacion de desembarque escalafon administrativo a contrata asimilado a grado 21 de la e u s para el servicio nacional 2",
-      "url": "https://www.sernapesca.cl/trabaje-con-nosotros/proceso-de-seleccion-para-la-provision-del-cargo-fiscalizadores-de-certificacion-de-desembarque-escalafon-administrativo-a-contrata-asimilado-a-grado-21-de-la-e-u-s-para-el-servicio-nacional-2/",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "sitemap"
-    },
-    {
-      "fuente": "SMA",
-      "titular": "SMA formula cuatro cargos contra Parque Fotovoltaico Gran Teno en el Maule por afectación de sitio de relocalización de fauna y riesgos a avifauna",
-      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cuatro-cargos-contra-parque-fotovoltaico-gran-teno-en-el-maule-por-afectacion-de-sitio-de-relocalizacion-de-fauna-y-riesgos-a-avifauna/",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "SMA formula cuatro cargos contra parque fotovoltaico en el Maule por incumplimientos ambientales",
-      "url": "https://www.latercera.com/nacional/noticia/sma-formula-cuatro-cargos-contra-parque-fotovoltaico-en-el-maule-por-incumplimientos-ambientales/",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Corte de San Miguel declara inadmisible protección contra Anglo American Sur por controversia ante la SMA",
-      "url": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-san-miguel-declara-inadmisible-proteccion-contra-anglo-american-sur-por-controversia-ante",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "Portal Minero",
-      "titular": "SMA inicia procedimiento sancionatorio contra Atacama Minerals por incumplir compromisos ambientales",
-      "url": "https://www.portalminero.com/sma-inicia-procedimiento-sancionatorio-contra-atacama-minerals-por-incumplir-compromisos-ambientales",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "REDIMIN",
-      "titular": "Parque solar Gran Teno arriesga multas de $10.483 millones por cuatro infracciones ambientales",
-      "url": "https://www.redimin.cl/parque-solar-gran-teno-arriesga-multas-de-10-483-millones-por-cuatro-infracciones-ambientales",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss"
-    },
-    {
-      "fuente": "MINSAL",
-      "titular": "Autoridades de gobierno activan mesa   intersectorial “Una Salud Cuenca Mapocho”",
-      "url": "https://www.minsal.cl/autoridades-de-gobierno-activan-mesa-intersectorial-una-salud-cuenca-mapocho/",
-      "fecha": "2026-12-30",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }

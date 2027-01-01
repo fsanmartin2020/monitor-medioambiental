@@ -1,102 +1,17 @@
 {
-  "fecha_generacion": "2026-12-31T15:39:11.851798-03:00",
-  "total_alertas": 8,
+  "fecha_generacion": "2027-01-01T15:51:15.396375-03:00",
+  "total_alertas": 1,
   "alertas": [
     {
-      "fuente": "BioBioChile",
-      "titular": "Servicio de Evaluación Ambiental declara admisible proyecto eólico \"Viento Lomas\" en Los Ángeles",
-      "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/31/servicio-de-evaluacion-ambiental-declara-admisible-proyecto-eolico-viento-lomas-en-los-angeles.shtml",
-      "fecha": "2026-12-31",
-      "fecha_confiable": false,
-      "metodo_extraccion": "links-genericos",
-      "extracto": "",
-      "keywords_detectadas": [
-        "Servicio de Evaluación Ambiental"
-      ]
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Corte Suprema avala remoción de jefe regional de la SMA y rebaja de su grado por pérdida de confianza",
-      "url": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-suprema-avala-remocion-de-jefe-regional-de-la-sma-y-rebaja-de-su-grado-por-perdida-de",
-      "fecha": "2026-12-31",
+      "fuente": "El Dínamo",
+      "titular": "\"La situación se está manejando bien\": exministro Paris descarta que sea necesario decretar Estado de Catástrofe por contaminación del Mapocho",
+      "url": "https://www.eldinamo.cl/politica/2027/01/01/la-situacion-se-esta-manejando-bien-exministro-paris-descarta-que-sea-necesario-decretar-estado-de-catastrofe-por-contaminacion-del-mapocho/",
+      "fecha": "2027-01-01",
       "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Un funcionario de la Superintendencia del Medio Ambiente que ejerció durante más de siete años la jefatura regional de Magallanes impugnó su remoción y rebaja de grado del 6 al 10, motivadas por dificultades en la gestión del ambiente laboral. El máx",
+      "metodo_extraccion": "article-tags",
+      "extracto": "El exministro de Salud cree que de tomar esta medida, solo tendrá un impacto comunicacional.",
       "keywords_detectadas": [
-        "SMA",
-        "Corte Suprema"
-      ]
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Justicia peruana invalida exención de responsabilidad penal por daño ambiental para pequeña minería",
-      "url": "https://www.diarioconstitucional.cl/actualidad-internacional/justicia-peruana-invalida-exencion-de-responsabilidad-penal-por-dano-ambiental-para-pequena-mineria",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Invalidó las disposiciones que extendían el proceso de formalización minera hasta fines de 2026 y libraban de sanciones penales por daños al entorno. Determinó que el Estado incumple su deber de proteger el medio ambiente al mantener exenciones perma",
-      "keywords_detectadas": [
-        "daño ambiental"
-      ]
-    },
-    {
-      "fuente": "Revista Electricidad e Industria",
-      "titular": "SMA formula cuatro cargos contra filial de Grenergy por incumplimientos ambientales en parque fotovoltaico",
-      "url": "https://www.revistaei.cl/sma-formula-cuatro-cargos-contra-filial-de-grenergy-por-incumplimientos-ambientales-en-parque-fotovoltaico/",
-      "fecha": "2026-12-31",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Las infracciones están relacionadas con la intervención de un sitio de relocalización de fauna, como a factores vinculados a las instalaciones. La entrada SMA formula cuatro cargos contra filial de Grenergy por incumplimientos ambientales en parque f",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "SMA",
-      "titular": "SMA formula cuatro cargos contra Parque Fotovoltaico Gran Teno en el Maule por afectación de sitio de relocalización de fauna y riesgos a avifauna",
-      "url": "https://portal.sma.gob.cl/index.php/sma-formula-cuatro-cargos-contra-parque-fotovoltaico-gran-teno-en-el-maule-por-afectacion-de-sitio-de-relocalizacion-de-fauna-y-riesgos-a-avifauna/",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Dos de las infracciones imputadas a GR Algarrobo SpA fueron clasificadas preliminarmente como graves y dos como leves. La empresa arriesga revocación de su RCA, clausura o multas de hasta 12.000 UTA, cifra equivalente a aproximadamente a más de $10.4",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "La Tercera",
-      "titular": "SMA formula cuatro cargos contra parque fotovoltaico en el Maule por incumplimientos ambientales",
-      "url": "https://www.latercera.com/nacional/noticia/sma-formula-cuatro-cargos-contra-parque-fotovoltaico-en-el-maule-por-incumplimientos-ambientales/",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Dos de las infracciones imputadas a GR Algarrobo SpA fueron clasificadas preliminarmente como graves y dos como leves. La empresa arriesga revocación de su RCA, clausura o multas de hasta 12.000 UTA, cifra que equivale a más de $10.483 millones.",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "Diario Constitucional",
-      "titular": "Corte de San Miguel declara inadmisible protección contra Anglo American Sur por controversia ante la SMA",
-      "url": "https://www.diarioconstitucional.cl/accion-de-proteccion/corte-de-san-miguel-declara-inadmisible-proteccion-contra-anglo-american-sur-por-controversia-ante",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "La Corte estimó que la petición suponía revisar una materia sometida a la Superintendencia del Medio Ambiente, sobre la que deberá pronunciarse el Tribunal Ambiental competente. Uno de sus integrantes concurrió a la decisión por un fundamento distint",
-      "keywords_detectadas": [
-        "SMA"
-      ]
-    },
-    {
-      "fuente": "Portal Minero",
-      "titular": "SMA inicia procedimiento sancionatorio contra Atacama Minerals por incumplir compromisos ambientales",
-      "url": "https://www.portalminero.com/sma-inicia-procedimiento-sancionatorio-contra-atacama-minerals-por-incumplir-compromisos-ambientales",
-      "fecha": "2026-12-30",
-      "fecha_confiable": true,
-      "metodo_extraccion": "rss",
-      "extracto": "Los cargos se relacionan con la falta de barreras físicas adecuadas y dispositivos de disuasión aviar exigidos en la RCA del proyecto minero Aguas Blancas.",
-      "keywords_detectadas": [
-        "SMA"
+        "SEA"
       ]
     }
   ]
