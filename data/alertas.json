@@ -1,17 +1,29 @@
 {
-  "fecha_generacion": "2027-01-01T15:51:15.396375-03:00",
-  "total_alertas": 1,
+  "fecha_generacion": "2027-01-02T14:23:58.876977-03:00",
+  "total_alertas": 2,
   "alertas": [
     {
-      "fuente": "El Dínamo",
-      "titular": "\"La situación se está manejando bien\": exministro Paris descarta que sea necesario decretar Estado de Catástrofe por contaminación del Mapocho",
-      "url": "https://www.eldinamo.cl/politica/2027/01/01/la-situacion-se-esta-manejando-bien-exministro-paris-descarta-que-sea-necesario-decretar-estado-de-catastrofe-por-contaminacion-del-mapocho/",
+      "fuente": "Pulso",
+      "titular": "La peor emergencia ambiental de la minería en la Región Metropolitana sorprendió a la filial chilena con una presidenta ejecutiva interina formada en la banca londinense, un gerente de Los Bronces con cuatro meses en el puesto y la operación concentrada en la fusión con Teck prevista para marzo de 2027. Los nombres de doce altos ejecutivos y cargos operativos figuran en las -hasta ahora- más de 60 acciones legales contra Anglo American que tramitan los tribunales. Tres ya figuran como querellados.",
+      "url": "https://www.pulso.cl/pulso/noticia/quien-es-quien-en-la-cupula-de-anglo-american-en-chile-en-la-crisis-de-los-bronces/",
+      "fecha": "2027-01-02",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags",
+      "extracto": "",
+      "keywords_detectadas": [
+        "emergencia ambiental"
+      ]
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Río Mapocho y tutela preventiva: el umbral legal antes del daño ambiental",
+      "url": "https://www.diarioconstitucional.cl/cartas-al-director/rio-mapocho-y-tutela-preventiva-el-umbral-legal-antes-del-dano-ambiental",
       "fecha": "2027-01-01",
       "fecha_confiable": true,
-      "metodo_extraccion": "article-tags",
-      "extracto": "El exministro de Salud cree que de tomar esta medida, solo tendrá un impacto comunicacional.",
+      "metodo_extraccion": "rss",
+      "extracto": "Los Bronces registró un promedio diario máximo de 648 l/s en descargas tratadas tras una orden de reducirlas. La crisis capitalina expone una fractura procesal: las comunidades carecen de vía directa para frenar riesgos graves sin esperar perjuicios.",
       "keywords_detectadas": [
-        "SEA"
+        "daño ambiental"
       ]
     }
   ]

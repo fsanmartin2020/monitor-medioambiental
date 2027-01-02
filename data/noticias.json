@@ -1,37 +1,85 @@
 {
-  "fecha_actualizacion": "2027-01-01T15:51:15.383700-03:00",
-  "total": 4,
+  "fecha_actualizacion": "2027-01-02T14:23:58.864006-03:00",
+  "total": 10,
   "gemini_disponible": true,
   "noticias": [
     {
-      "fuente": "El Dínamo",
-      "titular": "\"La situación se está manejando bien\": exministro Paris descarta que sea necesario decretar Estado de Catástrofe por contaminación del Mapocho",
-      "url": "https://www.eldinamo.cl/politica/2027/01/01/la-situacion-se-esta-manejando-bien-exministro-paris-descarta-que-sea-necesario-decretar-estado-de-catastrofe-por-contaminacion-del-mapocho/",
-      "fecha": "2027-01-01",
+      "fuente": "EFE Verde",
+      "titular": "La deforestación, el factor que agrava las inundaciones que deja el fenómeno de El Niño",
+      "url": "https://efeverde.com/deforestacion-factor-que-agrava-inundaciones-que-deja-el-nino/",
+      "fecha": "2027-01-02",
       "fecha_confiable": true,
-      "metodo_extraccion": "article-tags"
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Transporte marítimo: la OMI aplaza el marco cero y crece la incertidumbre",
+      "url": "https://efeverde.com/transporte-maritimo-la-omi-aplaza-el-marco-cero-y-crece-la-incertidumbre/",
+      "fecha": "2027-01-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Asciende a 116 el número de personas fallecidos por el fenómeno de El Niño en Ecuador",
+      "url": "https://efeverde.com/fallecidos-por-fenomeno-de-el-nino-en-ecuador/",
+      "fecha": "2027-01-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "Cambio de año. Por Víctor Solís (@Visoor)",
+      "url": "https://efeverde.com/cambio-de-ano-por-victor-solis-visoor/",
+      "fecha": "2027-01-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "EFE Verde",
+      "titular": "¿Regalar animales para Reyes? Sí, pero tras confirmar que el receptor podrá cuidarlo",
+      "url": "https://efeverde.com/regalar-animales-para-reyes-si-pero-tras-confirmar-que-el-receptor-podra-cuidarlo/",
+      "fecha": "2027-01-02",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
     },
     {
       "fuente": "La Tercera",
-      "titular": "Sonami suspende la participación de Anglo American Sur en el gremio minero por crisis ambiental que generó Los Bronces",
-      "url": "https://www.latercera.com/pulso/noticia/sonami-suspende-la-participacion-de-anglo-american-sur-en-el-gremio-minero-por-crisis-ambiental-que-genero-los-bronces/",
-      "fecha": "2026-12-31",
+      "titular": "Quién es quién en la cúpula de Anglo American en Chile en la crisis de Los Bronces",
+      "url": "https://www.latercera.com/pulso/noticia/quien-es-quien-en-la-cupula-de-anglo-american-en-chile-en-la-crisis-de-los-bronces/",
+      "fecha": "2027-01-02",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "REDIMIN",
-      "titular": "Sonami suspende a Anglo American Sur y convoca a su Comisión de Ética por crisis de Los Bronces",
-      "url": "https://www.redimin.cl/sonami-suspende-a-anglo-american-sur-y-convoca-a-su-comision-de-etica-por-crisis-de-los-bronces",
-      "fecha": "2026-12-31",
+      "fuente": "Pulso",
+      "titular": "La peor emergencia ambiental de la minería en la Región Metropolitana sorprendió a la filial chilena con una presidenta ejecutiva interina formada en la banca londinense, un gerente de Los Bronces con cuatro meses en el puesto y la operación concentrada en la fusión con Teck prevista para marzo de 2027. Los nombres de doce altos ejecutivos y cargos operativos figuran en las -hasta ahora- más de 60 acciones legales contra Anglo American que tramitan los tribunales. Tres ya figuran como querellados.",
+      "url": "https://www.pulso.cl/pulso/noticia/quien-es-quien-en-la-cupula-de-anglo-american-en-chile-en-la-crisis-de-los-bronces/",
+      "fecha": "2027-01-02",
+      "fecha_confiable": false,
+      "metodo_extraccion": "article-tags"
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Un río y dos versiones del Estado",
+      "url": "https://www.diarioconstitucional.cl/cartas-al-director/un-rio-y-dos-versiones-del-estado",
+      "fecha": "2027-01-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     },
     {
-      "fuente": "Nueva Minería",
-      "titular": "Los Bronces eleva a 30 las medidas de mitigación y alcanza un 60% de avance en su ejecución",
-      "url": "https://www.nuevamineria.com/revista/los-bronces-eleva-a-30-las-medidas-de-mitigacion-y-alcanza-un-60-de-avance-en-su-ejecucion/",
-      "fecha": "2026-12-31",
+      "fuente": "Diario Constitucional",
+      "titular": "Nadie sabe cuánto se descontó: la caja negra del daño moral por repercusión",
+      "url": "https://www.diarioconstitucional.cl/cartas-al-director/nadie-sabe-cuanto-se-desconto-la-caja-negra-del-dano-moral-por-repercusion",
+      "fecha": "2027-01-01",
+      "fecha_confiable": true,
+      "metodo_extraccion": "rss"
+    },
+    {
+      "fuente": "Diario Constitucional",
+      "titular": "Río Mapocho y tutela preventiva: el umbral legal antes del daño ambiental",
+      "url": "https://www.diarioconstitucional.cl/cartas-al-director/rio-mapocho-y-tutela-preventiva-el-umbral-legal-antes-del-dano-ambiental",
+      "fecha": "2027-01-01",
       "fecha_confiable": true,
       "metodo_extraccion": "rss"
     }
